@@ -52,7 +52,7 @@ const ES = {
   kpH:'Lo que conservas si cancelas', kpP:'Cada viaje, ruta, carga, costo y lectura de batería que ya se registró, con sus gráficas y la exportación completa. Se detienen el registro en vivo, los análisis nuevos y las alertas.',
   soonH:'Todavía no está listo.',
   soonP:'Faradio se está construyendo ahora mismo. Llega primero a la Mac y primero a México; el iPhone, el Apple Watch y otros países vienen después. No hay lista de espera ni una fecha de la que luego tengamos que desdecirnos. Cuando esté listo, estará aquí.',
-  compat:'Faradio funciona con vehículos Tesla a través de la Fleet API oficial de Tesla. Faradio no está afiliada a Tesla, Inc. ni cuenta con su respaldo.',
+  compat:'Faradio funciona con vehículos Tesla a través de la Fleet API oficial de Tesla. Faradio es un producto independiente de Soluciones en Redes Digitales S de RL de CV (SOREDI). No está afiliada a Tesla, Inc., ni cuenta con su autorización, respaldo o patrocinio, y ninguna parte de ella es un producto de Tesla. «Tesla», «Model S», «Model 3», «Model X», «Model Y» y «Cybertruck» son marcas de Tesla, Inc., usadas aquí solo para identificar los vehículos con los que Faradio funciona. Todas las marcas pertenecen a sus respectivos dueños.',
   nocookies:'Esta página no usa cookies ni rastreadores. Solo recuerda tu idioma, en tu propio navegador.'
 };
 
