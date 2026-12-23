@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-es="Historial de carga y sus etiquetas · Faradio">Charging history and its labels · Faradio</title>
+<meta name="description" content="How Faradio detects charging sessions and what each label means: complete, already in progress, inferred and in progress.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0E14" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://faradio.app/docs/charging-history">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Faradio">
+<meta property="og:title" content="Charging history and its labels · Faradio">
+<meta property="og:description" content="How Faradio detects charging sessions and what each label means: complete, already in progress, inferred and in progress.">
+<meta property="og:url" content="https://faradio.app/docs/charging-history">
+<meta property="og:image" content="https://faradio.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="An amber car driving down a hill shaped like its battery level, towards a gap in the road.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../docs.css">
+<script src="../docs.js"></script>
+</head>
+<body class="doc">
+<a class="skip" href="#main"><span class="L" lang="en">Skip to content</span><span class="L" lang="es-MX">Saltar al contenido</span></a>
+<header class="bar">
+  <a class="mark" href="../" aria-label="Faradio"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M1 4 L13 11 V21 H1Z M20 15 L33 7 V21 H20Z"/></svg><span>Faradio</span></a>
+  <div class="bar-right">
+    <nav class="site" aria-label="Site" data-es-label="Sitio"><a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a><a href="./" aria-current="true"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a></nav>
+    <div class="lang" role="group" aria-label="Language" data-es-label="Idioma"><button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button><button type="button" data-lang="es" lang="es" aria-label="Español" aria-pressed="false">ES</button></div>
+  </div>
+</header>
+<div class="wrap shell">
+<details class="guides" open>
+<summary><span class="L" lang="en">All guides</span><span class="L" lang="es-MX">Todas las guías</span></summary>
+<script>if(innerWidth<960)document.currentScript.parentNode.open=false</script>
+<nav aria-label="Docs" data-es-label="Guías">
+<ul>
+<li><a href="./"><span class="L" lang="en">Overview</span><span class="L" lang="es-MX">Inicio</span></a></li>
+<li><a href="getting-started.html"><span class="L" lang="en">Getting started</span><span class="L" lang="es-MX">Primeros pasos</span></a></li>
+<li><a href="connect-your-car.html"><span class="L" lang="en">Connecting your car and the virtual key</span><span class="L" lang="es-MX">Conectar tu auto y la llave virtual</span></a></li>
+<li><a href="screens.html"><span class="L" lang="en">Reading the screens</span><span class="L" lang="es-MX">Cómo leer las pantallas</span></a></li>
+<li><a href="charging-history.html" aria-current="page"><span class="L" lang="en">Charging history and its labels</span><span class="L" lang="es-MX">Historial de carga y sus etiquetas</span></a></li>
+<li><a href="costs.html"><span class="L" lang="en">Costs and tariffs</span><span class="L" lang="es-MX">Costos y tarifas</span></a></li>
+<li><a href="privacy-security.html"><span class="L" lang="en">Privacy and security</span><span class="L" lang="es-MX">Privacidad y seguridad</span></a></li>
+<li><a href="export-backup.html"><span class="L" lang="en">Export and backup</span><span class="L" lang="es-MX">Exportar y respaldar</span></a></li>
+<li><a href="plans.html"><span class="L" lang="en">Plans</span><span class="L" lang="es-MX">Planes</span></a></li>
+<li><a href="troubleshooting.html"><span class="L" lang="en">Troubleshooting</span><span class="L" lang="es-MX">Solución de problemas</span></a></li>
+<li><a href="release-notes.html"><span class="L" lang="en">Release notes</span><span class="L" lang="es-MX">Notas de versión</span></a></li>
+<li><a href="roadmap.html"><span class="L" lang="en">Roadmap</span><span class="L" lang="es-MX">Lo que viene</span></a></li>
+</ul>
+</nav>
+</details>
+<main id="main" tabindex="-1">
+<article class="L" lang="en">
+<h1>Charging history and its labels</h1>
+<p class="lede">A charge can be seen from start to finish, seen halfway or not seen at all. The label tells you which, so you know how far to trust each number.</p>
+<nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#labels">The same charge, four ways</a></li><li><a href="#seen">Seen from start to finish</a></li><li><a href="#already-in-progress">Already in progress</a></li><li><a href="#inferred">Inferred</a></li><li><a href="#in-progress">In progress</a></li><li><a href="#energy">What the energy figure means</a></li><li><a href="#retention">Readings and history</a></li><li><a href="#not-yet">What you can’t do yet</a></li></ul></nav>
+
+<h2 id="labels">The same charge, four ways</h2>
+<figure class="log">
+<ul>
+<li><span class="t">22:41</span><div><b>Seen from start to finish</b><small>46% → 80%. Ended at 04:52.</small></div><p class="amt">25.5 kWh</p></li>
+<li class="hole"><span class="t">—</span><div><b>Already in progress when Faradio started watching</b><small>≈ 46% → 80%. Ended at 04:52.</small></div><p class="amt">25.5 kWh<span class="tag">Start not known</span></p></li>
+<li class="hole"><span class="t">—</span><div><b>Inferred</b><small>46% → 80%. Between 22:30 and 07:05.</small></div><p class="amt">≈ 25.5 kWh<span class="tag">Estimate</span></p></li>
+<li><span class="t">22:41</span><div><b>In progress</b><small>46% → 62%, so far.</small></div><p class="amt">12.0 kWh</p></li>
+</ul>
+<figcaption>Sample data. An illustration, not a screenshot.</figcaption>
+</figure>
+
+<h2 id="seen">Seen from start to finish</h2>
+<p>No label. The energy and the battery levels are what the car reported. The start and end times are as close as the reading interval allows: on a normal AC charge Faradio looks every ten minutes, so either one can be off by about that much. <b>Peak power</b> is the highest value Faradio happened to see.</p>
+
+<h2 id="already-in-progress">Already in progress</h2>
+<p>Faradio opened, or your Mac woke, when the car was already charging. The app says <b>Already in progress when Faradio started watching</b>.</p>
+<div class="scroll" role="region" tabindex="0" aria-label="Already in progress">
+<table>
+<thead><tr><th scope="col">Known, from the car</th><th scope="col">Estimated (≈)</th><th scope="col">Not known (—)</th></tr></thead>
+<tbody>
+<tr><th scope="row">Energy added, final level</th><td>Starting level</td><td>Start time, duration</td></tr>
+</tbody>
+</table>
+</div>
+<p>This one is confirmed on a real car.</p>
+
+<h2 id="inferred">Inferred</h2>
+<p><strong class="untested">Not confirmed on a real car</strong> Nobody saw the charge. Faradio had one reading before and one after, and the battery had gone up by at least three points without driving. The app says <b>Inferred</b> and shows a window of time instead of exact hours. The energy is the car’s own counter when it is available. If not, it is worked out from the percentage.</p>
+<p>A top-up of one or two points can go unnoticed.</p>
+
+<h2 id="in-progress">In progress</h2>
+<p>The charge is still going. It doesn’t count in <b>Costs</b> until it ends. If your Mac sleeps halfway through and the car keeps charging, Faradio continues the same session afterwards instead of counting the energy twice.</p>
+
+<h2 id="energy">What the energy figure means</h2>
+<p>It is the energy the car says it added to the battery, not what your meter delivered. Some is always lost on the way. <strong class="planned">Planned</strong> Showing wall, battery and loss side by side.</p>
+
+<h2 id="retention">Readings and history</h2>
+<p>Trips and charges are kept forever. The individual readings behind them are kept in full for 30 days. After that, Faradio keeps about one per hour plus every change between driving, charging and parked. This never changes a saved trip or charge.</p>
+
+<h2 id="not-yet">What you can’t do yet</h2>
+<ul>
+<li><strong class="planned">Planned</strong> Correct a charge, enter its real cost or mark it as free.</li>
+<li><strong class="planned">Planned</strong> Name the place. For now the app says <b>Unknown place</b>.</li>
+<li><strong class="planned">Planned</strong> Export the list. See <a href="export-backup.html">Export and backup</a>.</li>
+</ul>
+<nav class="pn" aria-label="Previous and next guide"><a href="screens.html"><small>Previous</small>Reading the screens</a><a href="costs.html"><small>Next</small>Costs and tariffs</a></nav>
+</article>
+
+<article class="L" lang="es-MX">
+<h1>Historial de carga y sus etiquetas</h1>
+<p class="lede">Una carga se puede ver de principio a fin, a medias o no verse. La etiqueta te dice cuál fue, para que sepas cuánto confiar en cada número.</p>
+<nav class="toc" aria-label="En esta página"><p>En esta página</p><ul><li><a href="#labels">La misma carga, de cuatro formas</a></li><li><a href="#seen">Vista de principio a fin</a></li><li><a href="#already-in-progress">Ya estaba en curso</a></li><li><a href="#inferred">Inferida</a></li><li><a href="#in-progress">En curso</a></li><li><a href="#energy">Qué significa la energía</a></li><li><a href="#retention">Lecturas e historial</a></li><li><a href="#not-yet">Lo que todavía no puedes hacer</a></li></ul></nav>
+
+<h2 id="es-labels">La misma carga, de cuatro formas</h2>
+<figure class="log">
+<ul>
+<li><span class="t">22:41</span><div><b>Vista de principio a fin</b><small>46% → 80%. Terminó a las 04:52.</small></div><p class="amt">25.5 kWh</p></li>
+<li class="hole"><span class="t">—</span><div><b>Ya estaba en curso cuando Faradio empezó a observar</b><small>≈ 46% → 80%. Terminó a las 04:52.</small></div><p class="amt">25.5 kWh<span class="tag">Inicio desconocido</span></p></li>
+<li class="hole"><span class="t">—</span><div><b>Inferido</b><small>46% → 80%. Entre las 22:30 y las 07:05.</small></div><p class="amt">≈ 25.5 kWh<span class="tag">Estimación</span></p></li>
+<li><span class="t">22:41</span><div><b>En curso</b><small>46% → 62%, hasta ahora.</small></div><p class="amt">12.0 kWh</p></li>
+</ul>
+<figcaption>Datos de ejemplo. Es una ilustración, no una captura.</figcaption>
+</figure>
+
+<h2 id="es-seen">Vista de principio a fin</h2>
+<p>Sin etiqueta. La energía y los niveles de batería son los que reportó el auto. Las horas de inicio y fin son tan precisas como lo permite el intervalo de lectura: en una carga AC normal, Faradio mira cada diez minutos, así que cualquiera de las dos puede variar más o menos eso. La <b>Potencia máxima</b> es el valor más alto que Faradio alcanzó a ver.</p>
+
+<h2 id="es-already-in-progress">Ya estaba en curso</h2>
+<p>Faradio se abrió, o tu Mac despertó, cuando el auto ya estaba cargando. La app dice <b>Ya estaba en curso cuando Faradio empezó a observar</b>.</p>
+<div class="scroll" role="region" tabindex="0" aria-label="Ya estaba en curso">
+<table>
+<thead><tr><th scope="col">Se sabe, por el auto</th><th scope="col">Estimado (≈)</th><th scope="col">No se sabe (—)</th></tr></thead>
+<tbody>
+<tr><th scope="row">Energía agregada, nivel final</th><td>Nivel inicial</td><td>Hora de inicio, duración</td></tr>
+</tbody>
+</table>
+</div>
+<p>Este caso está confirmado con un auto real.</p>
+
+<h2 id="es-inferred">Inferida</h2>
+<p><strong class="untested">Sin confirmar en un auto real</strong> Nadie vio la carga. Faradio tenía una lectura antes y otra después, y la batería había subido al menos tres puntos sin manejar. La app dice <b>Inferido</b> y muestra un rango de tiempo en lugar de horas exactas. La energía es la del contador del auto cuando está disponible. Si no, se calcula a partir del porcentaje.</p>
+<p>Una carga de uno o dos puntos puede pasar inadvertida.</p>
+
+<h2 id="es-in-progress">En curso</h2>
+<p>La carga sigue. No cuenta en <b>Costos</b> hasta que termina. Si tu Mac se duerme a la mitad y el auto sigue cargando, Faradio continúa después la misma sesión en lugar de contar dos veces la energía.</p>
+
+<h2 id="es-energy">Qué significa la energía</h2>
+<p>Es la energía que el auto dice haber agregado a la batería, no la que entregó tu medidor. Siempre se pierde algo en el camino. <strong class="planned">Planeado</strong> Mostrar pared, batería y pérdida lado a lado.</p>
+
+<h2 id="es-retention">Lecturas e historial</h2>
+<p>Los viajes y las cargas se conservan para siempre. Las lecturas individuales que hay detrás se guardan completas durante 30 días. Después, Faradio conserva más o menos una por hora y todos los cambios entre manejar, cargar y estar estacionado. Esto nunca cambia un viaje o una carga guardados.</p>
+
+<h2 id="es-not-yet">Lo que todavía no puedes hacer</h2>
+<ul>
+<li><strong class="planned">Planeado</strong> Corregir una carga, escribir su costo real o marcarla como gratis.</li>
+<li><strong class="planned">Planeado</strong> Nombrar el lugar. Por ahora la app dice <b>Lugar desconocido</b>.</li>
+<li><strong class="planned">Planeado</strong> Exportar la lista. Consulta <a href="export-backup.html">Exportar y respaldar</a>.</li>
+</ul>
+<nav class="pn" aria-label="Guía anterior y siguiente"><a href="screens.html"><small>Anterior</small>Cómo leer las pantallas</a><a href="costs.html"><small>Siguiente</small>Costos y tarifas</a></nav>
+</article>
+</main>
+</div>
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-nav"><a href="../"><span class="L" lang="en">Home</span><span class="L" lang="es-MX">Inicio</span></a> <a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a> <a href="./"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a> <span><span class="L" lang="en">Privacy notice and terms: coming</span><span class="L" lang="es-MX">Aviso de privacidad y términos: próximamente</span></span></p>
+    <p><span class="L" lang="en">Faradio works with Tesla vehicles through Tesla’s official Fleet API. Faradio is not affiliated with or endorsed by Tesla, Inc.</span><span class="L" lang="es-MX">Faradio funciona con vehículos Tesla a través de la Fleet API oficial de Tesla. Faradio no está afiliada a Tesla, Inc. ni cuenta con su respaldo.</span></p>
+    <p><span class="L" lang="en">This site uses no cookies and no trackers. It only remembers your language, in your own browser.</span><span class="L" lang="es-MX">Este sitio no usa cookies ni rastreadores. Solo recuerda tu idioma, en tu propio navegador.</span></p>
+    <p>© 2026 Soluciones en Redes Digitales S de RL de CV (SOREDI)</p>
+  </div>
+</footer>
+</body>
+</html>

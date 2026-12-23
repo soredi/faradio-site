@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-es="Solución de problemas · Faradio">Troubleshooting · Faradio</title>
+<meta name="description" content="The real messages Faradio shows, what each one means and what to do about it.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0E14" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://faradio.app/docs/troubleshooting">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Faradio">
+<meta property="og:title" content="Troubleshooting · Faradio">
+<meta property="og:description" content="The real messages Faradio shows, what each one means and what to do about it.">
+<meta property="og:url" content="https://faradio.app/docs/troubleshooting">
+<meta property="og:image" content="https://faradio.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="An amber car driving down a hill shaped like its battery level, towards a gap in the road.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../docs.css">
+<script src="../docs.js"></script>
+</head>
+<body class="doc">
+<a class="skip" href="#main"><span class="L" lang="en">Skip to content</span><span class="L" lang="es-MX">Saltar al contenido</span></a>
+<header class="bar">
+  <a class="mark" href="../" aria-label="Faradio"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M1 4 L13 11 V21 H1Z M20 15 L33 7 V21 H20Z"/></svg><span>Faradio</span></a>
+  <div class="bar-right">
+    <nav class="site" aria-label="Site" data-es-label="Sitio"><a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a><a href="./" aria-current="true"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a></nav>
+    <div class="lang" role="group" aria-label="Language" data-es-label="Idioma"><button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button><button type="button" data-lang="es" lang="es" aria-label="Español" aria-pressed="false">ES</button></div>
+  </div>
+</header>
+<div class="wrap shell">
+<details class="guides" open>
+<summary><span class="L" lang="en">All guides</span><span class="L" lang="es-MX">Todas las guías</span></summary>
+<script>if(innerWidth<960)document.currentScript.parentNode.open=false</script>
+<nav aria-label="Docs" data-es-label="Guías">
+<ul>
+<li><a href="./"><span class="L" lang="en">Overview</span><span class="L" lang="es-MX">Inicio</span></a></li>
+<li><a href="getting-started.html"><span class="L" lang="en">Getting started</span><span class="L" lang="es-MX">Primeros pasos</span></a></li>
+<li><a href="connect-your-car.html"><span class="L" lang="en">Connecting your car and the virtual key</span><span class="L" lang="es-MX">Conectar tu auto y la llave virtual</span></a></li>
+<li><a href="screens.html"><span class="L" lang="en">Reading the screens</span><span class="L" lang="es-MX">Cómo leer las pantallas</span></a></li>
+<li><a href="charging-history.html"><span class="L" lang="en">Charging history and its labels</span><span class="L" lang="es-MX">Historial de carga y sus etiquetas</span></a></li>
+<li><a href="costs.html"><span class="L" lang="en">Costs and tariffs</span><span class="L" lang="es-MX">Costos y tarifas</span></a></li>
+<li><a href="privacy-security.html"><span class="L" lang="en">Privacy and security</span><span class="L" lang="es-MX">Privacidad y seguridad</span></a></li>
+<li><a href="export-backup.html"><span class="L" lang="en">Export and backup</span><span class="L" lang="es-MX">Exportar y respaldar</span></a></li>
+<li><a href="plans.html"><span class="L" lang="en">Plans</span><span class="L" lang="es-MX">Planes</span></a></li>
+<li><a href="troubleshooting.html" aria-current="page"><span class="L" lang="en">Troubleshooting</span><span class="L" lang="es-MX">Solución de problemas</span></a></li>
+<li><a href="release-notes.html"><span class="L" lang="en">Release notes</span><span class="L" lang="es-MX">Notas de versión</span></a></li>
+<li><a href="roadmap.html"><span class="L" lang="en">Roadmap</span><span class="L" lang="es-MX">Lo que viene</span></a></li>
+</ul>
+</nav>
+</details>
+<main id="main" tabindex="-1">
+<article class="L" lang="en">
+<h1>Troubleshooting</h1>
+<p class="lede">These are the app’s own messages, word for word. Use your browser’s search (⌘F) to find yours.</p>
+<nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#car">The car</a></li><li><a href="#key">The virtual key</a></li><li><a href="#commands">Commands</a></li><li><a href="#account">Tesla account and connection</a></li><li><a href="#mac">Your Mac and your history</a></li><li><a href="#data">Something is missing or looks wrong</a></li><li><a href="#help">Still stuck?</a></li></ul></nav>
+
+<h2 id="car">The car</h2>
+<h3 id="asleep">The car is asleep or offline.</h3>
+<p>This is normal after the car has been parked for a while. You still see its last reading. Press <b>Wake</b> if you need live data.</p>
+<h3 id="didnt-wake">The car didn't wake up in time. It may have no signal; try again in a minute.</h3>
+<p>The car was asked to wake and didn’t answer in time. Parking garages with poor signal are the usual suspects. Check whether the Tesla app can reach it.</p>
+<h3 id="no-data">No data yet. The car is asleep; wake it to see its status.</h3>
+<p>Faradio hasn’t received a first reading. Press <b>Wake</b>, or wait until someone uses the car.</p>
+<h3 id="no-saved-data">Tesla has no saved data for this car yet.</h3>
+<p>There is nothing to show while the car sleeps. The next time it is awake, Faradio will read it.</p>
+<h3 id="saved-data-unsupported">This car doesn't support reading saved data.</h3>
+<p>Faradio can read this car only while it is awake.</p>
+<h3 id="busy">The car is busy. Try again in a few seconds.</h3>
+<p>The car is still working on something else. Wait and send the command again.</p>
+
+<h2 id="key">The virtual key</h2>
+<h3 id="not-paired">This car doesn't have the Faradio virtual key yet. Pair it and try again.</h3>
+<p><a href="connect-your-car.html#approve">Approve the key</a> in the Tesla app. Until then, reading works and commands don’t.</p>
+<h3 id="still-without-key">Still without the key: …. If you just approved it, wait a few minutes: Tesla can take a while to show it.</h3>
+<p>Wait a few minutes and press <b>Check again</b>. If it continues, check that you approved it for the right car, with a phone whose Tesla app has it.</p>
+<h3 id="key-off">Faradio's virtual key is turned off in this car. Turn it back on or add it again from the Tesla app.</h3>
+<p>The car knows the key but has it turned off. Review it on the <b>Locks</b> screen of the car.</p>
+<h3 id="keys-full">The car's key list is full. Remove a key before you add another.</h3>
+<p>Delete a key you don’t use on the <b>Locks</b> screen of the car, then approve Faradio’s.</p>
+
+<h2 id="commands">Commands</h2>
+<h3 id="unverified">The car's response couldn't be verified. The command may have gone through; check the car before you try again.</h3>
+<p>Look at the car, or refresh, before you repeat the command.</p>
+<h3 id="mobile-access">Mobile access is turned off in the car. Turn it on in Controls &gt; Safety.</h3>
+<p>The setting is on the car’s own screen. Without it, no app can reach the car.</p>
+<h3 id="moving">The car is moving: the trunk, frunk and windows are locked out.</h3>
+<p>It is a safety rule in Faradio. Try again once you have parked.</p>
+<h3 id="not-in-park">The car isn't in Park.</h3>
+<p>Put the car in Park and send the command again.</p>
+<h3 id="not-plugged">The car isn't plugged in to a charger.</h3>
+<p>Check the cable at both ends.</p>
+<h3 id="limit-reached">The battery already reached its charge limit.</h3>
+<p>Raise the <b>Charge limit</b> if you want to continue.</p>
+
+<h2 id="account">Tesla account and connection</h2>
+<h3 id="session">Your Tesla session expired or was revoked. Sign in again.</h3>
+<p>This happens if you changed your Tesla password or removed Faradio’s permission. Signing in again keeps your history.</p>
+<h3 id="region">Your Tesla account belongs to another region. Change it in Settings.</h3>
+<p>Open <b>Settings &gt; Account</b> and choose the region of your Tesla account.</p>
+<h3 id="rate-limit">Too many requests to Tesla. Try again later.</h3>
+<p>Tesla limits how many requests each app can make. Wait; pressing <b>Refresh</b> repeatedly doesn’t help.</p>
+<h3 id="tesla-down">Tesla's servers are having problems. Try again later.</h3>
+<p>The problem is on Tesla’s side. Your history isn’t affected.</p>
+<h3 id="no-internet">No internet connection.</h3>
+<p>Check your Mac’s connection. What you already recorded is still there.</p>
+<h3 id="port">Port … is in use by another app or by another sign-in. Close it and try again.</h3>
+<p>Tesla’s sign-in returns to the app through that port on your Mac. Finish or close the other sign-in and try again.</p>
+
+<h2 id="mac">Your Mac and your history</h2>
+<h3 id="keychain">This Mac's keychain couldn't be read. Unlock it and open Faradio again.</h3>
+<p>Restart your Mac or unlock the login keychain in Keychain Access.</p>
+<h3 id="history-unavailable">The history saved on your Mac couldn't be opened.</h3>
+<p>Quit Faradio and <a href="export-backup.html#by-hand">make a copy of the folder</a> before you try anything else. Don’t delete the file.</p>
+<h3 id="history-not-saved">The history couldn't be saved on your Mac.</h3>
+<p>Check that your disk has free space, then reopen Faradio.</p>
+<h3 id="unpriced">… have no known price and aren't included in the cost. Set your rate in Settings.</h3>
+<p>Enter your price in <b>Settings &gt; Electricity rate</b>. Faradio doesn’t invent one.</p>
+<h3 id="unexpected">Something went wrong. Try again. (…)</h3>
+<p>Try again. If it comes back, keep the code in parentheses. It holds only the type of failure and a number, no personal data.</p>
+
+<h2 id="data">Something is missing or looks wrong</h2>
+<h3 id="missing">A trip or a charge doesn’t appear</h3>
+<p>Faradio records only while it is open and the Mac is awake. It adds what it can work out later, marked <b>Inferred</b>. Movements under half a kilometre and top-ups of one or two points can go unnoticed.</p>
+<h3 id="bill">The cost doesn’t match my bill</h3>
+<p>It won’t match exactly: losses aren’t included and there is one flat price. <a href="costs.html#limits">What the cost leaves out</a>.</p>
+<h3 id="battery">The battery trend goes up and down</h3>
+<p>Temperature and rounding move each reading. Look at several weeks.</p>
+
+<h2 id="help">Still stuck?</h2>
+<p>There is no public support address yet. It will be published here before Faradio is offered to anyone.</p>
+<nav class="pn" aria-label="Previous and next guide"><a href="plans.html"><small>Previous</small>Plans</a><a href="release-notes.html"><small>Next</small>Release notes</a></nav>
+</article>
+
+<article class="L" lang="es-MX">
+<h1>Solución de problemas</h1>
+<p class="lede">Estos son los mensajes de la app, palabra por palabra. Usa la búsqueda de tu navegador (⌘F) para encontrar el tuyo.</p>
+<nav class="toc" aria-label="En esta página"><p>En esta página</p><ul><li><a href="#car">El auto</a></li><li><a href="#key">La llave virtual</a></li><li><a href="#commands">Comandos</a></li><li><a href="#account">Cuenta de Tesla y conexión</a></li><li><a href="#mac">Tu Mac y tu historial</a></li><li><a href="#data">Falta algo o se ve mal</a></li><li><a href="#help">¿Sigues con el problema?</a></li></ul></nav>
+
+<h2 id="es-car">El auto</h2>
+<h3 id="es-asleep">El auto está dormido o sin conexión.</h3>
+<p>Es normal cuando el auto lleva un rato estacionado. Sigues viendo su última lectura. Oprime <b>Despertar</b> si necesitas datos en vivo.</p>
+<h3 id="es-didnt-wake">El auto no despertó a tiempo. Puede estar sin señal; intenta de nuevo en un minuto.</h3>
+<p>Se le pidió despertar y no respondió a tiempo. Suele pasar en estacionamientos con mala señal. Revisa si la app de Tesla sí lo alcanza.</p>
+<h3 id="es-no-data">Sin datos todavía. El auto está dormido; despiértalo para ver su estado.</h3>
+<p>Faradio no ha recibido una primera lectura. Oprime <b>Despertar</b> o espera a que alguien use el auto.</p>
+<h3 id="es-no-saved-data">Tesla aún no tiene datos guardados de este auto.</h3>
+<p>No hay nada que mostrar mientras el auto duerme. La próxima vez que despierte, Faradio lo leerá.</p>
+<h3 id="es-saved-data-unsupported">Este auto no admite consultar datos guardados.</h3>
+<p>Faradio solo puede leer este auto cuando está despierto.</p>
+<h3 id="es-busy">El auto está ocupado. Intenta de nuevo en unos segundos.</h3>
+<p>El auto sigue ocupado con otra cosa. Espera y envía el comando otra vez.</p>
+
+<h2 id="es-key">La llave virtual</h2>
+<h3 id="es-not-paired">Este auto todavía no tiene la llave virtual de Faradio. Emparéjala e intenta de nuevo.</h3>
+<p><a href="connect-your-car.html#approve">Aprueba la llave</a> en la app de Tesla. Mientras tanto, la lectura funciona y los comandos no.</p>
+<h3 id="es-still-without-key">Todavía sin la llave: …. Si acabas de aprobarla, espera unos minutos: Tesla puede tardar en mostrarla.</h3>
+<p>Espera unos minutos y oprime <b>Comprobar de nuevo</b>. Si continúa, revisa que la hayas aprobado para el auto correcto, con un teléfono cuya app de Tesla lo tenga.</p>
+<h3 id="es-key-off">La llave virtual de Faradio está desactivada en este auto. Reactívala o vuelve a agregarla desde la app de Tesla.</h3>
+<p>El auto conoce la llave, pero la tiene desactivada. Revísala en la pantalla <b>Seguros</b> (Locks) del auto.</p>
+<h3 id="es-keys-full">La lista de llaves del auto está llena. Elimina una llave antes de agregar otra.</h3>
+<p>Borra una llave que no uses en la pantalla <b>Seguros</b> (Locks) del auto y luego aprueba la de Faradio.</p>
+
+<h2 id="es-commands">Comandos</h2>
+<h3 id="es-unverified">No se pudo verificar la respuesta del auto. Puede que el comando sí se haya ejecutado; revisa el auto antes de intentar de nuevo.</h3>
+<p>Mira el auto, o actualiza, antes de repetir el comando.</p>
+<h3 id="es-mobile-access">El acceso móvil está desactivado en el auto. Actívalo en Controles &gt; Seguridad.</h3>
+<p>El ajuste está en la pantalla del auto. Sin él, ninguna app puede comunicarse con el auto.</p>
+<h3 id="es-moving">El auto está en movimiento: cajuela, frunk y ventanas están bloqueados.</h3>
+<p>Es una regla de seguridad de Faradio. Intenta de nuevo cuando te hayas estacionado.</p>
+<h3 id="es-not-in-park">El auto no está en Park.</h3>
+<p>Pon el auto en Park y envía el comando otra vez.</p>
+<h3 id="es-not-plugged">El auto no está conectado a un cargador.</h3>
+<p>Revisa el cable en los dos extremos.</p>
+<h3 id="es-limit-reached">La batería ya llegó al límite de carga.</h3>
+<p>Sube el <b>Límite de carga</b> si quieres continuar.</p>
+
+<h2 id="es-account">Cuenta de Tesla y conexión</h2>
+<h3 id="es-session">Tu sesión con Tesla venció o fue revocada. Inicia sesión otra vez.</h3>
+<p>Pasa si cambiaste tu contraseña de Tesla o quitaste el permiso de Faradio. Al iniciar sesión otra vez conservas tu historial.</p>
+<h3 id="es-region">Tu cuenta de Tesla pertenece a otra región. Cámbiala en Ajustes.</h3>
+<p>Abre <b>Ajustes &gt; Cuenta</b> y elige la región de tu cuenta de Tesla.</p>
+<h3 id="es-rate-limit">Demasiadas solicitudes a Tesla. Intenta más tarde.</h3>
+<p>Tesla limita cuántas solicitudes puede hacer cada app. Espera; oprimir <b>Actualizar</b> varias veces no ayuda.</p>
+<h3 id="es-tesla-down">Los servidores de Tesla tienen problemas. Intenta más tarde.</h3>
+<p>El problema está del lado de Tesla. Tu historial no se ve afectado.</p>
+<h3 id="es-no-internet">No hay conexión a internet.</h3>
+<p>Revisa la conexión de tu Mac. Lo que ya se registró sigue ahí.</p>
+<h3 id="es-port">El puerto … está ocupado por otra app o por otro inicio de sesión en curso. Ciérralo e intenta de nuevo.</h3>
+<p>El inicio de sesión de Tesla regresa a la app por ese puerto de tu Mac. Termina o cierra el otro inicio de sesión e intenta de nuevo.</p>
+
+<h2 id="es-mac">Tu Mac y tu historial</h2>
+<h3 id="es-keychain">No se pudo leer el llavero de esta Mac. Desbloquéalo y vuelve a abrir Faradio.</h3>
+<p>Reinicia tu Mac o desbloquea el llavero de inicio de sesión en Acceso a Llaveros.</p>
+<h3 id="es-history-unavailable">No se pudo abrir el historial guardado en tu Mac.</h3>
+<p>Sal de Faradio y <a href="export-backup.html#by-hand">haz una copia de la carpeta</a> antes de intentar otra cosa. No borres el archivo.</p>
+<h3 id="es-history-not-saved">No se pudo guardar el historial en tu Mac.</h3>
+<p>Revisa que tu disco tenga espacio libre y vuelve a abrir Faradio.</p>
+<h3 id="es-unpriced">… no tienen precio conocido y no están en el costo. Define tu tarifa en Ajustes.</h3>
+<p>Escribe tu precio en <b>Ajustes &gt; Tarifa eléctrica</b>. Faradio no inventa uno.</p>
+<h3 id="es-unexpected">Ocurrió un problema inesperado. Intenta de nuevo. (…)</h3>
+<p>Intenta de nuevo. Si regresa, guarda el código entre paréntesis. Solo contiene el tipo de falla y un número, sin datos personales.</p>
+
+<h2 id="es-data">Falta algo o se ve mal</h2>
+<h3 id="es-missing">No aparece un viaje o una carga</h3>
+<p>Faradio solo registra mientras está abierta y la Mac está despierta. Después agrega lo que puede calcular, marcado como <b>Inferido</b>. Los movimientos de menos de medio kilómetro y las cargas de uno o dos puntos pueden pasar inadvertidos.</p>
+<h3 id="es-bill">El costo no coincide con mi recibo</h3>
+<p>No va a coincidir exacto: no incluye pérdidas y usa un solo precio fijo. <a href="costs.html#limits">Lo que el costo deja fuera</a>.</p>
+<h3 id="es-battery">La tendencia de batería sube y baja</h3>
+<p>La temperatura y el redondeo mueven cada lectura. Fíjate en varias semanas.</p>
+
+<h2 id="es-help">¿Sigues con el problema?</h2>
+<p>Todavía no hay un contacto público de soporte. Se publicará aquí antes de ofrecer Faradio a nadie.</p>
+<nav class="pn" aria-label="Guía anterior y siguiente"><a href="plans.html"><small>Anterior</small>Planes</a><a href="release-notes.html"><small>Siguiente</small>Notas de versión</a></nav>
+</article>
+</main>
+</div>
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-nav"><a href="../"><span class="L" lang="en">Home</span><span class="L" lang="es-MX">Inicio</span></a> <a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a> <a href="./"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a> <span><span class="L" lang="en">Privacy notice and terms: coming</span><span class="L" lang="es-MX">Aviso de privacidad y términos: próximamente</span></span></p>
+    <p><span class="L" lang="en">Faradio works with Tesla vehicles through Tesla’s official Fleet API. Faradio is not affiliated with or endorsed by Tesla, Inc.</span><span class="L" lang="es-MX">Faradio funciona con vehículos Tesla a través de la Fleet API oficial de Tesla. Faradio no está afiliada a Tesla, Inc. ni cuenta con su respaldo.</span></p>
+    <p><span class="L" lang="en">This site uses no cookies and no trackers. It only remembers your language, in your own browser.</span><span class="L" lang="es-MX">Este sitio no usa cookies ni rastreadores. Solo recuerda tu idioma, en tu propio navegador.</span></p>
+    <p>© 2026 Soluciones en Redes Digitales S de RL de CV (SOREDI)</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-es="Notas de versión · Faradio">Release notes · Faradio</title>
+<meta name="description" content="What changed in each Alpha version of Faradio, from 0.1.0 to 0.4.0.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0E14" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://faradio.app/docs/release-notes">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Faradio">
+<meta property="og:title" content="Release notes · Faradio">
+<meta property="og:description" content="What changed in each Alpha version of Faradio, from 0.1.0 to 0.4.0.">
+<meta property="og:url" content="https://faradio.app/docs/release-notes">
+<meta property="og:image" content="https://faradio.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="An amber car driving down a hill shaped like its battery level, towards a gap in the road.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../docs.css">
+<script src="../docs.js"></script>
+</head>
+<body class="doc">
+<a class="skip" href="#main"><span class="L" lang="en">Skip to content</span><span class="L" lang="es-MX">Saltar al contenido</span></a>
+<header class="bar">
+  <a class="mark" href="../" aria-label="Faradio"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M1 4 L13 11 V21 H1Z M20 15 L33 7 V21 H20Z"/></svg><span>Faradio</span></a>
+  <div class="bar-right">
+    <nav class="site" aria-label="Site" data-es-label="Sitio"><a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a><a href="./" aria-current="true"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a></nav>
+    <div class="lang" role="group" aria-label="Language" data-es-label="Idioma"><button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button><button type="button" data-lang="es" lang="es" aria-label="Español" aria-pressed="false">ES</button></div>
+  </div>
+</header>
+<div class="wrap shell">
+<details class="guides" open>
+<summary><span class="L" lang="en">All guides</span><span class="L" lang="es-MX">Todas las guías</span></summary>
+<script>if(innerWidth<960)document.currentScript.parentNode.open=false</script>
+<nav aria-label="Docs" data-es-label="Guías">
+<ul>
+<li><a href="./"><span class="L" lang="en">Overview</span><span class="L" lang="es-MX">Inicio</span></a></li>
+<li><a href="getting-started.html"><span class="L" lang="en">Getting started</span><span class="L" lang="es-MX">Primeros pasos</span></a></li>
+<li><a href="connect-your-car.html"><span class="L" lang="en">Connecting your car and the virtual key</span><span class="L" lang="es-MX">Conectar tu auto y la llave virtual</span></a></li>
+<li><a href="screens.html"><span class="L" lang="en">Reading the screens</span><span class="L" lang="es-MX">Cómo leer las pantallas</span></a></li>
+<li><a href="charging-history.html"><span class="L" lang="en">Charging history and its labels</span><span class="L" lang="es-MX">Historial de carga y sus etiquetas</span></a></li>
+<li><a href="costs.html"><span class="L" lang="en">Costs and tariffs</span><span class="L" lang="es-MX">Costos y tarifas</span></a></li>
+<li><a href="privacy-security.html"><span class="L" lang="en">Privacy and security</span><span class="L" lang="es-MX">Privacidad y seguridad</span></a></li>
+<li><a href="export-backup.html"><span class="L" lang="en">Export and backup</span><span class="L" lang="es-MX">Exportar y respaldar</span></a></li>
+<li><a href="plans.html"><span class="L" lang="en">Plans</span><span class="L" lang="es-MX">Planes</span></a></li>
+<li><a href="troubleshooting.html"><span class="L" lang="en">Troubleshooting</span><span class="L" lang="es-MX">Solución de problemas</span></a></li>
+<li><a href="release-notes.html" aria-current="page"><span class="L" lang="en">Release notes</span><span class="L" lang="es-MX">Notas de versión</span></a></li>
+<li><a href="roadmap.html"><span class="L" lang="en">Roadmap</span><span class="L" lang="es-MX">Lo que viene</span></a></li>
+</ul>
+</nav>
+</details>
+<main id="main" tabindex="-1">
+<article class="L" lang="en">
+<h1>Release notes</h1>
+<p class="lede">Every version so far is an Alpha and none has been released to the public. The newest comes first.</p>
+<nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#v0-4-0">0.4.0 Alpha</a></li><li><a href="#v0-3-0">0.3.0 Alpha</a></li><li><a href="#v0-2-0">0.2.0 Alpha</a></li><li><a href="#v0-1-0">0.1.0 Alpha</a></li></ul></nav>
+
+<h2 id="v0-4-0">0.4.0 Alpha</h2>
+<p>23 December 2026</p>
+<p>The first version tested with a real car: readings, the real image of the car, and signed locking and unlocking.</p>
+<ul>
+<li>Every setup step shows its own progress, result and error.</li>
+<li>Every failure shows a message. Unexpected ones include a short code.</li>
+<li>The status of the virtual key comes from Tesla, car by car. A command that fails because the key is missing opens the pairing screen.</li>
+<li>A charge that was already running is marked as such: estimated starting level, unknown start time and duration.</li>
+<li>The pairing instructions say that an additional driver can approve the key.</li>
+</ul>
+
+<h2 id="v0-3-0">0.3.0 Alpha</h2>
+<p>23 December 2026</p>
+<ul>
+<li>English by default, with Spanish in <b>Settings</b>. The switch is immediate, and dates, numbers and currency follow it.</li>
+<li>New colours on every screen, with one meaning for each.</li>
+<li><b>Low</b> and <b>Very low</b> battery labels, and a climate tile that shows whether the car is heating or cooling.</li>
+<li>Drafts of the plan screens in both languages. They aren’t connected to any store.</li>
+<li>The app is signed and uses Apple’s hardened runtime.</li>
+</ul>
+
+<h2 id="v0-2-0">0.2.0 Alpha</h2>
+<p>23 December 2026</p>
+<ul>
+<li>Real car images by model, paint and wheels.</li>
+<li>Nine sections with keyboard shortcuts.</li>
+<li>A schedule for asking for data that lets the car sleep.</li>
+<li>A first model of the plans, not connected to purchases.</li>
+<li>A widget prototype, which isn’t part of the app yet.</li>
+</ul>
+
+<h2 id="v0-1-0">0.1.0 Alpha</h2>
+<p>23 December 2026</p>
+<p>The first native Mac app: sign-in, vehicle status, signed commands, history on your Mac and the menu bar item.</p>
+<nav class="pn" aria-label="Previous and next guide"><a href="troubleshooting.html"><small>Previous</small>Troubleshooting</a><a href="roadmap.html"><small>Next</small>Roadmap</a></nav>
+</article>
+
+<article class="L" lang="es-MX">
+<h1>Notas de versión</h1>
+<p class="lede">Todas las versiones hasta ahora son Alpha y ninguna se ha publicado. La más reciente va primero.</p>
+<nav class="toc" aria-label="En esta página"><p>En esta página</p><ul><li><a href="#v0-4-0">0.4.0 Alpha</a></li><li><a href="#v0-3-0">0.3.0 Alpha</a></li><li><a href="#v0-2-0">0.2.0 Alpha</a></li><li><a href="#v0-1-0">0.1.0 Alpha</a></li></ul></nav>
+
+<h2 id="es-v0-4-0">0.4.0 Alpha</h2>
+<p>23 de diciembre de 2026</p>
+<p>La primera versión probada con un auto real: lecturas, la imagen real del auto y abrir y cerrar los seguros con comandos firmados.</p>
+<ul>
+<li>Cada paso de la configuración muestra su propio avance, resultado y error.</li>
+<li>Toda falla muestra un mensaje. Las inesperadas incluyen un código corto.</li>
+<li>El estado de la llave virtual viene de Tesla, auto por auto. Un comando que falla porque falta la llave abre la pantalla para emparejarla.</li>
+<li>Una carga que ya estaba en curso se marca así: nivel inicial estimado, hora de inicio y duración desconocidas.</li>
+<li>Las instrucciones para emparejar dicen que un conductor adicional puede aprobar la llave.</li>
+</ul>
+
+<h2 id="es-v0-3-0">0.3.0 Alpha</h2>
+<p>23 de diciembre de 2026</p>
+<ul>
+<li>Inglés de inicio y español en <b>Ajustes</b>. El cambio es inmediato, y las fechas, los números y la moneda lo siguen.</li>
+<li>Colores nuevos en todas las pantallas, con un significado para cada uno.</li>
+<li>Etiquetas de batería <b>Baja</b> y <b>Muy baja</b>, y un mosaico de clima que muestra si el auto calienta o enfría.</li>
+<li>Borradores de las pantallas de planes en los dos idiomas. No están conectados a ninguna tienda.</li>
+<li>La app está firmada y usa el hardened runtime de Apple.</li>
+</ul>
+
+<h2 id="es-v0-2-0">0.2.0 Alpha</h2>
+<p>23 de diciembre de 2026</p>
+<ul>
+<li>Imágenes reales del auto por modelo, pintura y rines.</li>
+<li>Nueve secciones con atajos de teclado.</li>
+<li>Un horario para pedir datos que deja dormir al auto.</li>
+<li>Un primer modelo de los planes, sin conexión a compras.</li>
+<li>Un prototipo de widget, que todavía no es parte de la app.</li>
+</ul>
+
+<h2 id="es-v0-1-0">0.1.0 Alpha</h2>
+<p>23 de diciembre de 2026</p>
+<p>La primera app nativa para Mac: inicio de sesión, estado del auto, comandos firmados, historial en tu Mac y el elemento de la barra de menús.</p>
+<nav class="pn" aria-label="Guía anterior y siguiente"><a href="troubleshooting.html"><small>Anterior</small>Solución de problemas</a><a href="roadmap.html"><small>Siguiente</small>Lo que viene</a></nav>
+</article>
+</main>
+</div>
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-nav"><a href="../"><span class="L" lang="en">Home</span><span class="L" lang="es-MX">Inicio</span></a> <a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a> <a href="./"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a> <span><span class="L" lang="en">Privacy notice and terms: coming</span><span class="L" lang="es-MX">Aviso de privacidad y términos: próximamente</span></span></p>
+    <p><span class="L" lang="en">Faradio works with Tesla vehicles through Tesla’s official Fleet API. Faradio is not affiliated with or endorsed by Tesla, Inc.</span><span class="L" lang="es-MX">Faradio funciona con vehículos Tesla a través de la Fleet API oficial de Tesla. Faradio no está afiliada a Tesla, Inc. ni cuenta con su respaldo.</span></p>
+    <p><span class="L" lang="en">This site uses no cookies and no trackers. It only remembers your language, in your own browser.</span><span class="L" lang="es-MX">Este sitio no usa cookies ni rastreadores. Solo recuerda tu idioma, en tu propio navegador.</span></p>
+    <p>© 2026 Soluciones en Redes Digitales S de RL de CV (SOREDI)</p>
+  </div>
+</footer>
+</body>
+</html>

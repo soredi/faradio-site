@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-es="Conectar tu auto y la llave virtual · Faradio">Connecting your car and the virtual key · Faradio</title>
+<meta name="description" content="What signing in allows, what the virtual key does, who can approve it, how to check it and how to remove it.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0E14" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://faradio.app/docs/connect-your-car">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Faradio">
+<meta property="og:title" content="Connecting your car and the virtual key · Faradio">
+<meta property="og:description" content="What signing in allows, what the virtual key does, who can approve it, how to check it and how to remove it.">
+<meta property="og:url" content="https://faradio.app/docs/connect-your-car">
+<meta property="og:image" content="https://faradio.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="An amber car driving down a hill shaped like its battery level, towards a gap in the road.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../docs.css">
+<script src="../docs.js"></script>
+</head>
+<body class="doc">
+<a class="skip" href="#main"><span class="L" lang="en">Skip to content</span><span class="L" lang="es-MX">Saltar al contenido</span></a>
+<header class="bar">
+  <a class="mark" href="../" aria-label="Faradio"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M1 4 L13 11 V21 H1Z M20 15 L33 7 V21 H20Z"/></svg><span>Faradio</span></a>
+  <div class="bar-right">
+    <nav class="site" aria-label="Site" data-es-label="Sitio"><a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a><a href="./" aria-current="true"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a></nav>
+    <div class="lang" role="group" aria-label="Language" data-es-label="Idioma"><button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button><button type="button" data-lang="es" lang="es" aria-label="Español" aria-pressed="false">ES</button></div>
+  </div>
+</header>
+<div class="wrap shell">
+<details class="guides" open>
+<summary><span class="L" lang="en">All guides</span><span class="L" lang="es-MX">Todas las guías</span></summary>
+<script>if(innerWidth<960)document.currentScript.parentNode.open=false</script>
+<nav aria-label="Docs" data-es-label="Guías">
+<ul>
+<li><a href="./"><span class="L" lang="en">Overview</span><span class="L" lang="es-MX">Inicio</span></a></li>
+<li><a href="getting-started.html"><span class="L" lang="en">Getting started</span><span class="L" lang="es-MX">Primeros pasos</span></a></li>
+<li><a href="connect-your-car.html" aria-current="page"><span class="L" lang="en">Connecting your car and the virtual key</span><span class="L" lang="es-MX">Conectar tu auto y la llave virtual</span></a></li>
+<li><a href="screens.html"><span class="L" lang="en">Reading the screens</span><span class="L" lang="es-MX">Cómo leer las pantallas</span></a></li>
+<li><a href="charging-history.html"><span class="L" lang="en">Charging history and its labels</span><span class="L" lang="es-MX">Historial de carga y sus etiquetas</span></a></li>
+<li><a href="costs.html"><span class="L" lang="en">Costs and tariffs</span><span class="L" lang="es-MX">Costos y tarifas</span></a></li>
+<li><a href="privacy-security.html"><span class="L" lang="en">Privacy and security</span><span class="L" lang="es-MX">Privacidad y seguridad</span></a></li>
+<li><a href="export-backup.html"><span class="L" lang="en">Export and backup</span><span class="L" lang="es-MX">Exportar y respaldar</span></a></li>
+<li><a href="plans.html"><span class="L" lang="en">Plans</span><span class="L" lang="es-MX">Planes</span></a></li>
+<li><a href="troubleshooting.html"><span class="L" lang="en">Troubleshooting</span><span class="L" lang="es-MX">Solución de problemas</span></a></li>
+<li><a href="release-notes.html"><span class="L" lang="en">Release notes</span><span class="L" lang="es-MX">Notas de versión</span></a></li>
+<li><a href="roadmap.html"><span class="L" lang="en">Roadmap</span><span class="L" lang="es-MX">Lo que viene</span></a></li>
+</ul>
+</nav>
+</details>
+<main id="main" tabindex="-1">
+<article class="L" lang="en">
+<h1>Connecting your car and the virtual key</h1>
+<p class="lede">Seeing your car and controlling it are two separate permissions. You can give the first and never give the second.</p>
+<nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#two-permissions">Two permissions</a></li><li><a href="#approve">Approve the key</a></li><li><a href="#status">Read the status</a></li><li><a href="#commands">What happens when you send a command</a></li><li><a href="#remove">Remove the key or the access</a></li></ul></nav>
+
+<h2 id="two-permissions">Two permissions</h2>
+<div class="scroll" role="region" tabindex="0" aria-label="Two permissions">
+<table>
+<thead><tr><th scope="col">What</th><th scope="col">Lets Faradio</th><th scope="col">Where you give it</th></tr></thead>
+<tbody>
+<tr><th scope="row">Your Tesla sign-in</th><td>Read the car’s data</td><td>Tesla’s own page, in your browser</td></tr>
+<tr><th scope="row">The virtual key</th><td>Send signed commands</td><td>The Tesla app, on a phone</td></tr>
+</tbody>
+</table>
+</div>
+<p>Without the key, Faradio still shows status, trips and charging.</p>
+
+<h2 id="approve">Approve the key</h2>
+<p class="note">Do this only when you are setting up Faradio. If a stranger sends you a pairing link, don’t approve it.</p>
+<ol>
+<li>In Faradio, open <b>Settings &gt; Virtual key</b>, or press <b>Pair…</b> on the notice at the top of the window.</li>
+<li>Scan the QR code with a phone whose Tesla app has this car. The code opens <code>https://tesla.com/_ak/faradio.app</code>.</li>
+<li>Approve the Faradio key in the Tesla app. Do it near the car.</li>
+<li>Back in Faradio, press <b>Check again</b>.</li>
+</ol>
+<p>The owner or any additional driver can approve it. If you have several cars, each one needs its own approval.</p>
+
+<h2 id="status">Read the status</h2>
+<div class="scroll" role="region" tabindex="0" aria-label="Read the status">
+<table>
+<thead><tr><th scope="col">Faradio says</th><th scope="col">It means</th></tr></thead>
+<tbody>
+<tr><th scope="row"><b>Key paired</b></th><td>The car accepts Faradio’s signed commands.</td></tr>
+<tr><th scope="row"><b>No key needed</b></th><td>This car takes commands without a virtual key.</td></tr>
+<tr><th scope="row"><b>Key not paired</b></th><td>The car doesn’t have the key yet.</td></tr>
+<tr><th scope="row"><b>Not checked yet</b></th><td>Faradio hasn’t asked Tesla, or Tesla didn’t say.</td></tr>
+</tbody>
+</table>
+</div>
+<p>Tesla can take a few minutes to show a new key. The status comes from Tesla, car by car. You can’t mark it by hand.</p>
+
+<h2 id="commands">What happens when you send a command</h2>
+<p>Faradio signs the command, and the car checks the signature. If the car is asleep, Faradio wakes it first. A failed command always shows a message; you’ll find them in <a href="troubleshooting.html">Troubleshooting</a>.</p>
+<p>These ask you to confirm: <b>Unlock</b>, <b>Open trunk</b>, <b>Open frunk</b>, <b>Vent windows</b> and <b>Close windows</b>. The last four don’t work while the car is moving.</p>
+<p>Locking and unlocking are confirmed on a real car. <strong class="untested">Not confirmed on a real car</strong> The other commands are built, but we haven’t confirmed them yet.</p>
+
+<h2 id="remove">Remove the key or the access</h2>
+<ul>
+<li><b>In the car:</b> delete the key on the <b>Locks</b> screen. Faradio can no longer send it commands.</li>
+<li><b>From anywhere:</b> in your Tesla account’s security settings, remove the app’s permission. That stops reading and commands.</li>
+<li><b>In Faradio:</b> <b>Settings &gt; Sign out…</b> ends the session on this Mac. It doesn’t remove the key from the car.</li>
+</ul>
+<nav class="pn" aria-label="Previous and next guide"><a href="getting-started.html"><small>Previous</small>Getting started</a><a href="screens.html"><small>Next</small>Reading the screens</a></nav>
+</article>
+
+<article class="L" lang="es-MX">
+<h1>Conectar tu auto y la llave virtual</h1>
+<p class="lede">Ver tu auto y controlarlo son dos permisos distintos. Puedes dar el primero y nunca dar el segundo.</p>
+<nav class="toc" aria-label="En esta página"><p>En esta página</p><ul><li><a href="#two-permissions">Dos permisos</a></li><li><a href="#approve">Aprueba la llave</a></li><li><a href="#status">Lee el estado</a></li><li><a href="#commands">Qué pasa cuando envías un comando</a></li><li><a href="#remove">Quita la llave o el acceso</a></li></ul></nav>
+
+<h2 id="es-two-permissions">Dos permisos</h2>
+<div class="scroll" role="region" tabindex="0" aria-label="Dos permisos">
+<table>
+<thead><tr><th scope="col">Qué</th><th scope="col">Le permite a Faradio</th><th scope="col">Dónde lo das</th></tr></thead>
+<tbody>
+<tr><th scope="row">Tu inicio de sesión de Tesla</th><td>Leer los datos del auto</td><td>En la página de Tesla, en tu navegador</td></tr>
+<tr><th scope="row">La llave virtual</th><td>Enviar comandos firmados</td><td>En la app de Tesla, en un teléfono</td></tr>
+</tbody>
+</table>
+</div>
+<p>Sin la llave, Faradio de todos modos muestra el estado, los viajes y las cargas.</p>
+
+<h2 id="es-approve">Aprueba la llave</h2>
+<p class="note">Hazlo solo cuando estés configurando Faradio. Si un desconocido te manda un enlace para emparejar, no lo apruebes.</p>
+<ol>
+<li>En Faradio, abre <b>Ajustes &gt; Llave virtual</b>, u oprime <b>Emparejar…</b> en el aviso de la parte superior de la ventana.</li>
+<li>Escanea el código QR con un teléfono cuya app de Tesla tenga este auto. El código abre <code>https://tesla.com/_ak/faradio.app</code>.</li>
+<li>Aprueba la llave de Faradio en la app de Tesla. Hazlo cerca del auto.</li>
+<li>De vuelta en Faradio, oprime <b>Comprobar de nuevo</b>.</li>
+</ol>
+<p>Puede aprobarla el propietario o cualquier conductor adicional. Si tienes varios autos, cada uno necesita su propia aprobación.</p>
+
+<h2 id="es-status">Lee el estado</h2>
+<div class="scroll" role="region" tabindex="0" aria-label="Lee el estado">
+<table>
+<thead><tr><th scope="col">Faradio dice</th><th scope="col">Significa</th></tr></thead>
+<tbody>
+<tr><th scope="row"><b>Llave emparejada</b></th><td>El auto acepta los comandos firmados de Faradio.</td></tr>
+<tr><th scope="row"><b>No necesita llave</b></th><td>Este auto recibe comandos sin llave virtual.</td></tr>
+<tr><th scope="row"><b>Llave sin emparejar</b></th><td>El auto todavía no tiene la llave.</td></tr>
+<tr><th scope="row"><b>Sin comprobar</b></th><td>Faradio no le ha preguntado a Tesla, o Tesla no lo indicó.</td></tr>
+</tbody>
+</table>
+</div>
+<p>Tesla puede tardar unos minutos en mostrar una llave nueva. El estado viene de Tesla, auto por auto. No se puede marcar a mano.</p>
+
+<h2 id="es-commands">Qué pasa cuando envías un comando</h2>
+<p>Faradio firma el comando y el auto revisa la firma. Si el auto está dormido, Faradio lo despierta primero. Un comando que falla siempre muestra un mensaje; están en <a href="troubleshooting.html">Solución de problemas</a>.</p>
+<p>Estos te piden confirmar: <b>Abrir seguros</b>, <b>Abrir cajuela</b>, <b>Abrir frunk</b>, <b>Ventilar ventanas</b> y <b>Cerrar ventanas</b>. Los últimos cuatro no funcionan con el auto en movimiento.</p>
+<p>Abrir y cerrar los seguros está confirmado con un auto real. <strong class="untested">Sin confirmar en un auto real</strong> Los demás comandos están hechos, pero todavía no los confirmamos.</p>
+
+<h2 id="es-remove">Quita la llave o el acceso</h2>
+<ul>
+<li><b>En el auto:</b> borra la llave en la pantalla <b>Seguros</b> (Locks). Faradio ya no podrá enviarle comandos.</li>
+<li><b>Desde cualquier lugar:</b> en los ajustes de seguridad de tu cuenta de Tesla, quita el permiso de la app. Eso detiene la lectura y los comandos.</li>
+<li><b>En Faradio:</b> <b>Ajustes &gt; Cerrar sesión…</b> termina la sesión en esta Mac. No quita la llave del auto.</li>
+</ul>
+<nav class="pn" aria-label="Guía anterior y siguiente"><a href="getting-started.html"><small>Anterior</small>Primeros pasos</a><a href="screens.html"><small>Siguiente</small>Cómo leer las pantallas</a></nav>
+</article>
+</main>
+</div>
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-nav"><a href="../"><span class="L" lang="en">Home</span><span class="L" lang="es-MX">Inicio</span></a> <a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a> <a href="./"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a> <span><span class="L" lang="en">Privacy notice and terms: coming</span><span class="L" lang="es-MX">Aviso de privacidad y términos: próximamente</span></span></p>
+    <p><span class="L" lang="en">Faradio works with Tesla vehicles through Tesla’s official Fleet API. Faradio is not affiliated with or endorsed by Tesla, Inc.</span><span class="L" lang="es-MX">Faradio funciona con vehículos Tesla a través de la Fleet API oficial de Tesla. Faradio no está afiliada a Tesla, Inc. ni cuenta con su respaldo.</span></p>
+    <p><span class="L" lang="en">This site uses no cookies and no trackers. It only remembers your language, in your own browser.</span><span class="L" lang="es-MX">Este sitio no usa cookies ni rastreadores. Solo recuerda tu idioma, en tu propio navegador.</span></p>
+    <p>© 2026 Soluciones en Redes Digitales S de RL de CV (SOREDI)</p>
+  </div>
+</footer>
+</body>
+</html>

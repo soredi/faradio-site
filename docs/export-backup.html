@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-es="Exportar y respaldar · Faradio">Export and backup · Faradio</title>
+<meta name="description" content="How to copy your Faradio history by hand today, and the planned export and automatic backup to your own iCloud.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0E14" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://faradio.app/docs/export-backup">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Faradio">
+<meta property="og:title" content="Export and backup · Faradio">
+<meta property="og:description" content="How to copy your Faradio history by hand today, and the planned export and automatic backup to your own iCloud.">
+<meta property="og:url" content="https://faradio.app/docs/export-backup">
+<meta property="og:image" content="https://faradio.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="An amber car driving down a hill shaped like its battery level, towards a gap in the road.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../docs.css">
+<script src="../docs.js"></script>
+</head>
+<body class="doc">
+<a class="skip" href="#main"><span class="L" lang="en">Skip to content</span><span class="L" lang="es-MX">Saltar al contenido</span></a>
+<header class="bar">
+  <a class="mark" href="../" aria-label="Faradio"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M1 4 L13 11 V21 H1Z M20 15 L33 7 V21 H20Z"/></svg><span>Faradio</span></a>
+  <div class="bar-right">
+    <nav class="site" aria-label="Site" data-es-label="Sitio"><a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a><a href="./" aria-current="true"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a></nav>
+    <div class="lang" role="group" aria-label="Language" data-es-label="Idioma"><button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button><button type="button" data-lang="es" lang="es" aria-label="Español" aria-pressed="false">ES</button></div>
+  </div>
+</header>
+<div class="wrap shell">
+<details class="guides" open>
+<summary><span class="L" lang="en">All guides</span><span class="L" lang="es-MX">Todas las guías</span></summary>
+<script>if(innerWidth<960)document.currentScript.parentNode.open=false</script>
+<nav aria-label="Docs" data-es-label="Guías">
+<ul>
+<li><a href="./"><span class="L" lang="en">Overview</span><span class="L" lang="es-MX">Inicio</span></a></li>
+<li><a href="getting-started.html"><span class="L" lang="en">Getting started</span><span class="L" lang="es-MX">Primeros pasos</span></a></li>
+<li><a href="connect-your-car.html"><span class="L" lang="en">Connecting your car and the virtual key</span><span class="L" lang="es-MX">Conectar tu auto y la llave virtual</span></a></li>
+<li><a href="screens.html"><span class="L" lang="en">Reading the screens</span><span class="L" lang="es-MX">Cómo leer las pantallas</span></a></li>
+<li><a href="charging-history.html"><span class="L" lang="en">Charging history and its labels</span><span class="L" lang="es-MX">Historial de carga y sus etiquetas</span></a></li>
+<li><a href="costs.html"><span class="L" lang="en">Costs and tariffs</span><span class="L" lang="es-MX">Costos y tarifas</span></a></li>
+<li><a href="privacy-security.html"><span class="L" lang="en">Privacy and security</span><span class="L" lang="es-MX">Privacidad y seguridad</span></a></li>
+<li><a href="export-backup.html" aria-current="page"><span class="L" lang="en">Export and backup</span><span class="L" lang="es-MX">Exportar y respaldar</span></a></li>
+<li><a href="plans.html"><span class="L" lang="en">Plans</span><span class="L" lang="es-MX">Planes</span></a></li>
+<li><a href="troubleshooting.html"><span class="L" lang="en">Troubleshooting</span><span class="L" lang="es-MX">Solución de problemas</span></a></li>
+<li><a href="release-notes.html"><span class="L" lang="en">Release notes</span><span class="L" lang="es-MX">Notas de versión</span></a></li>
+<li><a href="roadmap.html"><span class="L" lang="en">Roadmap</span><span class="L" lang="es-MX">Lo que viene</span></a></li>
+</ul>
+</nav>
+</details>
+<main id="main" tabindex="-1">
+<article class="L" lang="en">
+<h1>Export and backup</h1>
+<p class="lede">The Alpha has no export button and makes no backups. Your history is one standard file, so you can copy it yourself today.</p>
+<nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#export">Export</a></li><li><a href="#automatic">Automatic backup</a></li><li><a href="#by-hand">Copy it by hand</a></li><li><a href="#restore">Restore</a></li></ul></nav>
+
+<h2 id="export">Export</h2>
+<p><strong class="planned">Planned</strong> A button to export everything, on any plan or none, in CSV, JSON and SQLite. Estimates will keep their label in the exported file.</p>
+<p>Until then, the history is a SQLite database that many free tools can open. Always work on a copy.</p>
+
+<h2 id="automatic">Automatic backup</h2>
+<p><strong class="planned">Planned</strong> Two destinations, and both are yours:</p>
+<ul>
+<li><b>Your own iCloud</b>, as the main backup.</li>
+<li><b>A folder you choose</b>, such as an external disk, with automatic copies.</li>
+</ul>
+<p>Never SOREDI’s servers. We are still designing how to restore on a new Mac and what happens if two Macs record the same car.</p>
+
+<h2 id="by-hand">Copy it by hand</h2>
+<ol>
+<li>Quit Faradio, so the file is complete.</li>
+<li>In Finder, choose <b>Go &gt; Go to Folder…</b> and enter <code>~/Library/Application Support/Faradio/</code>.</li>
+<li>Copy everything there to another disk. If you see files ending in <code>-wal</code> or <code>-shm</code>, copy them too.</li>
+</ol>
+<p>Time Machine also includes this folder unless you excluded it.</p>
+<p class="note">The copy contains the places your car has been, without encryption. Keep it somewhere safe.</p>
+
+<h2 id="restore">Restore</h2>
+<p>There is no restore button, and we haven’t tested restoring by hand. If you try it, keep the original copy untouched.</p>
+<p>A copy of the history doesn’t include your Tesla session or the command key, so on another Mac you would have to set up Faradio again.</p>
+<nav class="pn" aria-label="Previous and next guide"><a href="privacy-security.html"><small>Previous</small>Privacy and security</a><a href="plans.html"><small>Next</small>Plans</a></nav>
+</article>
+
+<article class="L" lang="es-MX">
+<h1>Exportar y respaldar</h1>
+<p class="lede">La Alpha no tiene botón para exportar ni hace respaldos. Tu historial es un archivo estándar, así que hoy puedes copiarlo tú.</p>
+<nav class="toc" aria-label="En esta página"><p>En esta página</p><ul><li><a href="#export">Exportar</a></li><li><a href="#automatic">Respaldo automático</a></li><li><a href="#by-hand">Cópialo a mano</a></li><li><a href="#restore">Restaurar</a></li></ul></nav>
+
+<h2 id="es-export">Exportar</h2>
+<p><strong class="planned">Planeado</strong> Un botón para exportar todo, con cualquier plan o sin ninguno, en CSV, JSON y SQLite. Lo estimado conservará su etiqueta en el archivo exportado.</p>
+<p>Mientras tanto, el historial es una base de datos SQLite que muchas herramientas gratuitas pueden abrir. Trabaja siempre sobre una copia.</p>
+
+<h2 id="es-automatic">Respaldo automático</h2>
+<p><strong class="planned">Planeado</strong> Dos destinos, y los dos son tuyos:</p>
+<ul>
+<li><b>Tu propio iCloud</b>, como respaldo principal.</li>
+<li><b>Una carpeta que elijas</b>, por ejemplo en un disco externo, con copias automáticas.</li>
+</ul>
+<p>Nunca los servidores de SOREDI. Todavía estamos diseñando cómo restaurar en una Mac nueva y qué pasa si dos Macs registran el mismo auto.</p>
+
+<h2 id="es-by-hand">Cópialo a mano</h2>
+<ol>
+<li>Sal de Faradio, para que el archivo esté completo.</li>
+<li>En el Finder, elige <b>Ir &gt; Ir a la carpeta…</b> y escribe <code>~/Library/Application Support/Faradio/</code>.</li>
+<li>Copia todo lo que haya ahí a otro disco. Si ves archivos que terminan en <code>-wal</code> o <code>-shm</code>, cópialos también.</li>
+</ol>
+<p>Time Machine también incluye esta carpeta, salvo que la hayas excluido.</p>
+<p class="note">La copia contiene los lugares donde ha estado tu auto, sin cifrar. Guárdala en un lugar seguro.</p>
+
+<h2 id="es-restore">Restaurar</h2>
+<p>No hay botón para restaurar, y no hemos probado hacerlo a mano. Si lo intentas, conserva intacta la copia original.</p>
+<p>Una copia del historial no incluye tu sesión de Tesla ni la llave de comandos, así que en otra Mac tendrías que configurar Faradio de nuevo.</p>
+<nav class="pn" aria-label="Guía anterior y siguiente"><a href="privacy-security.html"><small>Anterior</small>Privacidad y seguridad</a><a href="plans.html"><small>Siguiente</small>Planes</a></nav>
+</article>
+</main>
+</div>
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-nav"><a href="../"><span class="L" lang="en">Home</span><span class="L" lang="es-MX">Inicio</span></a> <a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a> <a href="./"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a> <span><span class="L" lang="en">Privacy notice and terms: coming</span><span class="L" lang="es-MX">Aviso de privacidad y términos: próximamente</span></span></p>
+    <p><span class="L" lang="en">Faradio works with Tesla vehicles through Tesla’s official Fleet API. Faradio is not affiliated with or endorsed by Tesla, Inc.</span><span class="L" lang="es-MX">Faradio funciona con vehículos Tesla a través de la Fleet API oficial de Tesla. Faradio no está afiliada a Tesla, Inc. ni cuenta con su respaldo.</span></p>
+    <p><span class="L" lang="en">This site uses no cookies and no trackers. It only remembers your language, in your own browser.</span><span class="L" lang="es-MX">Este sitio no usa cookies ni rastreadores. Solo recuerda tu idioma, en tu propio navegador.</span></p>
+    <p>© 2026 Soluciones en Redes Digitales S de RL de CV (SOREDI)</p>
+  </div>
+</footer>
+</body>
+</html>

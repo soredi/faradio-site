@@ -1,0 +1,98 @@
+/* FAQ and docs. Loads after style.css and reuses its tokens; the home page doesn't load this file. */
+
+/* Both languages are in the page. docs.js sets the class before the first paint; without it, English shows. */
+html:not(.es) .L[lang|="es"],html.es .L[lang="en"]{display:none}
+
+.doc h1{font-size:clamp(2.1rem,5vw,3.5rem);line-height:1.02;max-width:16em}
+.doc h2{font-size:1.75rem;line-height:1.12;margin-top:3.25rem}
+.doc h3{font-size:1.25rem;line-height:1.25;margin-top:2rem;text-wrap:pretty}
+.doc main{min-width:0;outline:0}
+.doc [id]{scroll-margin-top:4rem}
+.doc a{color:var(--brand);text-underline-offset:.18em}
+.doc .bar a,.doc .skip{color:inherit} .doc .skip{color:var(--on-amber)}
+.doc .lede{max-width:40rem;margin-top:1rem;font-size:1.1875rem;color:var(--ink2)}
+
+.shell{display:grid;grid-template-columns:15rem minmax(0,46rem);gap:clamp(2rem,6vw,6rem);padding-block:clamp(2rem,5vw,3.75rem) 5rem;align-items:start}
+.solo{grid-template-columns:minmax(0,50rem)}
+
+article>p,article>ul,article>ol,.a>p{max-width:42rem;margin-top:.9rem}
+article>ul:not(.cards),article>ol{padding-left:1.35rem}
+article>ul:not(.cards){list-style:disc} article>ol{list-style:decimal}
+article>ul:not(.cards) li,article>ol li{margin-top:.45rem;padding-left:.2rem}
+article li::marker{color:var(--ink2)}
+code{font:.9em/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--tile);padding:.1em .3em;border-radius:4px;overflow-wrap:anywhere}
+
+/* Filled means planned; dashed means built but unconfirmed, like the dashed marks for estimates on the home page */
+.planned,.untested{display:inline-block;font:600 .8125rem/1.5 var(--text);padding:0 .45em;border-radius:3px;white-space:nowrap}
+.planned{background:var(--amber);color:var(--on-amber)}
+.untested{border:1px dashed var(--ink2);color:var(--ink2)}
+.note{padding:.85rem 1rem;background:var(--tile);border-radius:8px}
+
+/* Sidebar */
+.guides{position:sticky;top:4.5rem;font-size:.9688rem;line-height:1.35}
+.guides summary{display:none}
+.guides a{display:block;padding:.45rem .8rem;color:var(--ink2);text-decoration:none;border-left:3px solid var(--line)}
+.guides a:hover{color:var(--ink)}
+.guides [aria-current]{color:var(--ink);font-weight:700;border-color:var(--amber)}
+
+.toc{margin-top:1.75rem;padding-block:.9rem;border-block:1px solid var(--line);font-size:.9688rem}
+.toc p{font-weight:700} .toc ul{columns:2;column-gap:2rem;margin-top:.3rem}
+.toc li{break-inside:avoid;padding:.2rem 0}
+
+.cards{display:grid;gap:0;max-width:42rem}
+.cards li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:.1rem 1.5rem;padding:.8rem 0;border-bottom:1px solid var(--line)}
+.cards a{font-weight:700} .cards span{color:var(--ink2)}
+
+.scroll{position:relative;overflow-x:auto;margin-top:1.2rem}
+table{border-collapse:collapse;width:100%;font-size:.9688rem;line-height:1.4;font-variant-numeric:tabular-nums}
+th,td{text-align:left;vertical-align:top;padding:.6rem 1rem .6rem 0;border-bottom:1px solid var(--line)}
+thead th,thead td{border-bottom:3px solid var(--ink)} tbody th{font-weight:600}
+.wide{min-width:34rem} .no{color:var(--ink2)}
+
+.doc .log{margin-top:1.25rem} .doc .log ul{border-top:3px solid var(--ink)}
+.log .t{font:700 1.15rem/1.35 var(--display);font-variant-numeric:tabular-nums}
+.doc .hole{margin-inline:0}
+.log figcaption{padding-top:.7rem;color:var(--ink2);font-size:.9375rem}
+
+.pn{display:flex;justify-content:space-between;gap:1.5rem;margin-top:4rem;padding-top:1.25rem;border-top:1px solid var(--line)}
+.pn a{font-weight:700;text-decoration:none} .pn a:hover{text-decoration:underline} .pn a+a,.pn span+a{text-align:right} .pn small{display:block;color:var(--ink2);font-weight:400}
+
+/* FAQ */
+.find{margin-top:2rem} .find label{display:block;font-weight:600}
+.find input{width:100%;height:3rem;margin-top:.4rem;padding:0 .9rem;font:inherit;color:inherit;background:var(--card);border:1px solid var(--ink2);border-radius:8px}
+.find p{min-height:1.6em;margin-top:.4rem;color:var(--ink2);font-size:.9375rem}
+.group{margin-top:2.75rem} .group h2{margin:0 0 .6rem} .js .group:first-of-type{margin-top:1.25rem}
+.group details{border-top:1px solid var(--line)} .group details:last-child{border-bottom:1px solid var(--line)}
+.group summary{display:flex;gap:1rem;justify-content:space-between;align-items:center;padding:.8rem 0;min-height:2.75rem;cursor:pointer;list-style:none}
+.group summary::-webkit-details-marker{display:none}
+.group summary h3{margin:0;font:600 1.0625rem/1.4 var(--text)}
+.group summary::after{content:"";flex:none;width:.55rem;height:.55rem;margin-right:.35rem;border:solid var(--ink2);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.group [open]>summary::after{transform:rotate(-135deg)}
+.a{padding-bottom:1.25rem} .a>p:first-child{margin-top:0}
+.doc .perma{font-size:.875rem;margin-top:.7rem} .doc .perma a{color:var(--ink2)}
+.doc [hidden]{display:none}
+
+@media (max-width:59.99rem){
+  .shell{grid-template-columns:minmax(0,1fr);gap:1.75rem;padding-top:1.25rem}
+  .guides{position:static}
+  .guides summary{display:list-item;min-height:2.75rem;padding:.6rem 0;font-weight:600;cursor:pointer;border-bottom:1px solid var(--line)}
+  .guides nav{padding-top:.6rem}
+}
+@media (max-width:40rem){
+  .doc .log li{grid-template-columns:3rem 1fr} .doc .amt{grid-column:2;text-align:left} .doc .tag{display:inline-block;margin-left:.75rem}
+  .toc ul{columns:1} .cards li{grid-template-columns:1fr}
+  .doc h2{font-size:1.5rem;margin-top:2.75rem}
+}
+
+@media print{
+  :root{--page:#fff;--card:#fff;--tile:#f1f1f1;--ink:#000;--ink2:#444;--line:#bbb;--brand:#000;color-scheme:light}
+  body{font-size:10.5pt}
+  .bar,.skip,.guides,.toc,.pn,.find,.perma,.foot-nav{display:none!important}
+  .shell{display:block;padding:0} .wrap{padding-inline:0}
+  .doc h1{font-size:24pt} .doc h2{font-size:15pt;margin-top:18pt} .doc h3{font-size:12pt;margin-top:10pt}
+  h2,h3,summary{break-after:avoid} tr,.note,.log li{break-inside:avoid}
+  .scroll{overflow:visible} .wide{min-width:0}
+  .group summary::after{display:none}
+  .planned{background:none;color:#000;border:1px solid #000}
+  article a[href^="http"]::after{content:" (" attr(href) ")";font-size:.85em;overflow-wrap:anywhere}
+}
