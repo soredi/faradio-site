@@ -31,7 +31,7 @@ const ES = {
   costP:'La CFE cobra más por cada escalón de consumo. Si tu promedio de 12 meses rebasa el límite, toda la casa pasa a tarifa DAC, la de alto consumo, y pierde el subsidio. DAC Guard lleva ese promedio por ti y te dice cuántos kWh te quedan.',
   limit:'Límite DAC, 250 kWh', axisY:'Cada escalón es el precio por kWh; el área es el recibo.',
   kwhL:'Carga del auto en casa, al mes', r1:'Cada kilómetro cuesta', r2:'El auto suma al recibo', r3:'Te queda antes de DAC',
-  costF:'Es una ilustración, no una cotización. Tarifa 1 con consumo parejo todo el año, precios de noviembre de 2026 con IVA, una casa que usa 150 kWh al mes y un auto que toma 16.7 kWh de la pared por cada 100 km. Los precios y límites cambian por región y temporada; Faradio usará los de tu recibo.',
+  costF:'Es una ilustración, no una cotización. Precios de CFE de Tarifa 1 y DAC (región Central) de diciembre de 2026 más 16% de IVA, con consumo parejo todo el año, una casa que usa 150 kWh al mes y un auto que toma 16.7 kWh de la pared por cada 100 km. Los precios cambian cada mes, y la tarifa, la región y la temporada dependen de dónde vives; Faradio usará los de tu recibo.',
   honH:'Si Faradio no sabe algo, te lo dice.',
   s1b:'La salud de la batería es un rango.', s1:'“Entre 86 y 91%” se ve menos bonito que “89%”, pero es lo que las lecturas permiten afirmar.',
   s2b:'La pared y la batería no dicen lo mismo.', s2:'Pagas 15 kWh y llegan 13.5. Ves los dos números, y también lo que se perdió.',
@@ -66,7 +66,7 @@ const L = {
     onN:'Recording live.', offN:'Look at the list: same five entries, still open, still exportable. Live recording, new cost analysis and alerts have stopped. Logging carries on at the Free level.',
     count:n=>`Faradio has woken your car ${n} ${n===1?'time':'times'} this month${n?', because you asked':''}.`,
     wake:'Wake it and refresh', waking:'Awake. Letting it go back to sleep…',
-    v:{ok:'Tariff 1, with room to spare.',near:'Tariff 1. It still fits, but DAC is close.',at:'Exactly at the limit. One more kWh on average and the house moves to DAC.',dac:'DAC. Every kWh in the house now costs MX$7.97, plus a fixed MX$169 a month.'},
+    v:{ok:'Tariff 1, with room to spare.',near:'Tariff 1. It still fits, but DAC is close.',at:'Exactly at the limit. One more kWh on average and the house moves to DAC.',dac:'DAC. Every kWh in the house now costs MX$7.93, plus a fixed MX$172 a month.'},
     over:n=>`${n} kWh over`
   },
   es:{
@@ -79,7 +79,7 @@ const L = {
     onN:'Registrando en vivo.', offN:'Mira la lista: las mismas cinco entradas, abiertas y listas para exportar. Se detuvieron el registro en vivo, los costos nuevos y las alertas. El registro sigue al nivel de Free.',
     count:n=>`Faradio ha despertado a tu auto ${n} ${n===1?'vez':'veces'} este mes${n?', porque tú lo pediste':''}.`,
     wake:'Despertar y actualizar', waking:'Despierto. Ya lo dejamos dormir…',
-    v:{ok:'Tarifa 1, con espacio de sobra.',near:'Tarifa 1. Todavía cabe, pero DAC está cerca.',at:'Justo en el límite. Un kWh más de promedio y la casa pasa a DAC.',dac:'DAC. Cada kWh de la casa cuesta ahora MX$7.97, más MX$169 fijos al mes.'},
+    v:{ok:'Tarifa 1, con espacio de sobra.',near:'Tarifa 1. Todavía cabe, pero DAC está cerca.',at:'Justo en el límite. Un kWh más de promedio y la casa pasa a DAC.',dac:'DAC. Cada kWh de la casa cuesta ahora MX$7.93, más MX$172 fijos al mes.'},
     over:n=>`${n} kWh de más`
   }
 };
@@ -235,7 +235,7 @@ $('wake').addEventListener('click', () => {
 });
 
 /* ---------- Tariff 1 and DAC, MXN with IVA ---------- */
-const IVA = 1.16, HOUSE = 150, CAP = 250, TIERS = [[75,1.144],[65,1.389],[Infinity,4.067]], DAC = 6.868, FIX = 146.01, KM = .167;
+const IVA = 1.16, HOUSE = 150, CAP = 250, TIERS = [[75,1.148],[65,1.393],[Infinity,4.080]], DAC = 6.837, FIX = 148.43, KM = .167;
 const bill = k => {
   if (k > CAP) return (k*DAC + FIX) * IVA;
   let sum = 0;
