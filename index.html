@@ -1,23 +1,299 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Faradio</title>
-<style>
-  body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0e1117;color:#e8eaed;font:17px/1.5 -apple-system,system-ui,sans-serif}
-  main{max-width:32rem;padding:2rem;text-align:center}
-  h1{font-size:2.6rem;margin:0 0 .4rem;letter-spacing:-.02em}
-  p{color:#a3a9b3;margin:.4rem 0}
-  small{display:block;margin-top:2.5rem;color:#6b7280;font-size:.8rem}
-</style>
+<title>Faradio: your electric car's record, yours forever</title>
+<meta name="description" content="A Mac app in development for electric-car owners. Trips, charges, real electricity cost and battery health, in a history you keep on any plan. Coming to Mexico first.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0E14" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Faradio">
+<meta property="og:title" content="Every day of your car, yours forever">
+<meta property="og:description" content="A Mac app in development for electric-car owners. Coming to Mexico first.">
+<meta property="og:image" content="og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="An amber car driving down a hill shaped like its battery level, towards a gap in the road.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<main>
-  <h1>Faradio</h1>
-  <p>Tu auto eléctrico, desde tu computadora.</p>
-  <p>Próximamente.</p>
-  <small>© Soluciones en Redes Digitales S de RL de CV (SOREDI). Faradio es una aplicación independiente y no está afiliada, autorizada ni patrocinada por Tesla, Inc.</small>
+<a class="skip" href="#main" data-t="skip">Skip to content</a>
+
+<!-- One drawing of the car, reused everywhere. Original art. -->
+<svg width="0" height="0" class="defs" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="car-body" viewBox="0 0 240 96" overflow="visible">
+      <path class="c-paint" d="M9 66 L11 47 Q12 41 17 37 L33 13 Q36 8 43 8 L136 8 Q149 8 159 17 L181 36 L211 40 Q229 43 231 57 L232 69 Q232 76 225 76 L16 76 Q9 76 9 66Z"/>
+      <path class="c-glass" d="M43 16 L86 16 L86 37 L29 37 L40 18 Q41 16 43 16Z M94 16 L134 16 Q145 16 152 22 L168 37 L94 37Z"/>
+      <path class="c-seam" d="M90 40 V70 M166 41 Q160 55 163 70 M100 47 h14 M42 47 h14"/>
+      <path class="c-arch" d="M27 77 a25 25 0 0 1 50 0Z M163 77 a25 25 0 0 1 50 0Z"/>
+      <rect class="c-lamp" x="216" y="48" width="13" height="6" rx="3"/>
+      <rect class="c-tail" x="11" y="47" width="6" height="12" rx="3"/>
+    </symbol>
+    <symbol id="wheel" viewBox="-20 -20 40 40" overflow="visible">
+      <circle class="c-tyre" r="19"/><circle class="c-rim" r="11.5"/>
+      <path class="c-spoke" d="M0 -11.5 V11.5 M-11.5 0 H11.5"/><circle class="c-hub" r="3"/>
+    </symbol>
+    <symbol id="car" viewBox="0 0 240 96" overflow="visible">
+      <use href="#car-body" width="240" height="96"/>
+      <use href="#wheel" x="32" y="54" width="40" height="40"/>
+      <use href="#wheel" x="168" y="54" width="40" height="40"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="bar">
+  <a class="mark" href="#main" aria-label="Faradio">
+    <svg viewBox="0 0 34 22" aria-hidden="true"><path d="M1 4 L13 11 V21 H1Z M20 15 L33 7 V21 H20Z"/></svg>
+    <span>Faradio</span>
+  </a>
+  <div class="bar-right">
+    <p class="menuitem" aria-hidden="true">
+      <svg viewBox="0 0 240 96"><use href="#car"/></svg>
+      <b id="mb-pct">57%</b> <span id="mb-age">seconds ago</span>
+    </p>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" data-lang="es" lang="es" aria-label="Español" aria-pressed="false">ES</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="hero" aria-labelledby="h1">
+  <div class="hero-top">
+    <div class="hero-copy">
+      <h1 id="h1" data-t="h1">Every day of your car, yours forever.</h1>
+      <p class="lede" data-t="lede">Faradio is a Mac app that keeps an electric car’s whole record: its trips, its charges and what the electricity really cost.</p>
+      <p class="status"><strong data-t="status1">In development.</strong> <span data-t="status2">Coming soon, to Mexico first.</span></p>
+    </div>
+
+    <div class="pop" role="group" aria-labelledby="pop-name">
+      <div class="pop-head">
+        <span class="pop-name" id="pop-name">Luna</span>
+        <span class="pill" id="pop-state" data-s="drive"><i></i><span id="pop-state-t">Driving</span></span>
+      </div>
+      <div class="pop-num"><span><b id="pop-pct">57</b>%</span><span class="pop-km" id="pop-km">281 km</span></div>
+      <div class="pop-track"><i id="pop-fill" style="width:57%"></i></div>
+      <p class="pop-age" id="pop-age">Reading from seconds ago</p>
+      <p class="pop-note" id="pop-note">Driving. Every kilometre is being logged.</p>
+      <ul class="tiles" aria-label="Basic controls" data-t-aria="tiles">
+        <li><svg viewBox="0 0 24 24"><path d="M6 11h12v9H6z M8.5 11V8a3.5 3.5 0 0 1 7 0v3"/></svg><span data-t="t1">Locks</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M10 14.5V5.5a2 2 0 0 1 4 0v9a4 4 0 1 1-4 0z M12 9v8"/></svg><span data-t="t2">Climate</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M13 3 6 13.5h5L10.5 21 18 10.5h-5z"/></svg><span data-t="t3">Charge</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="world" id="world">
+    <svg id="scene" viewBox="0 0 1440 380" role="img" aria-labelledby="scene-t">
+      <title id="scene-t" data-t="scene">A sample Saturday drawn as a landscape. The height of the road is the battery level: it climbs while charging, falls while driving and breaks where there is no data.</title>
+      <circle id="sun" cx="432" cy="130" r="34"/>
+      <circle id="moon" cx="-100" cy="100" r="22"/>
+      <g class="ground">
+        <path d="M0 183.6 L160 144 L460 146.2 L500 163.8 L540 192.4 L580 212.2 L625 238.6 L690 238.6 L810 181.4 L965 183.6 L1005 205.6 V380 H0Z"/>
+        <path d="M1085 251.8 L1135 282.6 L1380 284.8 L1440 269.4 V380 H1085Z"/>
+      </g>
+      <g class="trace">
+        <path class="t-charge" d="M0 183.6 L160 144 M690 238.6 L810 181.4 M1380 284.8 L1440 269.4"/>
+        <path class="t-sleep" d="M160 144 L460 146.2 M625 238.6 H690 M810 181.4 L965 183.6 M1135 282.6 L1380 284.8"/>
+        <path class="t-drive" d="M460 146.2 L500 163.8 L540 192.4 L580 212.2 L625 238.6 M965 183.6 L1005 205.6 M1085 251.8 L1135 282.6"/>
+        <path class="t-gap" d="M1005 205.6 L1085 251.8"/>
+      </g>
+      <g class="events">
+        <text x="20" y="232"><tspan data-t="e1a">Charged at home</tspan><tspan x="20" dy="20" class="q">13.5 kWh</tspan></text>
+        <text x="222" y="192"><tspan data-t="e2a">Asleep</tspan><tspan x="222" dy="20" class="q" data-t="e2b">left alone for 5 h</tspan></text>
+        <text x="452" y="252"><tspan data-t="e3a">Drive</tspan><tspan x="452" dy="20" class="q">214 km</tspan></text>
+        <text x="708" y="288"><tspan data-t="e4a">Free charger</tspan><tspan x="708" dy="20" class="q">19.5 kWh</tspan></text>
+        <text x="866" y="232"><tspan data-t="e5a">Drive</tspan><tspan x="866" dy="20" class="q" data-t="e5b">part estimated</tspan></text>
+        <text x="1045" y="322" text-anchor="middle" class="gap-label"><tspan data-t="e6a">No data</tspan><tspan x="1045" dy="20" class="q">1 h 20</tspan></text>
+        <text x="1190" y="330"><tspan data-t="e7a">Home, asleep</tspan><tspan x="1190" dy="20" class="q">17%</tspan></text>
+      </g>
+      <g id="rider" data-s="drive" transform="translate(545 191.4) rotate(30.7)">
+        <g transform="scale(.55) translate(-120 -93)">
+          <path class="beam" d="M229 50 L400 34 V92 L229 55Z"/>
+          <g class="plug"><path d="M-34 93 V30 h22 V93Z"/><path class="cable" d="M-12 46 C 4 46 -6 74 12 60"/></g>
+          <use href="#car-body" width="240" height="96"/>
+          <g transform="translate(52 74)"><g class="spin"><use href="#wheel" x="-20" y="-20" width="40" height="40"/></g></g>
+          <g transform="translate(188 74)"><g class="spin"><use href="#wheel" x="-20" y="-20" width="40" height="40"/></g></g>
+        </g>
+      </g>
+    </svg>
+  </div>
+
+  <div class="scrub">
+    <button type="button" id="play" aria-label="Play the day" data-t-aria="play"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="i-play" d="M6 3.5 16 10 6 16.5Z"/><path class="i-pause" d="M5 4h3.5v12H5z M11.5 4H15v12h-3.5z"/></svg></button>
+    <output id="clock" for="day" aria-hidden="true">09:05</output>
+    <label class="vh" for="day" data-t="dayLabel">Time of day</label>
+    <input type="range" id="day" min="0" max="1439" step="1" value="545">
+    <p class="hint" data-t="hint">Drag the car through a sample Saturday. The road is its battery.</p>
+  </div>
+</section>
+
+<section class="keep wrap" aria-labelledby="h-keep">
+  <div class="side">
+    <h2 id="h-keep" data-t="keepH">Stop paying and nothing disappears.</h2>
+    <p data-t="keepP1">Everything Faradio has recorded can be opened, searched and exported on any plan, or on none. There is no “last 30 days”. The file sits on your Mac and opens without a connection.</p>
+    <p class="js-only" data-t="keepP2">Try it: cancel the subscription and watch the log.</p>
+    <div class="switch js-only">
+      <button type="button" role="switch" id="sub" aria-checked="true"><i></i><span id="sub-t">Subscription active</span></button>
+    </div>
+    <p class="sub-note" id="sub-note" aria-live="polite"></p>
+  </div>
+  <div class="log" role="region" aria-labelledby="log-t">
+    <div class="log-head"><h3 id="log-t" data-t="logT">Saturday, 19 December</h3><p data-t="logS">Sample data</p></div>
+    <ol>
+      <li><time>16:05</time><div><b data-t="l1">Querétaro to home</b><small data-t="l1s">2 h 50 min, 46% of battery</small></div><span class="amt">214 km<em class="tag" data-t="est">Estimated in part</em></span></li>
+      <li class="hole"><time>16:45</time><div><b data-t="l2">No readings for 1 h 20 min</b><small data-t="l2s">The odometer moved 100 km, so the distance counts. The route and speed stay blank. You can add a note by hand.</small></div></li>
+      <li><time>11:30</time><div><b data-t="l3">Charge at the restaurant</b><small data-t="l3s">19.5 kWh, marked as free</small></div><span class="amt">MX$0.00</span></li>
+      <li><time>07:40</time><div><b data-t="l4">Home to Querétaro</b><small data-t="l4s">2 h 45 min, 43% of battery</small></div><span class="amt">214 km</span></li>
+      <li><time>00:00</time><div><b data-t="l5">Charge at home</b><small data-t="l5s">15.0 kWh from the wall, 13.5 into the battery, 1.5 lost</small></div><span class="amt">MX$70.77</span></li>
+    </ol>
+    <p class="log-foot" data-t="logF">Export everything: CSV, JSON or SQLite</p>
+  </div>
+</section>
+
+<section class="sleep" id="sleep" data-awake="false" aria-labelledby="h-sleep">
+  <div class="wrap sleep-in">
+    <div class="sleep-art" aria-hidden="true">
+      <svg viewBox="-20 -14 330 124"><path class="beam" d="M229 50 L330 34 V92 L229 55Z"/><use href="#car" width="240" height="96"/><path class="floor" d="M-20 94 H310"/></svg>
+    </div>
+    <div class="side">
+      <h2 id="h-sleep" data-t="sleepH">It lets your car sleep.</h2>
+      <p data-t="sleepP1">Waking a parked car to ask how it is spends its battery. Faradio shows the last reading it has, tells you how old it is, and waits. If you want a fresh number, you ask for it, and the wake-up is counted where you can see it.</p>
+      <div class="widget">
+        <svg class="ring" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="50"/><circle class="v" cx="60" cy="60" r="50" pathLength="100" stroke-dasharray="80 100"/><svg x="30" y="46" width="60" height="26" viewBox="0 0 240 96"><use href="#car"/></svg></svg>
+        <div aria-live="polite">
+          <p class="w-num"><b id="w-pct">80%</b></p>
+          <p class="w-age" id="w-age">Reading from 5 h ago</p>
+          <p class="w-count" id="w-count">Faradio has woken your car 0 times this month.</p>
+        </div>
+      </div>
+      <button type="button" class="act js-only" id="wake" data-t="wake">Wake it and refresh</button>
+    </div>
+  </div>
+</section>
+
+<section class="cost wrap" aria-labelledby="h-cost">
+  <div class="cost-intro">
+    <h2 id="h-cost" data-t="costH">What a kilometre costs depends on the rest of your house.</h2>
+    <p data-t="costP">In Mexico, CFE charges more for each block of electricity you use. If your 12-month average goes over the limit, the whole house moves to DAC, the high-consumption tariff, and loses the subsidy. DAC Guard keeps that average for you and says how many kWh are left.</p>
+  </div>
+
+  <div class="stairs" id="stairs" data-dac="false">
+    <div class="plot" aria-hidden="true">
+      <div class="st s1" style="left:0;width:18.75%;height:16.6%"><span>1.33</span></div>
+      <div class="st s2" style="left:18.75%;width:16.25%;height:20.1%"><span>1.61</span></div>
+      <div class="st s3" style="left:35%;width:25%;height:59%"><span>4.72</span></div>
+      <div class="limit"><span data-t="limit">DAC limit, 250 kWh</span></div>
+      <svg class="climber" id="climber" viewBox="0 0 240 96" style="left:60%;bottom:59%"><use href="#car"/></svg>
+    </div>
+    <p class="axis"><span data-t="axisY">Each step is the price per kWh; the area is the bill.</span><span>400 kWh</span></p>
+
+    <div class="cost-ctl js-only">
+      <label for="kwh" data-t="kwhL">Car charging at home, per month</label>
+      <output id="kwh-o" for="kwh">90 kWh</output>
+      <input type="range" id="kwh" min="10" max="240" step="5" value="90">
+    </div>
+
+    <dl class="read">
+      <div class="big"><dt data-t="r1">A kilometre costs</dt><dd id="r-km">MX$0.79</dd></div>
+      <div><dt data-t="r2">The car adds to the bill</dt><dd id="r-add">MX$425</dd></div>
+      <div><dt data-t="r3">Left before DAC</dt><dd id="r-left">10 kWh</dd></div>
+    </dl>
+    <p class="verdict" id="verdict">Tariff 1. It still fits, but DAC is close.</p>
+    <p class="fine" data-t="costF">Illustration, not a quote. Tariff 1 with a steady use all year, November 2026 prices with IVA, a house using 150 kWh a month and a car using 16.7 kWh from the wall per 100 km. Prices and limits change by region and season; Faradio will use the ones on your bill.</p>
+  </div>
+</section>
+
+<section class="honest wrap" aria-labelledby="h-honest">
+  <h2 id="h-honest" data-t="honH">If Faradio doesn’t know, it says so.</h2>
+  <div class="specimens">
+    <figure>
+      <div class="band" aria-hidden="true"><i></i><span>86</span><span>91</span></div>
+      <figcaption><b data-t="s1b">Battery health is a range.</b> <span data-t="s1">“Between 86 and 91%” is less tidy than “89%”. It is also what the readings support.</span></figcaption>
+    </figure>
+    <figure>
+      <div class="loss" aria-hidden="true"><i style="flex:135"><span>13.5</span></i><i style="flex:15"><span>1.5</span></i></div>
+      <figcaption><b data-t="s2b">The wall and the battery disagree.</b> <span data-t="s2">You pay for 15 kWh and 13.5 arrive. Both numbers appear, and so does the loss.</span></figcaption>
+    </figure>
+    <figure>
+      <div class="hatch" aria-hidden="true"><i></i><i></i><i></i></div>
+      <figcaption><b data-t="s3b">A gap stays a gap.</b> <span data-t="s3">Lost signal is drawn as lost signal. Estimates carry the word “estimated” wherever they go, exports included.</span></figcaption>
+    </figure>
+  </div>
+  <p class="cannot" data-t="cannot">And some things it can’t do. The car doesn’t share the voltage of its 12-volt battery, so Faradio won’t claim to predict when that one will fail.</p>
+</section>
+
+<section class="priv wrap" aria-labelledby="h-priv">
+  <h2 id="h-priv" data-t="privH">Your history lives on your Mac.</h2>
+  <div>
+    <p data-t="privP1">Where you go and when you’re home is nobody else’s business. The record is a file on your computer, and you decide who gets a copy.</p>
+    <p data-t="privP2">Paid plans need a SOREDI server to catch what happens while your Mac sleeps. It hands the readings to your Mac and then deletes them. It isn’t an archive.</p>
+  </div>
+</section>
+
+<section class="plans" aria-labelledby="h-plans">
+  <div class="wrap">
+    <div class="plans-head">
+      <h2 id="h-plans" data-t="planH">Planned pricing</h2>
+      <p data-t="planP">In Mexican pesos, IVA included. It may change before launch. Nothing is on sale yet.</p>
+    </div>
+    <div class="cols">
+      <article>
+        <h3>Free</h3>
+        <p class="price">MX$0</p><p class="yr" data-t="p0y">for as long as you like</p>
+        <p class="for" data-t="p0f">Your car at a glance.</p>
+        <ul><li data-t="p0a">Status and basic controls from the menu bar</li><li data-t="p0b">Trips and charges, marked as estimated</li><li data-t="p0c">One fixed price per kWh</li><li data-t="p0d">One car, recorded while the app is open</li></ul>
+      </article>
+      <article>
+        <h3>Trace</h3>
+        <p class="price">MX$69 <small data-t="mo">a month</small></p><p class="yr" data-t="p1y">or MX$599 a year</p>
+        <p class="for" data-t="p1f">Every trip and charge.</p>
+        <ul><li data-t="p1a">Everything in Free, live</li><li data-t="p1b">Keeps recording while your Mac sleeps</li><li data-t="p1c">Routes, alerts and battery health</li><li data-t="p1d">One car</li></ul>
+      </article>
+      <article class="pick">
+        <h3>Meter</h3>
+        <p class="price">MX$119 <small data-t="mo">a month</small></p><p class="yr" data-t="p2y">or MX$999 a year</p>
+        <p class="for" data-t="p2f">What every kilometre costs.</p>
+        <ul><li data-t="p2a">Everything in Trace</li><li data-t="p2b">Your real tariff, with DAC Guard</li><li data-t="p2c">Wall, battery and loss</li><li data-t="p2d">Two cars</li></ul>
+      </article>
+      <article>
+        <h3>Station</h3>
+        <p class="price">MX$229 <small data-t="mo">a month</small></p><p class="yr" data-t="p3y">or MX$1,899 a year</p>
+        <p class="for" data-t="p3f">Every car, every work trip.</p>
+        <ul><li data-t="p3a">Everything in Meter</li><li data-t="p3b">Cars side by side</li><li data-t="p3c">Work mileage reports</li><li data-t="p3d">Three cars, then MX$59 a month each</li></ul>
+      </article>
+    </div>
+    <div class="terms">
+      <div><h3 data-t="trH">14 days of Meter, no card</h3><p data-t="trP">When the trial ends you move to Free. Nothing is charged, because there is nothing to charge.</p></div>
+      <div><h3 data-t="kpH">What you keep if you cancel</h3><p data-t="kpP">Every trip, route, charge, cost and battery reading already recorded, with its charts and the full export. What stops is live recording, new analysis and alerts.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="soon wrap" aria-labelledby="h-soon">
+  <h2 id="h-soon" data-t="soonH">Not ready yet.</h2>
+  <p data-t="soonP">Faradio is being built now. It arrives on the Mac first and in Mexico first; iPhone, Apple Watch and other countries come later. There is no list to join and no date we’d have to take back. When it’s ready, it will be here.</p>
+</section>
+
 </main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p data-t="compat">Faradio works with Tesla vehicles through Tesla’s official Fleet API. Faradio is not affiliated with or endorsed by Tesla, Inc.</p>
+    <p data-t="nocookies">This page uses no cookies and no trackers. It only remembers your language, in your own browser.</p>
+    <p>© 2026 Soluciones en Redes Digitales S de RL de CV (SOREDI)</p>
+  </div>
+</footer>
+<script src="app.js"></script>
 </body>
 </html>
