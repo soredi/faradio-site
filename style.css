@@ -245,3 +245,11 @@ input[type=range]::-moz-range-thumb{width:21px;height:21px;border-radius:50%;bac
 @media (max-width:27rem){.mark svg{display:none} .bar-right{gap:.4rem} .menuitem{gap:.3rem} .lang button{min-width:2.1rem}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
 @media (forced-colors:active){.pop-track i,.ring .v{forced-color-adjust:none}}
+
+/* Links to the FAQ and the docs */
+.site{display:flex;gap:clamp(.75rem,2vw,1.5rem)}
+.site a{display:flex;align-items:center;height:2.75rem;color:inherit;text-decoration:none}
+.site a:hover{text-decoration:underline;text-underline-offset:.3em} .site [aria-current]{font-weight:700}
+.foot-nav{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem} .foot-nav a{color:var(--ink);text-underline-offset:.18em}
+@media (max-width:40rem){#mb-age{display:none}}
+@media (max-width:27rem){.menuitem{display:none} .bar-right{gap:.75rem}}

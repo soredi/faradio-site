@@ -1,6 +1,6 @@
 # faradio-site
 
-Landing page for Faradio, at https://faradio.soredi.mx. Hand-written HTML, CSS and
+Website for Faradio, at https://faradio.app: home page, FAQ and docs. Hand-written HTML, CSS and
 JavaScript: no build step, no dependencies, no external requests.
 
 - `index.html`: the page, in English. It reads fine without JavaScript.
@@ -8,10 +8,25 @@ JavaScript: no build step, no dependencies, no external requests.
   (the day, the wake-up button, the tariff stairs). When you change English copy in
   `index.html`, change the same `data-t` key here.
 - `style.css`: colours come from Faradio's approved tokens. Text on amber is always navy.
+- `faq.html` and `docs/*.html`: both languages are in each page, as paired `<article lang="en">` and
+  `<article lang="es-MX">` blocks. Change both. Spanish ids are the English ones with `es-` in front,
+  and links always use the English one (`costs.html#dac`), so an address works in either language.
+- `docs.css` and `docs.js`: only for the FAQ and the docs. The home page doesn't load them. Both
+  scripts share the language choice (`faradio-lang` in localStorage).
 - `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `og.png`: original art.
 
-All URLs are relative, so the site can move to another domain. Some social networks only
-accept an absolute `og:image` URL; set it once the final domain is decided.
+URLs are relative, except `og:image`, `og:url`, `canonical` and the links in `404.html`.
+
+## What the FAQ and docs may say
+
+State as fact only what exists in the app today. Label the rest:
+
+- `<strong class="planned">Planned</strong>` / `Planeado`: it doesn't exist or customers can't use it.
+- `<strong class="untested">Not confirmed on a real car</strong>` / `Sin confirmar en un auto real`.
+
+UI labels and error messages are copied from the app's `Localizable.strings`. With each app release,
+update `docs/release-notes.html`, the version in `docs/index.html` and `faq.html`, and the labels that
+no longer apply. Adding a guide means adding it to the sidebar of every page in `docs/`.
 
 ## Do not remove
 

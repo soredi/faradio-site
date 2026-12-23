@@ -7,6 +7,8 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* ---------- Spanish (Mexico). English lives in the HTML. ---------- */
 const ES = {
   skip:'Ir al contenido',
+  site:'Sitio', navFaq:'Preguntas', navDocs:'Guías',
+  footFaq:'Preguntas frecuentes', footDocs:'Guías', footLegal:'Aviso de privacidad y términos: próximamente',
   h1:'Cada día de tu auto, tuyo para siempre.',
   lede:'Faradio es una app para Mac que guarda la historia completa de tu auto eléctrico: los viajes, las cargas y lo que de verdad te costó la luz.',
   status1:'En desarrollo.', status2:'Muy pronto, primero en México.',
