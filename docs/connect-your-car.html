@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-es="Conectar tu auto y la llave virtual · Faradio">Connecting your car and the virtual key · Faradio</title>
 <meta name="description" content="What signing in allows, what the virtual key does, who can approve it, how to check it and how to remove it.">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0B0E14" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#F3F4F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0C1017" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://faradio.app/docs/connect-your-car">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Faradio">
@@ -24,21 +24,20 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../docs.css">
-<script src="../docs.js"></script>
+<script src="../site.js"></script>
 </head>
 <body class="doc">
 <a class="skip" href="#main"><span class="L" lang="en">Skip to content</span><span class="L" lang="es-MX">Saltar al contenido</span></a>
 <header class="bar">
-  <a class="mark" href="../" aria-label="Faradio"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M1 4 L13 11 V21 H1Z M20 15 L33 7 V21 H20Z"/></svg><span>Faradio</span></a>
+  <a class="mark" href="../" aria-label="Faradio"><i></i><span>Faradio</span></a>
   <div class="bar-right">
-    <nav class="site" aria-label="Site" data-es-label="Sitio"><a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a><a href="./" aria-current="true"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a></nav>
+    <nav class="site" aria-label="Site" data-es-label="Sitio"><a href="../whats-new.html"><span class="L" lang="en">What’s new</span><span class="L" lang="es-MX">Novedades</span></a><a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a><a href="./" aria-current="page"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a></nav>
     <div class="lang" role="group" aria-label="Language" data-es-label="Idioma"><button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button><button type="button" data-lang="es" lang="es" aria-label="Español" aria-pressed="false">ES</button></div>
   </div>
 </header>
-<div class="wrap shell">
+<div class="shell">
 <details class="guides" open>
 <summary><span class="L" lang="en">All guides</span><span class="L" lang="es-MX">Todas las guías</span></summary>
-<script>if(innerWidth<960)document.currentScript.parentNode.open=false</script>
 <nav aria-label="Docs" data-es-label="Guías">
 <ul>
 <li><a href="./"><span class="L" lang="en">Overview</span><span class="L" lang="es-MX">Inicio</span></a></li>
@@ -77,7 +76,7 @@
 <h2 id="approve">Approve the key</h2>
 <p class="note">Do this only when you are setting up Faradio. If a stranger sends you a pairing link, don’t approve it.</p>
 <ol>
-<li>In Faradio, open <b>Settings &gt; Virtual key</b>, or press <b>Pair…</b> on the notice at the top of the window.</li>
+<li>In Faradio, open <b>Settings &gt; Cars &amp; account</b>, or press <b>Pair…</b> on the notice at the top of the window.</li>
 <li>Scan the QR code with a phone whose Tesla app has this car. The code opens <code>https://tesla.com/_ak/faradio.app</code>.</li>
 <li>Approve the Faradio key in the Tesla app. Do it near the car.</li>
 <li>Back in Faradio, press <b>Check again</b>.</li>
@@ -100,14 +99,14 @@
 
 <h2 id="commands">What happens when you send a command</h2>
 <p>Faradio signs the command, and the car checks the signature. If the car is asleep, Faradio wakes it first. A failed command always shows a message; you’ll find them in <a href="troubleshooting.html">Troubleshooting</a>.</p>
-<p>These ask you to confirm: <b>Unlock</b>, <b>Open trunk</b>, <b>Open frunk</b>, <b>Vent windows</b> and <b>Close windows</b>. The last four don’t work while the car is moving.</p>
-<p>Locking and unlocking are confirmed on a real car. <strong class="untested">Not confirmed on a real car</strong> The other commands are built, but we haven’t confirmed them yet.</p>
+<p>These ask you to confirm: unlocking, opening the trunk, frunk or charge port, venting or closing the windows, turning off Sentry Mode, stopping a charge and <b>Find my car</b>. The horn needs a long press. The trunk, frunk and windows don’t work while the car is moving.</p>
+<p>Locking and unlocking are confirmed on a real car. <strong class="untested">Not confirmed on a real car</strong> The other commands are built, but we haven’t confirmed them yet. The app says so beside them.</p>
 
 <h2 id="remove">Remove the key or the access</h2>
 <ul>
 <li><b>In the car:</b> delete the key on the <b>Locks</b> screen. Faradio can no longer send it commands.</li>
 <li><b>From anywhere:</b> in your Tesla account’s security settings, remove the app’s permission. That stops reading and commands.</li>
-<li><b>In Faradio:</b> <b>Settings &gt; Sign out…</b> ends the session on this Mac. It doesn’t remove the key from the car.</li>
+<li><b>In Faradio:</b> <b>Settings &gt; Cars &amp; account &gt; Sign out…</b> ends the session on this Mac. It doesn’t remove the key from the car.</li>
 </ul>
 <nav class="pn" aria-label="Previous and next guide"><a href="getting-started.html"><small>Previous</small>Getting started</a><a href="screens.html"><small>Next</small>Reading the screens</a></nav>
 </article>
@@ -132,7 +131,7 @@
 <h2 id="es-approve">Aprueba la llave</h2>
 <p class="note">Hazlo solo cuando estés configurando Faradio. Si un desconocido te manda un enlace para emparejar, no lo apruebes.</p>
 <ol>
-<li>En Faradio, abre <b>Ajustes &gt; Llave virtual</b>, u oprime <b>Emparejar…</b> en el aviso de la parte superior de la ventana.</li>
+<li>En Faradio, abre <b>Ajustes &gt; Autos y cuenta</b>, u oprime <b>Emparejar…</b> en el aviso de la parte superior de la ventana.</li>
 <li>Escanea el código QR con un teléfono cuya app de Tesla tenga este auto. El código abre <code>https://tesla.com/_ak/faradio.app</code>.</li>
 <li>Aprueba la llave de Faradio en la app de Tesla. Hazlo cerca del auto.</li>
 <li>De vuelta en Faradio, oprime <b>Comprobar de nuevo</b>.</li>
@@ -154,15 +153,15 @@
 <p>Tesla puede tardar unos minutos en mostrar una llave nueva. El estado viene de Tesla, auto por auto. No se puede marcar a mano.</p>
 
 <h2 id="es-commands">Qué pasa cuando envías un comando</h2>
-<p>Faradio firma el comando y el auto revisa la firma. Si el auto está dormido, Faradio lo despierta primero. Un comando que falla siempre muestra un mensaje; están en <a href="troubleshooting.html">Solución de problemas</a>.</p>
-<p>Estos te piden confirmar: <b>Abrir seguros</b>, <b>Abrir cajuela</b>, <b>Abrir frunk</b>, <b>Ventilar ventanas</b> y <b>Cerrar ventanas</b>. Los últimos cuatro no funcionan con el auto en movimiento.</p>
-<p>Abrir y cerrar los seguros está confirmado con un auto real. <strong class="untested">Sin confirmar en un auto real</strong> Los demás comandos están hechos, pero todavía no los confirmamos.</p>
+<p>Faradio firma el comando y el auto comprueba la firma. Si el auto está dormido, Faradio lo despierta primero. Un comando que falla siempre muestra un mensaje; los encuentras en <a href="troubleshooting.html">Solución de problemas</a>.</p>
+<p>Estos te piden confirmar: abrir los seguros, la cajuela, el frunk o el puerto de carga, ventilar o cerrar las ventanas, apagar el Centinela, detener una carga y <b>Encontrar mi auto</b>. El claxon necesita que lo mantengas presionado. La cajuela, el frunk y las ventanas no funcionan mientras el auto se mueve.</p>
+<p>Cerrar y abrir los seguros está confirmado en un auto real. <strong class="untested">Sin confirmar en un auto real</strong> Los demás comandos están hechos, pero todavía no los confirmamos. La app lo dice junto a ellos.</p>
 
 <h2 id="es-remove">Quita la llave o el acceso</h2>
 <ul>
 <li><b>En el auto:</b> borra la llave en la pantalla <b>Seguros</b> (Locks). Faradio ya no podrá enviarle comandos.</li>
 <li><b>Desde cualquier lugar:</b> en los ajustes de seguridad de tu cuenta de Tesla, quita el permiso de la app. Eso detiene la lectura y los comandos.</li>
-<li><b>En Faradio:</b> <b>Ajustes &gt; Cerrar sesión…</b> termina la sesión en esta Mac. No quita la llave del auto.</li>
+<li><b>En Faradio:</b> <b>Ajustes &gt; Autos y cuenta &gt; Cerrar sesión…</b> termina la sesión en esta Mac. No quita la llave del auto.</li>
 </ul>
 <nav class="pn" aria-label="Guía anterior y siguiente"><a href="getting-started.html"><small>Anterior</small>Primeros pasos</a><a href="screens.html"><small>Siguiente</small>Cómo leer las pantallas</a></nav>
 </article>
@@ -170,7 +169,7 @@
 </div>
 <footer class="foot">
   <div class="wrap">
-    <p class="foot-nav"><a href="../"><span class="L" lang="en">Home</span><span class="L" lang="es-MX">Inicio</span></a> <a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a> <a href="./"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a> <span><span class="L" lang="en">Privacy notice and terms: coming</span><span class="L" lang="es-MX">Aviso de privacidad y términos: próximamente</span></span></p>
+    <p class="foot-nav"><a href="../"><span class="L" lang="en">Home</span><span class="L" lang="es-MX">Inicio</span></a> <a href="../whats-new.html"><span class="L" lang="en">What’s new</span><span class="L" lang="es-MX">Novedades</span></a> <a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a> <a href="./"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a> <span><span class="L" lang="en">Privacy notice and terms: coming</span><span class="L" lang="es-MX">Aviso de privacidad y términos: próximamente</span></span></p>
     <p><span class="L" lang="en">Faradio works with Tesla vehicles through Tesla’s official Fleet API. Faradio is an independent product of Soluciones en Redes Digitales S de RL de CV (SOREDI). It is not affiliated with, authorised, endorsed or sponsored by Tesla, Inc., and no part of it is a Tesla product. “Tesla”, “Model S”, “Model 3”, “Model X”, “Model Y” and “Cybertruck” are trademarks of Tesla, Inc., used here only to identify the vehicles Faradio works with. All trademarks belong to their respective owners.</span><span class="L" lang="es-MX">Faradio funciona con vehículos Tesla a través de la Fleet API oficial de Tesla. Faradio es un producto independiente de Soluciones en Redes Digitales S de RL de CV (SOREDI). No está afiliada a Tesla, Inc., ni cuenta con su autorización, respaldo o patrocinio, y ninguna parte de ella es un producto de Tesla. «Tesla», «Model S», «Model 3», «Model X», «Model Y» y «Cybertruck» son marcas de Tesla, Inc., usadas aquí solo para identificar los vehículos con los que Faradio funciona. Todas las marcas pertenecen a sus respectivos dueños.</span></p>
     <p><span class="L" lang="en">This site uses no cookies and no trackers. It only remembers your language, in your own browser.</span><span class="L" lang="es-MX">Este sitio no usa cookies ni rastreadores. Solo recuerda tu idioma, en tu propio navegador.</span></p>
     <p>© 2026 Soluciones en Redes Digitales S de RL de CV (SOREDI)</p>

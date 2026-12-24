@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-es="Privacidad y seguridad · Faradio">Privacy and security · Faradio</title>
 <meta name="description" content="Where Faradio keeps each piece of data, what leaves your Mac, what isn’t encrypted, what will change with the hosted service and how to delete everything.">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0B0E14" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#F3F4F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0C1017" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://faradio.app/docs/privacy-security">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Faradio">
@@ -24,21 +24,20 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../docs.css">
-<script src="../docs.js"></script>
+<script src="../site.js"></script>
 </head>
 <body class="doc">
 <a class="skip" href="#main"><span class="L" lang="en">Skip to content</span><span class="L" lang="es-MX">Saltar al contenido</span></a>
 <header class="bar">
-  <a class="mark" href="../" aria-label="Faradio"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M1 4 L13 11 V21 H1Z M20 15 L33 7 V21 H20Z"/></svg><span>Faradio</span></a>
+  <a class="mark" href="../" aria-label="Faradio"><i></i><span>Faradio</span></a>
   <div class="bar-right">
-    <nav class="site" aria-label="Site" data-es-label="Sitio"><a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a><a href="./" aria-current="true"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a></nav>
+    <nav class="site" aria-label="Site" data-es-label="Sitio"><a href="../whats-new.html"><span class="L" lang="en">What’s new</span><span class="L" lang="es-MX">Novedades</span></a><a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a><a href="./" aria-current="page"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a></nav>
     <div class="lang" role="group" aria-label="Language" data-es-label="Idioma"><button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button><button type="button" data-lang="es" lang="es" aria-label="Español" aria-pressed="false">ES</button></div>
   </div>
 </header>
-<div class="wrap shell">
+<div class="shell">
 <details class="guides" open>
 <summary><span class="L" lang="en">All guides</span><span class="L" lang="es-MX">Todas las guías</span></summary>
-<script>if(innerWidth<960)document.currentScript.parentNode.open=false</script>
 <nav aria-label="Docs" data-es-label="Guías">
 <ul>
 <li><a href="./"><span class="L" lang="en">Overview</span><span class="L" lang="es-MX">Inicio</span></a></li>
@@ -82,19 +81,22 @@
 <p>The history file isn’t encrypted, and it says where your car has been. Any program running as your user could read it, and so can anyone with a copy, including a backup. Turn on FileVault and encrypt your Time Machine disk.</p>
 
 <h2 id="leaves">What leaves your Mac</h2>
-<p>Today Faradio contacts only Tesla:</p>
+<p>Today Faradio contacts only Tesla and Apple Maps.</p>
 <ul>
 <li><b>Sign-in:</b> happens in your browser, on Tesla’s page. Faradio never sees your password.</li>
 <li><b>Data and commands:</b> requests to Tesla’s Fleet API, over an encrypted connection.</li>
-<li><b>Car image:</b> a request with the model, paint and wheels, without the VIN or your account. Turn it off in <b>Settings &gt; Appearance &gt; Real image of your car</b>.</li>
+<li><b>Car image:</b> a request to Tesla with the model, paint and wheels, without the VIN or your account. Turn it off in <b>Settings &gt; Appearance &gt; Real image of your car</b>.</li>
+<li><b>Maps, routes and place names:</b> they come from Apple Maps. To name a place, Faradio sends a point rounded to about 100 m, once per place, with nothing about your account or your car.</li>
+<li><b>Address search:</b> Apple Maps gets what you type, the result you choose and the area to look in, rounded to about 10 km.</li>
 </ul>
+<p>Turn off <b>Settings &gt; Privacy &gt; Show where the car is</b> and Faradio hides maps and coordinates, and stops asking Apple for them.</p>
 <p>Nothing goes to SOREDI. The app has no analytics, advertising or crash reports.</p>
 
 <h2 id="commands">How commands are protected</h2>
 <ul>
 <li>Each command is signed with a P-256 key, and the car checks the signature.</li>
 <li>Commands go out only after someone presses a control. There are no automatic commands.</li>
-<li>Unlocking, opening the trunk or frunk and moving the windows ask you to confirm.</li>
+<li>Unlocking, opening the trunk, frunk or charge port, moving the windows, turning off Sentry Mode, stopping a charge and finding the car ask you to confirm. An alert can offer a button, but you press it.</li>
 <li>The trunk, frunk and windows are blocked while the car is moving. Faradio asks the car again right before sending them.</li>
 <li><strong class="planned">Planned</strong> Touch ID before unlocking, a read-only mode and a log of the commands sent.</li>
 </ul>
@@ -108,7 +110,7 @@
 <h2 id="delete">Delete everything</h2>
 <p>There is no single button yet. <strong class="planned">Planned</strong> Deleting everything from inside the app. By hand, in this order:</p>
 <ol>
-<li>In Faradio, choose <b>Settings &gt; Sign out…</b>. This deletes the Tesla session and the car images. The history stays.</li>
+<li>In Faradio, choose <b>Settings &gt; Cars &amp; account &gt; Sign out…</b>. This deletes the Tesla session and the car images. The history stays.</li>
 <li>Quit Faradio.</li>
 <li>In Finder, choose <b>Go &gt; Go to Folder…</b>, enter <code>~/Library/Application Support/</code> and delete the <code>Faradio</code> folder. <b>This deletes your history and can’t be undone.</b></li>
 <li>In Keychain Access, search for <code>mx.soredi.faradio</code> and delete what appears.</li>
@@ -147,23 +149,26 @@
 <p>El archivo del historial no está cifrado y dice dónde ha estado tu auto. Cualquier programa que corra con tu usuario podría leerlo, y también quien tenga una copia, incluido un respaldo. Activa FileVault y cifra tu disco de Time Machine.</p>
 
 <h2 id="es-leaves">Lo que sale de tu Mac</h2>
-<p>Hoy Faradio solo se comunica con Tesla:</p>
+<p>Hoy Faradio solo se comunica con Tesla y con Apple Maps.</p>
 <ul>
 <li><b>Inicio de sesión:</b> ocurre en tu navegador, en la página de Tesla. Faradio nunca ve tu contraseña.</li>
 <li><b>Datos y comandos:</b> solicitudes a la Fleet API de Tesla, por una conexión cifrada.</li>
-<li><b>Imagen del auto:</b> una solicitud con el modelo, la pintura y los rines, sin el VIN ni tu cuenta. Se apaga en <b>Ajustes &gt; Apariencia &gt; Imagen real de tu auto</b>.</li>
+<li><b>Imagen del auto:</b> una solicitud a Tesla con el modelo, la pintura y los rines, sin el VIN ni tu cuenta. Se apaga en <b>Ajustes &gt; Apariencia &gt; Imagen real de tu auto</b>.</li>
+<li><b>Mapas, rutas y nombres de lugares:</b> vienen de Apple Maps. Para nombrar un lugar, Faradio envía un punto redondeado a unos 100 m, una vez por lugar, sin nada de tu cuenta ni de tu auto.</li>
+<li><b>Búsqueda de direcciones:</b> Apple Maps recibe lo que escribes, el resultado que eliges y la zona donde buscar, redondeada a unos 10 km.</li>
 </ul>
-<p>Nada va a SOREDI. La app no tiene analítica, publicidad ni reportes de fallas.</p>
+<p>Apaga <b>Ajustes &gt; Privacidad &gt; Mostrar dónde está el auto</b> y Faradio oculta los mapas y las coordenadas, y deja de pedírselos a Apple.</p>
+<p>Nada va a SOREDI. La app no tiene analítica, publicidad ni reportes de fallos.</p>
 
 <h2 id="es-commands">Cómo se protegen los comandos</h2>
 <ul>
 <li>Cada comando se firma con una llave P-256 y el auto revisa la firma.</li>
 <li>Los comandos solo salen después de que alguien oprime un control. No hay comandos automáticos.</li>
-<li>Abrir los seguros, la cajuela o el frunk y mover las ventanas piden confirmación.</li>
+<li>Abrir los seguros, la cajuela, el frunk o el puerto de carga, mover las ventanas, apagar el Centinela, detener una carga y encontrar el auto piden confirmación. Un aviso puede ofrecer un botón, pero lo oprimes tú.</li>
 <li>La cajuela, el frunk y las ventanas se bloquean con el auto en movimiento. Faradio vuelve a preguntarle al auto justo antes de enviarlos.</li>
 <li><strong class="planned">Planeado</strong> Touch ID antes de abrir los seguros, un modo de solo lectura y una bitácora de los comandos enviados.</li>
 </ul>
-<p>Quien use tu Mac desbloqueada con Faradio abierta puede controlar el auto. Bloquea tu pantalla.</p>
+<p>Quien use tu Mac desbloqueada con Faradio abierto puede controlar el auto. Bloquea tu pantalla.</p>
 
 <h2 id="es-hosted">Lo que va a cambiar con el servicio</h2>
 <p><strong class="planned">Planeado</strong> Esta sección describe el diseño actual. Puede cambiar antes del lanzamiento.</p>
@@ -173,7 +178,7 @@
 <h2 id="es-delete">Borra todo</h2>
 <p>Todavía no hay un solo botón. <strong class="planned">Planeado</strong> Borrar todo desde la app. A mano, en este orden:</p>
 <ol>
-<li>En Faradio, elige <b>Ajustes &gt; Cerrar sesión…</b>. Esto borra la sesión de Tesla y las imágenes de los autos. El historial se queda.</li>
+<li>En Faradio, elige <b>Ajustes &gt; Autos y cuenta &gt; Cerrar sesión…</b>. Esto borra la sesión de Tesla y las imágenes de los autos. El historial se queda.</li>
 <li>Sal de Faradio.</li>
 <li>En el Finder, elige <b>Ir &gt; Ir a la carpeta…</b>, escribe <code>~/Library/Application Support/</code> y borra la carpeta <code>Faradio</code>. <b>Esto borra tu historial y no se puede deshacer.</b></li>
 <li>En Acceso a Llaveros, busca <code>mx.soredi.faradio</code> y borra lo que aparezca.</li>
@@ -190,7 +195,7 @@
 </div>
 <footer class="foot">
   <div class="wrap">
-    <p class="foot-nav"><a href="../"><span class="L" lang="en">Home</span><span class="L" lang="es-MX">Inicio</span></a> <a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a> <a href="./"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a> <span><span class="L" lang="en">Privacy notice and terms: coming</span><span class="L" lang="es-MX">Aviso de privacidad y términos: próximamente</span></span></p>
+    <p class="foot-nav"><a href="../"><span class="L" lang="en">Home</span><span class="L" lang="es-MX">Inicio</span></a> <a href="../whats-new.html"><span class="L" lang="en">What’s new</span><span class="L" lang="es-MX">Novedades</span></a> <a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a> <a href="./"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a> <span><span class="L" lang="en">Privacy notice and terms: coming</span><span class="L" lang="es-MX">Aviso de privacidad y términos: próximamente</span></span></p>
     <p><span class="L" lang="en">Faradio works with Tesla vehicles through Tesla’s official Fleet API. Faradio is an independent product of Soluciones en Redes Digitales S de RL de CV (SOREDI). It is not affiliated with, authorised, endorsed or sponsored by Tesla, Inc., and no part of it is a Tesla product. “Tesla”, “Model S”, “Model 3”, “Model X”, “Model Y” and “Cybertruck” are trademarks of Tesla, Inc., used here only to identify the vehicles Faradio works with. All trademarks belong to their respective owners.</span><span class="L" lang="es-MX">Faradio funciona con vehículos Tesla a través de la Fleet API oficial de Tesla. Faradio es un producto independiente de Soluciones en Redes Digitales S de RL de CV (SOREDI). No está afiliada a Tesla, Inc., ni cuenta con su autorización, respaldo o patrocinio, y ninguna parte de ella es un producto de Tesla. «Tesla», «Model S», «Model 3», «Model X», «Model Y» y «Cybertruck» son marcas de Tesla, Inc., usadas aquí solo para identificar los vehículos con los que Faradio funciona. Todas las marcas pertenecen a sus respectivos dueños.</span></p>
     <p><span class="L" lang="en">This site uses no cookies and no trackers. It only remembers your language, in your own browser.</span><span class="L" lang="es-MX">Este sitio no usa cookies ni rastreadores. Solo recuerda tu idioma, en tu propio navegador.</span></p>
     <p>© 2026 Soluciones en Redes Digitales S de RL de CV (SOREDI)</p>

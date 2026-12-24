@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-es="Costos y tarifas · Faradio">Costs and tariffs · Faradio</title>
-<meta name="description" content="How Faradio estimates what charging costs today, what it leaves out, and how CFE tariffs and DAC work in Mexico.">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0B0E14" media="(prefers-color-scheme: dark)">
+<meta name="description" content="How Faradio estimates what charging costs, what it leaves out, and how CFE tariffs and DAC work in Mexico.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#F3F4F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0C1017" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://faradio.app/docs/costs">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Faradio">
 <meta property="og:title" content="Costs and tariffs · Faradio">
-<meta property="og:description" content="How Faradio estimates what charging costs today, what it leaves out, and how CFE tariffs and DAC work in Mexico.">
+<meta property="og:description" content="How Faradio estimates what charging costs, what it leaves out, and how CFE tariffs and DAC work in Mexico.">
 <meta property="og:url" content="https://faradio.app/docs/costs">
 <meta property="og:image" content="https://faradio.app/og.png">
 <meta property="og:image:width" content="1200">
@@ -24,21 +24,20 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../docs.css">
-<script src="../docs.js"></script>
+<script src="../site.js"></script>
 </head>
 <body class="doc">
 <a class="skip" href="#main"><span class="L" lang="en">Skip to content</span><span class="L" lang="es-MX">Saltar al contenido</span></a>
 <header class="bar">
-  <a class="mark" href="../" aria-label="Faradio"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M1 4 L13 11 V21 H1Z M20 15 L33 7 V21 H20Z"/></svg><span>Faradio</span></a>
+  <a class="mark" href="../" aria-label="Faradio"><i></i><span>Faradio</span></a>
   <div class="bar-right">
-    <nav class="site" aria-label="Site" data-es-label="Sitio"><a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a><a href="./" aria-current="true"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a></nav>
+    <nav class="site" aria-label="Site" data-es-label="Sitio"><a href="../whats-new.html"><span class="L" lang="en">What’s new</span><span class="L" lang="es-MX">Novedades</span></a><a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a><a href="./" aria-current="page"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a></nav>
     <div class="lang" role="group" aria-label="Language" data-es-label="Idioma"><button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button><button type="button" data-lang="es" lang="es" aria-label="Español" aria-pressed="false">ES</button></div>
   </div>
 </header>
-<div class="wrap shell">
+<div class="shell">
 <details class="guides" open>
 <summary><span class="L" lang="en">All guides</span><span class="L" lang="es-MX">Todas las guías</span></summary>
-<script>if(innerWidth<960)document.currentScript.parentNode.open=false</script>
 <nav aria-label="Docs" data-es-label="Guías">
 <ul>
 <li><a href="./"><span class="L" lang="en">Overview</span><span class="L" lang="es-MX">Inicio</span></a></li>
@@ -59,34 +58,38 @@
 <main id="main" tabindex="-1">
 <article class="L" lang="en">
 <h1>Costs and tariffs</h1>
-<p class="lede">Today Faradio multiplies energy by one price that you enter. Real tariffs are planned. This page explains both, and how DAC works.</p>
-<nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#today">What it does today</a></li><li><a href="#limits">What to keep in mind</a></li><li><a href="#planned">What is planned</a></li><li><a href="#which-price">Which price should I enter?</a></li><li><a href="#dac">How DAC works</a></li></ul></nav>
+<p class="lede">Faradio multiplies the energy of each charge by the price that applies, and says which one it used. This page explains where prices come from, what the figures leave out, and how DAC works.</p>
+<nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#today">What it does today</a></li><li><a href="#limits">What to keep in mind</a></li><li><a href="#guard">Your bill and the DAC guard</a></li><li><a href="#which-price">Which price should I enter?</a></li><li><a href="#dac">How DAC works</a></li></ul></nav>
 
 <h2 id="today">What it does today</h2>
-<p>Enter your price in <b>Settings &gt; Electricity rate &gt; Cost per kWh</b>, in Mexican pesos.</p>
-<p><b>Cost of a charge = energy the car received × your price per kWh</b></p>
-<p><strong class="untested">Not confirmed on a real car</strong> <b>Costs</b> adds up the finished charges of each month and divides them by the distance driven to get the <b>Cost per 100 km</b>.</p>
-<p>The cost of a trip uses the average price of your recent charges, going back up to 45 days. If there are none, it uses your price from Settings.</p>
+<p>Start in <b>Settings &gt; Your electricity</b> with your country. In Mexico you can choose your CFE household tariff and add your bills. In any country you can use a price per kWh or a price by time of day, in its currency.</p>
+<p><b>Cost of a charge = energy the car received × the price that applies</b></p>
+<p>The price is the first of these that exists, and the app names it:</p>
+<ol>
+<li><b>Typed by you</b>: the cost you wrote for that charge.</li>
+<li><b>The place’s price</b> or <b>Free here</b>: what you set for a named place, such as the office.</li>
+<li><b>Your plan</b>: your CFE tariff or your price by time of day.</li>
+<li><b>Your rate</b>: your price per kWh.</li>
+</ol>
+<p><b>Driving cost per 100 km</b> is what the energy your trips used cost, divided by the distance of those trips. A trip uses the average price of your latest charges. The figure stays empty when there is too little to go on.</p>
+<p><strong class="untested">Not confirmed on a real car</strong> The costs haven’t been compared with a real CFE bill yet.</p>
 
 <h2 id="limits">What to keep in mind</h2>
 <ul>
-<li><b>Losses aren’t included.</b> The meter delivers more than the battery receives, so your bill will be higher than Faradio’s figure.</li>
-<li><b>One price for everything.</b> A public charger or a free one is counted at the same price as home.</li>
-<li><b>Changing the price changes the past.</b> Earlier charges are recalculated with the new price.</li>
-<li><b>No price, no cost.</b> Without a price, Faradio shows the energy and says that the cost is missing. It doesn’t assume one.</li>
+<li><b>Everything here is an estimate.</b> For Mexico, your CFE bill is the authority.</li>
+<li><b>Losses are left out unless you ask for them.</b> The meter delivers more than the battery receives. Your plan can <b>Count charging losses</b> with a typical efficiency; fast chargers then have no price from the plan.</li>
+<li><b>Prices have a start date.</b> A new price applies from its date. Your first one covers your whole history unless you choose otherwise.</li>
+<li><b>No price, no cost.</b> Faradio shows the energy, says why the cost is missing and takes you to where you fix it. It doesn’t assume one.</li>
+<li><b>Currencies aren’t converted.</b> A cost in another currency isn’t added to the totals.</li>
 </ul>
 
-<h2 id="planned">What is planned</h2>
-<p><strong class="planned">Planned</strong> None of this exists in the app yet.</p>
-<ul>
-<li>CFE tariffs with their tiers, seasons, fixed charges and tax</li>
-<li>a price for each place, a different one for AC and DC, and free charging</li>
-<li>energy from the wall, energy in the battery and what was lost</li>
-<li><b>DAC Guard</b>: your 12-month average and the kWh left before the limit</li>
-</ul>
+<h2 id="guard">Your bill and the DAC guard</h2>
+<p>With your tariff and your bills, <b>Costs</b> shows this bill so far, with the house and the car apart, and the price of the next kWh. The DAC guard estimates how far your 12-month average is from the limit, when you would cross it at this pace, what part is the car’s, and whether a second meter would pay off.</p>
+<p>Every figure says whether it was measured, entered by you or estimated. It is Faradio’s calculation, not an official one.</p>
+<p><strong class="planned">Planned</strong> Energy from the wall, energy in the battery and what was lost, side by side.</p>
 
 <h2 id="which-price">Which price should I enter?</h2>
-<p>In Tariffs 1 to 1F, each block of consumption costs more than the one before. The car’s energy comes on top of what your home already uses, so it usually falls in your highest block. Entering that price plus IVA gets closer to reality than your bill’s average price.</p>
+<p>If you choose your CFE tariff, Faradio works out the block for you. This is for a simple price per kWh. In Tariffs 1 to 1F, each block of consumption costs more than the one before. The car’s energy comes on top of what your home already uses, so it usually falls in your highest block. Entering that price plus IVA gets closer to reality than your bill’s average price.</p>
 <p>As an example, these are CFE’s prices for Tariff 1 in December 2026, per kWh and before IVA:</p>
 <div class="scroll" role="region" tabindex="0" aria-label="Which price should I enter?">
 <table>
@@ -112,40 +115,44 @@
 </div>
 <p>In DAC every kWh costs the high price, not only the ones over the limit, and there is a fixed monthly charge. In December 2026 that was MX$6.837 per kWh in the Central region plus MX$148.43 a month, before IVA. Other regions have other prices.</p>
 <p>You leave DAC when your monthly average falls below the limit. CFE’s rule sets no number of months. <a href="https://app.cfe.mx/Aplicaciones/CCFE/Tarifas/TarifasCRECasa/Tarifas/TarifaDAC.aspx">CFE’s DAC page</a> has the current prices.</p>
-<p>The <a href="../index.html#h-cost">home page</a> has an illustration you can move to see how a car changes the bill.</p>
+<p>The <a href="../index.html#stairs">home page</a> has an illustration you can move to see how a car changes the bill.</p>
 <nav class="pn" aria-label="Previous and next guide"><a href="charging-history.html"><small>Previous</small>Charging history and its labels</a><a href="privacy-security.html"><small>Next</small>Privacy and security</a></nav>
 </article>
 
 <article class="L" lang="es-MX">
 <h1>Costos y tarifas</h1>
-<p class="lede">Hoy Faradio multiplica la energía por un precio que tú escribes. Las tarifas reales están planeadas. Esta página explica las dos cosas y cómo funciona la DAC.</p>
-<nav class="toc" aria-label="En esta página"><p>En esta página</p><ul><li><a href="#today">Lo que hace hoy</a></li><li><a href="#limits">Lo que hay que tener en cuenta</a></li><li><a href="#planned">Lo que está planeado</a></li><li><a href="#which-price">¿Qué precio escribo?</a></li><li><a href="#dac">Cómo funciona la DAC</a></li></ul></nav>
+<p class="lede">Faradio multiplica la energía de cada carga por el precio que corresponde y dice cuál usó. Esta página explica de dónde salen los precios, qué no incluyen las cifras y cómo funciona la DAC.</p>
+<nav class="toc" aria-label="En esta página"><p>En esta página</p><ul><li><a href="#today">Lo que hace hoy</a></li><li><a href="#limits">Lo que hay que tener en cuenta</a></li><li><a href="#guard">Tu recibo y el guardián de DAC</a></li><li><a href="#which-price">¿Qué precio escribo?</a></li><li><a href="#dac">Cómo funciona la DAC</a></li></ul></nav>
 
 <h2 id="es-today">Lo que hace hoy</h2>
-<p>Escribe tu precio en <b>Ajustes &gt; Tarifa eléctrica &gt; Costo por kWh</b>, en pesos mexicanos.</p>
-<p><b>Costo de una carga = energía que recibió el auto × tu precio por kWh</b></p>
-<p><strong class="untested">Sin confirmar en un auto real</strong> <b>Costos</b> suma las cargas terminadas de cada mes y las divide entre la distancia recorrida para obtener el <b>Costo por 100 km</b>.</p>
-<p>El costo de un viaje usa el precio promedio de tus cargas recientes, hasta 45 días atrás. Si no hay ninguna, usa el precio de Ajustes.</p>
+<p>Empieza en <b>Ajustes &gt; Tu electricidad</b> con tu país. En México puedes elegir tu tarifa doméstica de la CFE y agregar tus recibos. En cualquier país puedes usar un precio por kWh o un precio por horario, en su moneda.</p>
+<p><b>Costo de una carga = energía que recibió el auto × el precio que corresponde</b></p>
+<p>El precio es el primero de estos que exista, y la app dice cuál es:</p>
+<ol>
+<li><b>Escrito por ti</b>: el costo que pusiste en esa carga.</li>
+<li><b>Precio del lugar</b> o <b>Gratis aquí</b>: lo que definiste para un lugar con nombre, como la oficina.</li>
+<li><b>Tu plan</b>: tu tarifa de la CFE o tu precio por horario.</li>
+<li><b>Tu tarifa</b>: tu precio por kWh.</li>
+</ol>
+<p>El <b>Costo de manejar 100 km</b> es lo que costó la energía que usaron tus viajes, entre la distancia de esos viajes. Un viaje usa el precio promedio de tus últimas cargas. La cifra se queda vacía cuando hay muy pocos datos.</p>
+<p><strong class="untested">Sin confirmar en un auto real</strong> Los costos todavía no se han comparado con un recibo real de la CFE.</p>
 
 <h2 id="es-limits">Lo que hay que tener en cuenta</h2>
 <ul>
-<li><b>No incluye pérdidas.</b> El medidor entrega más de lo que recibe la batería, así que tu recibo será más alto que la cifra de Faradio.</li>
-<li><b>Un precio para todo.</b> Un cargador público o gratuito se cuenta al mismo precio que tu casa.</li>
-<li><b>Cambiar el precio cambia el pasado.</b> Las cargas anteriores se recalculan con el precio nuevo.</li>
-<li><b>Sin precio no hay costo.</b> Si no hay precio, Faradio muestra la energía y dice que falta el costo. No supone uno.</li>
+<li><b>Todo aquí es una estimación.</b> En México, tu recibo de la CFE manda.</li>
+<li><b>Las pérdidas no se incluyen si no lo pides.</b> El medidor entrega más de lo que recibe la batería. Tu plan puede <b>Contar las pérdidas al cargar</b> con una eficiencia típica; en ese caso los cargadores rápidos quedan sin precio del plan.</li>
+<li><b>Los precios tienen fecha de inicio.</b> Un precio nuevo se aplica desde su fecha. El primero cubre todo tu historial, salvo que elijas otra cosa.</li>
+<li><b>Sin precio no hay costo.</b> Faradio muestra la energía, dice por qué falta el costo y te lleva a donde se arregla. No supone uno.</li>
+<li><b>Las monedas no se convierten.</b> Un costo en otra moneda no se suma a los totales.</li>
 </ul>
 
-<h2 id="es-planned">Lo que está planeado</h2>
-<p><strong class="planned">Planeado</strong> Nada de esto existe todavía en la app.</p>
-<ul>
-<li>tarifas de la CFE con sus escalones, temporadas, cargos fijos e impuestos</li>
-<li>un precio por lugar, distinto para AC y DC, y cargas gratis</li>
-<li>energía de la pared, energía en la batería y lo que se perdió</li>
-<li><b>DAC Guard</b>: tu promedio de 12 meses y los kWh que faltan para el límite</li>
-</ul>
+<h2 id="es-guard">Tu recibo y el guardián de DAC</h2>
+<p>Con tu tarifa y tus recibos, <b>Costos</b> muestra este recibo hasta ahora, con la casa y el auto por separado, y el precio del siguiente kWh. El guardián de DAC estima qué tan lejos está tu promedio de 12 meses del límite, cuándo lo cruzarías a este ritmo, qué parte es del auto y si te convendría un segundo medidor.</p>
+<p>Cada cifra dice si se midió, la escribiste tú o es estimada. Es un cálculo de Faradio, no oficial.</p>
+<p><strong class="planned">Planeado</strong> Energía de la pared, energía en la batería y lo que se perdió, lado a lado.</p>
 
 <h2 id="es-which-price">¿Qué precio escribo?</h2>
-<p>En las tarifas 1 a 1F, cada bloque de consumo cuesta más que el anterior. La energía del auto se suma a lo que tu casa ya usa, así que por lo general cae en tu bloque más caro. Escribir ese precio más IVA se acerca más a la realidad que el precio promedio de tu recibo.</p>
+<p>Si eliges tu tarifa de la CFE, Faradio calcula el escalón por ti. Esto es para un precio simple por kWh. En las tarifas 1 a 1F, cada bloque de consumo cuesta más que el anterior. La energía del auto se suma a lo que tu casa ya usa, así que por lo general cae en tu bloque más caro. Escribir ese precio más IVA se acerca más a la realidad que el precio promedio de tu recibo.</p>
 <p>Como ejemplo, estos son los precios de la CFE para la Tarifa 1 en diciembre de 2026, por kWh y antes de IVA:</p>
 <div class="scroll" role="region" tabindex="0" aria-label="¿Qué precio escribo?">
 <table>
@@ -171,14 +178,14 @@
 </div>
 <p>En DAC todos los kWh cuestan el precio alto, no solo los que pasan del límite, y hay un cargo fijo mensual. En diciembre de 2026 eran MX$6.837 por kWh en la región Central más MX$148.43 al mes, antes de IVA. Otras regiones tienen otros precios.</p>
 <p>Sales de DAC cuando tu promedio mensual baja del límite. La regla de la CFE no fija un número de meses. La <a href="https://app.cfe.mx/Aplicaciones/CCFE/Tarifas/TarifasCRECasa/Tarifas/TarifaDAC.aspx">página DAC de la CFE</a> tiene los precios vigentes.</p>
-<p>La <a href="../index.html#h-cost">página de inicio</a> tiene una ilustración que puedes mover para ver cómo cambia el recibo con un auto.</p>
+<p>La <a href="../index.html#stairs">página de inicio</a> tiene una ilustración que puedes mover para ver cómo cambia el recibo con un auto.</p>
 <nav class="pn" aria-label="Guía anterior y siguiente"><a href="charging-history.html"><small>Anterior</small>Historial de carga y sus etiquetas</a><a href="privacy-security.html"><small>Siguiente</small>Privacidad y seguridad</a></nav>
 </article>
 </main>
 </div>
 <footer class="foot">
   <div class="wrap">
-    <p class="foot-nav"><a href="../"><span class="L" lang="en">Home</span><span class="L" lang="es-MX">Inicio</span></a> <a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a> <a href="./"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a> <span><span class="L" lang="en">Privacy notice and terms: coming</span><span class="L" lang="es-MX">Aviso de privacidad y términos: próximamente</span></span></p>
+    <p class="foot-nav"><a href="../"><span class="L" lang="en">Home</span><span class="L" lang="es-MX">Inicio</span></a> <a href="../whats-new.html"><span class="L" lang="en">What’s new</span><span class="L" lang="es-MX">Novedades</span></a> <a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a> <a href="./"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a> <span><span class="L" lang="en">Privacy notice and terms: coming</span><span class="L" lang="es-MX">Aviso de privacidad y términos: próximamente</span></span></p>
     <p><span class="L" lang="en">Faradio works with Tesla vehicles through Tesla’s official Fleet API. Faradio is an independent product of Soluciones en Redes Digitales S de RL de CV (SOREDI). It is not affiliated with, authorised, endorsed or sponsored by Tesla, Inc., and no part of it is a Tesla product. “Tesla”, “Model S”, “Model 3”, “Model X”, “Model Y” and “Cybertruck” are trademarks of Tesla, Inc., used here only to identify the vehicles Faradio works with. All trademarks belong to their respective owners.</span><span class="L" lang="es-MX">Faradio funciona con vehículos Tesla a través de la Fleet API oficial de Tesla. Faradio es un producto independiente de Soluciones en Redes Digitales S de RL de CV (SOREDI). No está afiliada a Tesla, Inc., ni cuenta con su autorización, respaldo o patrocinio, y ninguna parte de ella es un producto de Tesla. «Tesla», «Model S», «Model 3», «Model X», «Model Y» y «Cybertruck» son marcas de Tesla, Inc., usadas aquí solo para identificar los vehículos con los que Faradio funciona. Todas las marcas pertenecen a sus respectivos dueños.</span></p>
     <p><span class="L" lang="en">This site uses no cookies and no trackers. It only remembers your language, in your own browser.</span><span class="L" lang="es-MX">Este sitio no usa cookies ni rastreadores. Solo recuerda tu idioma, en tu propio navegador.</span></p>
     <p>© 2026 Soluciones en Redes Digitales S de RL de CV (SOREDI)</p>

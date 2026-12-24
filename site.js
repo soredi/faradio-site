@@ -1,5 +1,5 @@
-/* FAQ and docs: language, answer links and the FAQ filter. Runs in the head so the right language paints first.
-   The home page has its own script (app.js); both share the 'faradio-lang' choice. */
+/* Every page: language, answer links and the FAQ filter. Runs in the head so the right language paints first.
+   What only the home page does is in app.js. */
 (() => {
 const root = document.documentElement;
 root.classList.add('js');
@@ -55,8 +55,8 @@ addEventListener('DOMContentLoaded', () => {
   addEventListener('beforeprint', () => { closed = [...document.querySelectorAll('.group details:not([open])')]; closed.forEach(d => d.open = true) });
   addEventListener('afterprint', () => { closed.forEach(d => d.open = false) });
 
-  const guides = document.querySelector('.guides');
-  if (guides) matchMedia('(min-width:60rem)').addEventListener('change', e => { guides.open = e.matches });
+  const guides = document.querySelector('.guides'), wide = matchMedia('(min-width:60rem)');
+  if (guides) { guides.open = wide.matches; wide.addEventListener('change', e => { guides.open = e.matches }) }
 
   document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => { setLang(b.dataset.lang, true); reveal() }));
   setLang(lang, false);

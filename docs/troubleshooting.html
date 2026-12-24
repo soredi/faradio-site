@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-es="Solución de problemas · Faradio">Troubleshooting · Faradio</title>
 <meta name="description" content="The real messages Faradio shows, what each one means and what to do about it.">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0B0E14" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#F3F4F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0C1017" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://faradio.app/docs/troubleshooting">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Faradio">
@@ -24,21 +24,20 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../docs.css">
-<script src="../docs.js"></script>
+<script src="../site.js"></script>
 </head>
 <body class="doc">
 <a class="skip" href="#main"><span class="L" lang="en">Skip to content</span><span class="L" lang="es-MX">Saltar al contenido</span></a>
 <header class="bar">
-  <a class="mark" href="../" aria-label="Faradio"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M1 4 L13 11 V21 H1Z M20 15 L33 7 V21 H20Z"/></svg><span>Faradio</span></a>
+  <a class="mark" href="../" aria-label="Faradio"><i></i><span>Faradio</span></a>
   <div class="bar-right">
-    <nav class="site" aria-label="Site" data-es-label="Sitio"><a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a><a href="./" aria-current="true"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a></nav>
+    <nav class="site" aria-label="Site" data-es-label="Sitio"><a href="../whats-new.html"><span class="L" lang="en">What’s new</span><span class="L" lang="es-MX">Novedades</span></a><a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a><a href="./" aria-current="page"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a></nav>
     <div class="lang" role="group" aria-label="Language" data-es-label="Idioma"><button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button><button type="button" data-lang="es" lang="es" aria-label="Español" aria-pressed="false">ES</button></div>
   </div>
 </header>
-<div class="wrap shell">
+<div class="shell">
 <details class="guides" open>
 <summary><span class="L" lang="en">All guides</span><span class="L" lang="es-MX">Todas las guías</span></summary>
-<script>if(innerWidth<960)document.currentScript.parentNode.open=false</script>
 <nav aria-label="Docs" data-es-label="Guías">
 <ul>
 <li><a href="./"><span class="L" lang="en">Overview</span><span class="L" lang="es-MX">Inicio</span></a></li>
@@ -104,7 +103,7 @@
 <h3 id="session">Your Tesla session expired or was revoked. Sign in again.</h3>
 <p>This happens if you changed your Tesla password or removed Faradio’s permission. Signing in again keeps your history.</p>
 <h3 id="region">Your Tesla account belongs to another region. Change it in Settings.</h3>
-<p>Open <b>Settings &gt; Account</b> and choose the region of your Tesla account.</p>
+<p>Open <b>Settings &gt; Cars &amp; account</b> and choose the region of your Tesla account.</p>
 <h3 id="rate-limit">Too many requests to Tesla. Try again later.</h3>
 <p>Tesla limits how many requests each app can make. Wait; pressing <b>Refresh</b> repeatedly doesn’t help.</p>
 <h3 id="tesla-down">Tesla's servers are having problems. Try again later.</h3>
@@ -121,18 +120,18 @@
 <p>Quit Faradio and <a href="export-backup.html#by-hand">make a copy of the folder</a> before you try anything else. Don’t delete the file.</p>
 <h3 id="history-not-saved">The history couldn't be saved on your Mac.</h3>
 <p>Check that your disk has free space, then reopen Faradio.</p>
-<h3 id="unpriced">… have no known price and aren't included in the cost. Set your rate in Settings.</h3>
-<p>Enter your price in <b>Settings &gt; Electricity rate</b>. Faradio doesn’t invent one.</p>
+<h3 id="unpriced">… have no known price and aren't in the cost.</h3>
+<p>Press <b>Fix the Price</b>, or open <b>Settings &gt; Your electricity</b>. Faradio says why the price is missing and doesn’t invent one.</p>
 <h3 id="unexpected">Something went wrong. Try again. (…)</h3>
 <p>Try again. If it comes back, keep the code in parentheses. It holds only the type of failure and a number, no personal data.</p>
 
 <h2 id="data">Something is missing or looks wrong</h2>
 <h3 id="missing">A trip or a charge doesn’t appear</h3>
-<p>Faradio records only while it is open and the Mac is awake. It adds what it can work out later, marked <b>Inferred</b>. Movements under half a kilometre and top-ups of one or two points can go unnoticed.</p>
+<p>Faradio records only while it is open and the Mac is awake. It adds what it can work out later, marked <b>Estimated</b>. Movements under half a kilometre and top-ups of one or two points can go unnoticed.</p>
 <h3 id="bill">The cost doesn’t match my bill</h3>
-<p>It won’t match exactly: losses aren’t included and there is one flat price. <a href="costs.html#limits">What the cost leaves out</a>.</p>
+<p>It won’t match exactly: it is an estimate, and charging losses are left out unless your plan counts them. Check your tariff and your bills in <b>Settings &gt; Your electricity</b>. <a href="costs.html#limits">What the cost leaves out</a>.</p>
 <h3 id="battery">The battery trend goes up and down</h3>
-<p>Temperature and rounding move each reading. Look at several weeks.</p>
+<p>Temperature and rounding move each reading. Look at the margin and at several months. If a change is smaller than its margin, Faradio says so.</p>
 
 <h2 id="help">Still stuck?</h2>
 <p>Write to <a href="mailto:support@faradio.app">support@faradio.app</a>. If an error ends in a short code in parentheses, include it.</p>
@@ -186,7 +185,7 @@
 <h3 id="es-session">Tu sesión con Tesla venció o fue revocada. Inicia sesión otra vez.</h3>
 <p>Pasa si cambiaste tu contraseña de Tesla o quitaste el permiso de Faradio. Al iniciar sesión otra vez conservas tu historial.</p>
 <h3 id="es-region">Tu cuenta de Tesla pertenece a otra región. Cámbiala en Ajustes.</h3>
-<p>Abre <b>Ajustes &gt; Cuenta</b> y elige la región de tu cuenta de Tesla.</p>
+<p>Abre <b>Ajustes &gt; Autos y cuenta</b> y elige la región de tu cuenta de Tesla.</p>
 <h3 id="es-rate-limit">Demasiadas solicitudes a Tesla. Intenta más tarde.</h3>
 <p>Tesla limita cuántas solicitudes puede hacer cada app. Espera; oprimir <b>Actualizar</b> varias veces no ayuda.</p>
 <h3 id="es-tesla-down">Los servidores de Tesla tienen problemas. Intenta más tarde.</h3>
@@ -203,18 +202,18 @@
 <p>Sal de Faradio y <a href="export-backup.html#by-hand">haz una copia de la carpeta</a> antes de intentar otra cosa. No borres el archivo.</p>
 <h3 id="es-history-not-saved">No se pudo guardar el historial en tu Mac.</h3>
 <p>Revisa que tu disco tenga espacio libre y vuelve a abrir Faradio.</p>
-<h3 id="es-unpriced">… no tienen precio conocido y no están en el costo. Define tu tarifa en Ajustes.</h3>
-<p>Escribe tu precio en <b>Ajustes &gt; Tarifa eléctrica</b>. Faradio no inventa uno.</p>
+<h3 id="es-unpriced">… no tienen un precio conocido y no están en el costo.</h3>
+<p>Oprime <b>Corregir el precio</b>, o abre <b>Ajustes &gt; Tu electricidad</b>. Faradio dice por qué falta el precio y no inventa uno.</p>
 <h3 id="es-unexpected">Ocurrió un problema inesperado. Intenta de nuevo. (…)</h3>
 <p>Intenta de nuevo. Si regresa, guarda el código entre paréntesis. Solo contiene el tipo de falla y un número, sin datos personales.</p>
 
 <h2 id="es-data">Falta algo o se ve mal</h2>
 <h3 id="es-missing">No aparece un viaje o una carga</h3>
-<p>Faradio solo registra mientras está abierta y la Mac está despierta. Después agrega lo que puede calcular, marcado como <b>Inferido</b>. Los movimientos de menos de medio kilómetro y las cargas de uno o dos puntos pueden pasar inadvertidos.</p>
+<p>Faradio solo registra mientras está abierto y la Mac está despierta. Después agrega lo que puede calcular, marcado como <b>Estimado</b>. Los movimientos de menos de medio kilómetro y las cargas de uno o dos puntos pueden pasar inadvertidos.</p>
 <h3 id="es-bill">El costo no coincide con mi recibo</h3>
-<p>No va a coincidir exacto: no incluye pérdidas y usa un solo precio fijo. <a href="costs.html#limits">Lo que el costo deja fuera</a>.</p>
+<p>No va a coincidir exacto: es una estimación, y la pérdida al cargar no se incluye salvo que tu plan la cuente. Revisa tu tarifa y tus recibos en <b>Ajustes &gt; Tu electricidad</b>. <a href="costs.html#limits">Lo que el costo deja fuera</a>.</p>
 <h3 id="es-battery">La tendencia de batería sube y baja</h3>
-<p>La temperatura y el redondeo mueven cada lectura. Fíjate en varias semanas.</p>
+<p>La temperatura y el redondeo mueven cada lectura. Fíjate en el margen y en varios meses. Si un cambio es menor que su margen, Faradio lo dice.</p>
 
 <h2 id="es-help">¿Sigues con el problema?</h2>
 <p>Escribe a <a href="mailto:support@faradio.app">support@faradio.app</a>. Si un error termina con un código corto entre paréntesis, inclúyelo.</p>
@@ -224,7 +223,7 @@
 </div>
 <footer class="foot">
   <div class="wrap">
-    <p class="foot-nav"><a href="../"><span class="L" lang="en">Home</span><span class="L" lang="es-MX">Inicio</span></a> <a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a> <a href="./"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a> <span><span class="L" lang="en">Privacy notice and terms: coming</span><span class="L" lang="es-MX">Aviso de privacidad y términos: próximamente</span></span></p>
+    <p class="foot-nav"><a href="../"><span class="L" lang="en">Home</span><span class="L" lang="es-MX">Inicio</span></a> <a href="../whats-new.html"><span class="L" lang="en">What’s new</span><span class="L" lang="es-MX">Novedades</span></a> <a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a> <a href="./"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a> <span><span class="L" lang="en">Privacy notice and terms: coming</span><span class="L" lang="es-MX">Aviso de privacidad y términos: próximamente</span></span></p>
     <p><span class="L" lang="en">Faradio works with Tesla vehicles through Tesla’s official Fleet API. Faradio is an independent product of Soluciones en Redes Digitales S de RL de CV (SOREDI). It is not affiliated with, authorised, endorsed or sponsored by Tesla, Inc., and no part of it is a Tesla product. “Tesla”, “Model S”, “Model 3”, “Model X”, “Model Y” and “Cybertruck” are trademarks of Tesla, Inc., used here only to identify the vehicles Faradio works with. All trademarks belong to their respective owners.</span><span class="L" lang="es-MX">Faradio funciona con vehículos Tesla a través de la Fleet API oficial de Tesla. Faradio es un producto independiente de Soluciones en Redes Digitales S de RL de CV (SOREDI). No está afiliada a Tesla, Inc., ni cuenta con su autorización, respaldo o patrocinio, y ninguna parte de ella es un producto de Tesla. «Tesla», «Model S», «Model 3», «Model X», «Model Y» y «Cybertruck» son marcas de Tesla, Inc., usadas aquí solo para identificar los vehículos con los que Faradio funciona. Todas las marcas pertenecen a sus respectivos dueños.</span></p>
     <p><span class="L" lang="en">This site uses no cookies and no trackers. It only remembers your language, in your own browser.</span><span class="L" lang="es-MX">Este sitio no usa cookies ni rastreadores. Solo recuerda tu idioma, en tu propio navegador.</span></p>
     <p>© 2026 Soluciones en Redes Digitales S de RL de CV (SOREDI)</p>
