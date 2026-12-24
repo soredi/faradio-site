@@ -35,7 +35,7 @@ no longer apply. Adding a guide means adding it to the sidebar of every page in 
 
 Captures: only from the app's demo or its tests with sample cars. Never one with a real car, place or account.
 
-`docs/rediseno/` has the review screenshots of the redesign. It isn't part of the site: leave it out of the
+`revision/` has the review screenshots of the redesign. It isn't part of the site: leave it out of the
 folder you deploy.
 
 ## Do not remove
@@ -52,4 +52,7 @@ Then open http://127.0.0.1:8000.
 
 Cloudflare Pages, by hand:
 
-    npx wrangler@3 pages deploy <dir> --project-name sgd023-webapp-site-pro --branch main
+    scripts/export.sh /tmp/faradio-site-out
+    npx wrangler@3 pages deploy /tmp/faradio-site-out --project-name sgd023-webapp-site-pro --branch main
+
+`scripts/export.sh` copies what is public and leaves out `README.md`, `scripts/` and `revision/` (review screenshots).

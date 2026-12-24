@@ -70,7 +70,7 @@ html:not(.es) .L[lang|="es"],html.es .L[lang="en"]{display:none!important}
   min-height:var(--bar);padding-inline:1.25rem;background:var(--sidebar);border-bottom:1px solid var(--line);font-size:.9375rem}
 .mark{display:flex;align-items:center;gap:.6rem;color:var(--ink);text-decoration:none;font:700 1.25rem var(--din);min-height:2.75rem}
 /* The logo of the whole site: replace mark.svg (and this size, if its shape changes). The favicons are separate files. */
-.mark i{width:1.6rem;height:1.05rem;background:url(mark.svg) center/contain no-repeat}
+.mark i{width:1.6rem;height:1.6rem;background:url(mark.svg) center/contain no-repeat}
 .bar-right{display:flex;align-items:center;gap:clamp(.75rem,2vw,1.5rem)}
 .site{display:flex;gap:clamp(.75rem,2vw,1.5rem)}
 .site a{display:flex;align-items:center;min-height:2.75rem;color:var(--ink2);text-decoration:none;white-space:nowrap}
