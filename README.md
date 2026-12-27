@@ -17,8 +17,12 @@ JavaScript: no build step, no dependencies, no external requests.
 - `mark.svg`: the logo in the header of every page. Replace this file to change it everywhere; its size is
   in `.mark i` in `style.css`. The favicons, `apple-touch-icon.png` and `og.png` are separate files.
 - `icons.svg`: the app's icons. `img/`: captures of the app with sample data, `name-language-scheme.webp`;
-  the ones ending in `-s` are crops for phones.
-- No inline scripts or styles, so that the pages work under a strict Content-Security-Policy.
+  `-s` are crops for tablets (up to 60rem) and `-xs` for phones (up to 30rem), small enough to be read there.
+  `scripts/make-images.sh <app repo>` cuts most of them again; it says where each comes from.
+- `_headers`: a strict Content-Security-Policy (only this site's own scripts, styles and images) and the other
+  security headers. No inline scripts or styles, or the browser blocks them. Anything a third party injects
+  (Cloudflare Web Analytics, for one) is blocked too. `Strict-Transport-Security` covers only faradio.app, not its
+  subdomains, because other services live there.
 
 URLs are relative, except `og:image`, `og:url`, `canonical` and the links in `404.html`.
 
@@ -34,9 +38,34 @@ update `whats-new.html`, the version in `index.html`, `docs/index.html` and `faq
 no longer apply. Adding a guide means adding it to the sidebar of every page in `docs/`.
 
 Captures: only from the app's demo or its tests with sample cars. Never one with a real car, place or account.
+The app's captures since 0.26 have maps with streets: cut around them, as `make-images.sh` does.
 
-`revision/` has the review screenshots of the redesign. It isn't part of the site: leave it out of the
-folder you deploy.
+### SOREDI's optional service (recording with the Mac off, web access, trial)
+
+It works only in SOREDI's internal tests: always `Planned`, never a date. The only privacy sentence allowed is "Our servers read
+live data in memory for a moment to encrypt it and check your alerts; we can't read the history we store, because only you
+hold the key", and its Spanish pair. `scripts/check-text.py` has the list of phrases that must never appear.
+
+## Check before publishing
+
+    scripts/export.sh /tmp/faradio-site-out            # only what is committed
+    python3 scripts/check-text.py /tmp/faradio-site-out
+    PLAYWRIGHT=<folder of playwright-core> node scripts/check-browser.mjs /tmp/faradio-site-out
+
+- `check-text.py`: forbidden phrases, links, anchors, icons, both languages with the same blocks, ids and labels, nothing inline.
+- `check-browser.mjs`: opens every page in Chrome with the headers of `_headers`, in both languages, at 375, 768 and 1440 px, dark and
+  light. Fails on a CSP violation, console error, outside request, missing image, sideways scroll, text under 12 px or a control
+  under 44 px, and if the app's public key is not served as it should. `--shots <folder>` saves captures.
+- The key must not change: `git diff --stat main -- .well-known` prints nothing.
+
+`revision/` and `docs/capturas/` have review screenshots. They aren't part of the site: `scripts/export.sh` leaves them out,
+so never deploy the repo folder itself.
+
+## Changes
+
+- **0.27.0 (December 2026).** Texts up to date with 0.25 to 0.27. New section "Recording while your Mac is off", planned, in the home page
+  and in Privacy and security. The web version is described as view-only, at app.faradio.app. Captures readable on phones and tablets, tap
+  targets of 44 px, security headers and the two check scripts. Before and after in `docs/capturas/al-dia-027/`.
 
 ## Do not remove
 
@@ -55,4 +84,4 @@ Cloudflare Pages, by hand:
     scripts/export.sh /tmp/faradio-site-out
     npx wrangler@3 pages deploy /tmp/faradio-site-out --project-name sgd023-webapp-site-pro --branch main
 
-`scripts/export.sh` copies what is public and leaves out `README.md`, `scripts/` and `revision/` (review screenshots).
+`scripts/export.sh` copies what is public and leaves out `README.md`, `scripts/`, `revision/` and `docs/capturas/`.

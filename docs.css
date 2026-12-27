@@ -74,6 +74,8 @@ thead th,thead td{color:var(--ink2);font-size:.875rem} th{font-weight:600}
   .guides summary{display:list-item;min-height:2.75rem;padding:.65rem 0;font-weight:600;cursor:pointer}
   .guides nav{padding-bottom:.75rem} .guides a{min-height:2.75rem}
   .doc [id]{scroll-margin-top:calc(var(--bar) + 1.25rem)}
+  .toc li{padding:0} .toc a,.cards a,.perma a,.a>p>a:only-child{display:flex;align-items:center;min-height:2.75rem} .perma a{display:inline-flex;min-width:2.75rem}
+  .pn a{min-height:2.75rem}
 }
 @media (max-width:40rem){
   .doc main,.guides{padding-inline:1rem}
