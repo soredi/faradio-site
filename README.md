@@ -48,9 +48,14 @@ The app's captures since 0.26 have maps with streets: cut around them, as `make-
 ### SOREDI's optional service (recording with the Mac off, web access, trial)
 
 It works only for the people testing Faradio by invitation: always `In testing`, never a date. What isn't built (history in the
-browser, delicate commands from it, buying a plan) is `Planned`. The only privacy sentence allowed is "Our servers read
-live data in memory for a moment to encrypt it and check your alerts; we can't read the history we store, because only you
-hold the key", and its Spanish pair. `scripts/check-text.py` has the list of phrases that must never appear.
+browser, delicate commands from it, buying a plan) is `Planned`.
+
+About privacy, say only: "Our servers read live data in memory for a moment to encrypt it and check your alerts. The recorded
+history is stored encrypted.", and its Spanish pair. Until the protocol is published and an outside audit passes, never say who
+holds the keys or that SOREDI can't read the history: not in text, alt text or inside a capture. The app's consent and recovery
+key sheets say it, so they are not shown. `scripts/check-text.py` has the list of phrases that must never appear.
+
+The home charger has a "current status", never "live". The trial is once per account.
 
 ## Check before publishing
 

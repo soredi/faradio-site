@@ -28,8 +28,6 @@ for l in en es; do for t in dark light; do
   cut $a/welcome-$k.webp         welcome-$k-xs     722 720 364 116
   # 0.25 to 0.27: recording while the Mac is off
   cut ola4/v0270/logbook-waiting-100-$k.jpg waiting-$k    470 225 420 270
-  cwebp -quiet -q 86 -m 6 "$SRC/ola4/v0250/sheet-recording-$k.png" -o "$OUT/consent-$k.webp"
-  cwebp -quiet -q 86 -m 6 "$SRC/ola4/v0250/sheet-recovery-$k.png"  -o "$OUT/recovery-$k.webp"
 done; done
 # Costs reads best in a narrow window, which was captured in dark only; light uses the top of the same card.
 for l in en es; do

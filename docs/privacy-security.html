@@ -122,28 +122,28 @@
 <h3 id="hosted-how">How it works</h3>
 <ol>
 <li>You allow recording for your cars. Location is a separate choice: without it, trips have no route.</li>
-<li>Your Mac makes the keys and shows you a recovery key, once. Recording starts only after you say you saved it.</li>
-<li>The car sends its data to SOREDI’s service, which encrypts it for your key and stores it.</li>
-<li>Your Mac downloads what was recorded when Faradio opens, when the Mac wakes or when the connection returns, and opens it with your key. It only fills silences: what your Mac saw, and the costs and purposes you typed, stay.</li>
+<li>The app shows you a recovery key, once. Recording starts only after you say you saved it.</li>
+<li>The car sends its data to SOREDI’s service, which encrypts it and stores it.</li>
+<li>Your Mac downloads what was recorded when Faradio opens, when the Mac wakes or when the connection returns. It only fills silences: what your Mac saw, and the costs and purposes you typed, stay.</li>
 </ol>
-<h3 id="hosted-reads">What SOREDI can and can’t read</h3>
-<p>Our servers read live data in memory for a moment to encrypt it and check your alerts; we can’t read the history we store, because only you hold the key.</p>
-<div class="scroll" role="region" tabindex="0" aria-label="What SOREDI can and can’t read">
+<h3 id="hosted-reads">What the service reads and stores</h3>
+<p>Our servers read live data in memory for a moment to encrypt it and check your alerts. The recorded history is stored encrypted.</p>
+<div class="scroll" role="region" tabindex="0" aria-label="What the service reads and stores">
 <table>
-<thead><tr><th scope="col">What</th><th scope="col">Can SOREDI read it?</th></tr></thead>
+<thead><tr><th scope="col">What</th><th scope="col">What happens with it</th></tr></thead>
 <tbody>
-<tr><th scope="row">Live data from the car, with location if you allow it</th><td>Yes, in memory, for the moment it takes to encrypt it</td></tr>
-<tr><th scope="row">Recorded trips, charges and places</th><td>No. They are stored encrypted for your key</td></tr>
-<tr><th scope="row">Which cars are recorded, and when each piece arrived and its size</th><td>Yes. That hints at when a car was in use, not where or how</td></tr>
-<tr><th scope="row">Your Tesla password</th><td>No. You type it on Tesla’s page</td></tr>
+<tr><th scope="row">Live data from the car, with location if you allow it</th><td>Our servers read it in memory, for the moment it takes to encrypt it and check your alerts</td></tr>
+<tr><th scope="row">Recorded trips, charges and places</th><td>Stored encrypted</td></tr>
+<tr><th scope="row">Which cars are recorded, and when each piece arrived and its size</th><td>SOREDI can see it. It hints at when a car was in use</td></tr>
+<tr><th scope="row">Your Tesla password</th><td>You type it on Tesla’s page, not in Faradio</td></tr>
 </tbody>
 </table>
 </div>
 <p>While it is connected, the service also holds a permission from Tesla to read your cars’ data. If you approve a browser, it also signs the commands you send from it, only those on the closed list.</p>
 <h3 id="hosted-key">The recovery key</h3>
 <ul>
-<li>SOREDI doesn’t have it and can’t give you another copy.</li>
-<li>If you lose all your devices and the recovery key, what the service stored can’t be opened again, by you or by SOREDI.</li>
+<li>The app shows it only once. Print it or save it as a PDF.</li>
+<li>If you lose it and all your devices, you may lose what the service stored.</li>
 <li>Whoever has it and can enter your account can read the recorded history. Keep it away from your Mac, somewhere safe.</li>
 <li>Opening the history on another Mac with the recovery key isn’t built yet.</li>
 </ul>
@@ -233,28 +233,28 @@
 <h3 id="es-hosted-how">Cómo funciona</h3>
 <ol>
 <li>Permites grabar tus autos. La ubicación se elige aparte: sin ella, los viajes no tienen ruta.</li>
-<li>Tu Mac crea las llaves y te muestra una llave de recuperación, una sola vez. La grabación empieza solo después de que digas que la guardaste.</li>
-<li>El auto envía sus datos al servicio de SOREDI, que los cifra para tu llave y los guarda.</li>
-<li>Tu Mac descarga lo grabado al abrir Faradio, al despertar o al volver la conexión, y lo abre con tu llave. Solo llena silencios: lo que tu Mac vio, y los costos y propósitos que escribiste, se quedan.</li>
+<li>La app te muestra una llave de recuperación, una sola vez. La grabación empieza solo después de que digas que la guardaste.</li>
+<li>El auto envía sus datos al servicio de SOREDI, que los cifra y los guarda.</li>
+<li>Tu Mac descarga lo grabado al abrir Faradio, al despertar o al volver la conexión. Solo llena silencios: lo que tu Mac vio, y los costos y propósitos que escribiste, se quedan.</li>
 </ol>
-<h3 id="es-hosted-reads">Lo que SOREDI puede y no puede leer</h3>
-<p>Nuestros servidores leen los datos en vivo un instante en memoria para cifrarlos y revisar tus alertas; no podemos leer el historial que guardamos, porque solo tú tienes la llave.</p>
-<div class="scroll" role="region" tabindex="0" aria-label="Lo que SOREDI puede y no puede leer">
+<h3 id="es-hosted-reads">Lo que el servicio lee y guarda</h3>
+<p>Nuestros servidores leen los datos en vivo un instante en memoria para cifrarlos y revisar tus alertas. El historial grabado se guarda cifrado.</p>
+<div class="scroll" role="region" tabindex="0" aria-label="Lo que el servicio lee y guarda">
 <table>
-<thead><tr><th scope="col">Qué</th><th scope="col">¿Puede leerlo SOREDI?</th></tr></thead>
+<thead><tr><th scope="col">Qué</th><th scope="col">Qué pasa con eso</th></tr></thead>
 <tbody>
-<tr><th scope="row">Datos en vivo del auto, con ubicación si la permites</th><td>Sí, en memoria, el instante que toma cifrarlos</td></tr>
-<tr><th scope="row">Viajes, cargas y lugares grabados</th><td>No. Se guardan cifrados para tu llave</td></tr>
-<tr><th scope="row">Qué autos se graban, y cuándo llegó cada parte y su tamaño</th><td>Sí. Da una idea de cuándo se usó el auto, no de dónde ni cómo</td></tr>
-<tr><th scope="row">Tu contraseña de Tesla</th><td>No. La escribes en la página de Tesla</td></tr>
+<tr><th scope="row">Datos en vivo del auto, con ubicación si la permites</th><td>Nuestros servidores los leen en memoria, el instante que toma cifrarlos y revisar tus alertas</td></tr>
+<tr><th scope="row">Viajes, cargas y lugares grabados</th><td>Se guardan cifrados</td></tr>
+<tr><th scope="row">Qué autos se graban, y cuándo llegó cada parte y su tamaño</th><td>SOREDI lo puede ver. Da una idea de cuándo se usó el auto</td></tr>
+<tr><th scope="row">Tu contraseña de Tesla</th><td>La escribes en la página de Tesla, no en Faradio</td></tr>
 </tbody>
 </table>
 </div>
 <p>Mientras está conectado, el servicio también tiene un permiso de Tesla para leer los datos de tus autos. Si apruebas un navegador, también firma los comandos que envías desde él, solo los de la lista cerrada.</p>
 <h3 id="es-hosted-key">La llave de recuperación</h3>
 <ul>
-<li>SOREDI no la tiene ni puede darte otra copia.</li>
-<li>Si pierdes todos tus dispositivos y la llave de recuperación, lo que guardó el servicio ya no se puede abrir: ni tú ni SOREDI.</li>
+<li>La app la muestra una sola vez. Imprímela o guárdala en PDF.</li>
+<li>Si la pierdes junto con todos tus dispositivos, puedes perder lo que guardó el servicio.</li>
 <li>Quien la tenga y pueda entrar a tu cuenta puede leer el historial grabado. Guárdala lejos de tu Mac, en un lugar seguro.</li>
 <li>Abrir el historial en otra Mac con la llave de recuperación todavía no está hecho.</li>
 </ul>

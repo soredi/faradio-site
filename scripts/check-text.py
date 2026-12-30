@@ -14,6 +14,11 @@ FORBIDDEN = [
     r"zero[\s-]+knowledge", r"conocimiento\s+cero",
     r"nobody\s+can\s+(see|read)\s+your\s+data", r"no\s+one\s+can\s+(see|read)\s+your\s+data",
     r"nadie\s+puede\s+(ver|leer)\s+tus\s+datos",
+    # Not until the protocol is published and an outside audit passes.
+    r"you\s+hold\s+the\s+key", r"t[uú]\s+tienes\s+la\s+llave", r"la\s+llave\s+la\s+tienes",
+    r"(we|soredi)\s+(can[’']t|cannot|can\s+not)\s+(read|open|see)", r"no\s+podemos\s+(leer|abrir|ver)", r"by\s+you\s+or\s+by\s+soredi", r"ni\s+t[uú]\s+ni\s+soredi",
+    r"soredi\s+(doesn[’']t|does\s+not)\s+have", r"soredi\s+no\s+(la|lo|tiene)\b", r"for\s+your\s+key", r"para\s+tu\s+llave",
+    r"per\s+person\s+and\s+per\s+car", r"por\s+persona\s+y\s+por\s+auto",
     r"\bdeductible\b", r"\bdeducibles?\b",
     r"\bdonat\w*", r"\bdonaci[oó]n\w*", r"\bcharit\w*",
 ]
