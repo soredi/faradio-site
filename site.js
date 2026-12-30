@@ -3,7 +3,7 @@
 (() => {
 /* ---------- THE OWNER'S PAYPAL LINK GOES HERE, between the quotes: https://www.paypal.com/... or https://paypal.me/... ----------
    While it is empty, the button of support-faradio.html is disabled and no page links to it. */
-const SUPPORT_PAYPAL_URL = '';
+const SUPPORT_PAYPAL_URL = 'https://paypal.me/soredimx';
 
 const root = document.documentElement;
 root.classList.add('js');
