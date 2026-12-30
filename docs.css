@@ -65,6 +65,10 @@ thead th,thead td{color:var(--ink2);font-size:.875rem} th{font-weight:600}
 .perma{font-size:.875rem;margin-top:.7rem!important} .perma a{color:var(--ink2)}
 .doc [hidden]{display:none}
 
+@media (hover:hover){.cards li:hover,.group summary:hover,.guides summary:hover{background:var(--tile)} .group details:hover>summary h3{color:var(--brand)} .find input:hover{border-color:var(--brand)}}
+/* Support Faradio */
+.paypal-note{color:var(--ink2);font-size:.9375rem}
+
 /* What's new */
 .ver{margin-top:1rem;padding:1.15rem 1.25rem} .ver h2{margin:0;font-size:1.5rem} .ver time{display:block;color:var(--ink2);font-size:.9375rem}
 .ver ul{list-style:disc;padding-left:1.2rem;margin-top:.6rem} .ver li{margin-top:.4rem} .ver li::marker{color:var(--ink2)}

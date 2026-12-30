@@ -6,10 +6,13 @@ JavaScript: no build step, no dependencies, no external requests.
 - `index.html`: the home page, laid out like the app: toolbar, sidebar and one section per screen.
 - `whats-new.html`: one entry per packaged version, in plain words. Add the newest at the top, in both languages.
 - `faq.html` and `docs/*.html`: the FAQ and the guides.
+- `support-faradio.html`: voluntary contributions. The PayPal address goes in `SUPPORT_PAYPAL_URL`, at the top of `site.js`.
+  While it is empty the button is disabled and the footer link of every page stays hidden. A plain link: no PayPal script.
 - Every page has both languages, as pairs of `class="L" lang="en"` and `class="L" lang="es-MX"`. Change both.
   Spanish ids are the English ones with `es-` in front, and links always use the English one
   (`costs.html#dac`), so an address works in either language.
-- `site.js` (every page): the language (`faradio-lang` in localStorage), answer links and the FAQ filter.
+- `site.js` (every page): the language (`faradio-lang` in localStorage), answer links, the FAQ filter and the
+  tooltip of every control (`title` and `data-es-title` in the HTML, or the `TIPS` list for links between pages).
   `app.js` (home only): the selected row of the sidebar and the tariff card.
 - `style.css`: the app's colours and measures, copied from its `ColorTokens.swift` and `ThemeMetrics.swift`:
   dark by default, light with the system, and a set for increased contrast. Text on amber is always navy.
@@ -31,6 +34,7 @@ URLs are relative, except `og:image`, `og:url`, `canonical` and the links in `40
 State as fact only what exists in the app today. Label the rest:
 
 - `<strong class="planned">Planned</strong>` / `Planeado`: it doesn't exist or customers can't use it.
+- `<strong class="testing">In testing</strong>` / `En pruebas`: it works today for the people we invite, not for customers.
 - `<strong class="untested">Not confirmed on a real car</strong>` / `Sin confirmar en un auto real`.
 
 UI labels and error messages are copied from the app's `Localizable.strings`. With each app release,
@@ -42,7 +46,8 @@ The app's captures since 0.26 have maps with streets: cut around them, as `make-
 
 ### SOREDI's optional service (recording with the Mac off, web access, trial)
 
-It works only in SOREDI's internal tests: always `Planned`, never a date. The only privacy sentence allowed is "Our servers read
+It works only for the people testing Faradio by invitation: always `In testing`, never a date. What isn't built (history in the
+browser, delicate commands from it, buying a plan) is `Planned`. The only privacy sentence allowed is "Our servers read
 live data in memory for a moment to encrypt it and check your alerts; we can't read the history we store, because only you
 hold the key", and its Spanish pair. `scripts/check-text.py` has the list of phrases that must never appear.
 
@@ -54,8 +59,8 @@ hold the key", and its Spanish pair. `scripts/check-text.py` has the list of phr
 
 - `check-text.py`: forbidden phrases, links, anchors, icons, both languages with the same blocks, ids and labels, nothing inline.
 - `check-browser.mjs`: opens every page in Chrome with the headers of `_headers`, in both languages, at 375, 768 and 1440 px, dark and
-  light. Fails on a CSP violation, console error, outside request, missing image, sideways scroll, text under 12 px or a control
-  under 44 px, and if the app's public key is not served as it should. `--shots <folder>` saves captures.
+  light. Fails on a CSP violation, console error, outside request, missing image, sideways scroll, text under 12 px, a control
+  without a tooltip or under 44 px, and if the app's public key is not served as it should. `--shots <folder>` saves captures.
 - The key must not change: `git diff --stat main -- .well-known` prints nothing.
 
 `revision/` and `docs/capturas/` have review screenshots. They aren't part of the site: `scripts/export.sh` leaves them out,
@@ -63,6 +68,9 @@ so never deploy the repo folder itself.
 
 ## Changes
 
+- **0.34.0 (December 2026).** Texts and captures up to date with 0.27.1 to 0.34.0. New: the section "Your car in a browser", the guides
+  `docs/web.html` and `docs/service.html`, the label "In testing", `support-faradio.html`, and a tooltip and hover state on every control.
+  Plans are sold directly first, and in the App Store in parallel later. Before and after in `docs/capturas/puesta-al-dia/`.
 - **0.27.0 (December 2026).** Texts up to date with 0.25 to 0.27. New section "Recording while your Mac is off", planned, in the home page
   and in Privacy and security. The web version is described as view-only, at app.faradio.app. Captures readable on phones and tablets, tap
   targets of 44 px, security headers and the two check scripts. Before and after in `docs/capturas/al-dia-027/`.
