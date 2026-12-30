@@ -61,6 +61,8 @@ hold the key", and its Spanish pair. `scripts/check-text.py` has the list of phr
 - `check-browser.mjs`: opens every page in Chrome with the headers of `_headers`, in both languages, at 375, 768 and 1440 px, dark and
   light. Fails on a CSP violation, console error, outside request, missing image, sideways scroll, text under 12 px, a control
   without a tooltip or under 44 px, and if the app's public key is not served as it should. `--shots <folder>` saves captures.
+- Prices: none on the site until the owner confirms them. The commit "Prices off the site" took them out; reverting it brings them back.
+
 - The key must not change: `git diff --stat main -- .well-known` prints nothing.
 
 `revision/` and `docs/capturas/` have review screenshots. They aren't part of the site: `scripts/export.sh` leaves them out,
