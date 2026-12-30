@@ -29,6 +29,7 @@ const server = http.createServer((req, res) => {
   const url = decodeURIComponent(req.url.split('?')[0]);
   let file = path.join(root, url), status = 200;
   if (url.endsWith('/')) file += 'index.html';
+  else if (!path.extname(url) && fs.existsSync(file + '.html')) file += '.html'; // Pages serves /billing/paid from billing/paid.html
   if (!file.startsWith(root) || !fs.existsSync(file) || !fs.statSync(file).isFile()) { file = path.join(root, '404.html'); status = 404 }
   res.setHeader('Content-Type', types[path.extname(file)] || 'application/octet-stream');
   for (const r of rules) if (r.match.test(url)) for (const [k, v] of r.set) res.setHeader(k, v);
@@ -48,8 +49,17 @@ const home = await fetch(base + '/');
 for (const h of ['content-security-policy', 'x-content-type-options', 'referrer-policy', 'permissions-policy', 'strict-transport-security'])
   if (!home.headers.get(h)) bad('_headers', `no ${h}`);
 
+/* ---------- Where Stripe sends people back: exact addresses, out of search engines, linked from nowhere ---------- */
+const billing = ['billing/paid', 'billing/cancelled', 'billing/portal-return'];
+for (const p of billing) {
+  const r = await fetch(`${base}/${p}?session_id=query-marker`, { redirect: 'manual' }), html = await r.text();
+  if (r.status !== 200) bad('/' + p, r.status);
+  if (!html.includes('<meta name="robots" content="noindex">')) bad('/' + p, 'no noindex');
+}
+for (const f of fs.readdirSync(root, { recursive: true })) if (/\.(html|js|xml|txt)$/.test(f) && !/^(scripts|revision|node_modules)\//.test(f) && /billing\/(paid|cancelled|portal-return)/.test(fs.readFileSync(path.join(root, f), 'utf8'))) bad('/' + f, 'mentions a billing page');
+
 /* ---------- Every page ---------- */
-const pages = ['', 'whats-new.html', 'faq.html', 'support-faradio.html', 'no-such-page', ...fs.readdirSync(path.join(root, 'docs')).filter(f => f.endsWith('.html')).map(f => f === 'index.html' ? 'docs/' : 'docs/' + f)];
+const pages = ['', 'whats-new.html', 'faq.html', 'support-faradio.html', 'no-such-page', ...billing, ...fs.readdirSync(path.join(root, 'docs')).filter(f => f.endsWith('.html')).map(f => f === 'index.html' ? 'docs/' : 'docs/' + f)];
 const browser = await chromium.launch({ channel: 'chrome' });
 let loads = 0, violations = 0;
 if (shots) fs.mkdirSync(shots, { recursive: true });

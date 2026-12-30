@@ -8,6 +8,9 @@ JavaScript: no build step, no dependencies, no external requests.
 - `faq.html` and `docs/*.html`: the FAQ and the guides.
 - `support-faradio.html`: voluntary contributions. The PayPal address goes in `SUPPORT_PAYPAL_URL`, at the top of `site.js`.
   While it is empty the button is disabled and the footer link of every page stays hidden. A plain link: no PayPal script.
+- `billing/paid.html`, `billing/cancelled.html` and `billing/portal-return.html`: where Stripe sends people back, at `/billing/paid`,
+  `/billing/cancelled` and `/billing/portal-return` (Cloudflare Pages drops the `.html`). `noindex`, linked from nowhere. They ignore
+  whatever comes in the address: never show a plan or an amount taken from it. Changing a name means changing it in the backend too.
 - Every page has both languages, as pairs of `class="L" lang="en"` and `class="L" lang="es-MX"`. Change both.
   Spanish ids are the English ones with `es-` in front, and links always use the English one
   (`costs.html#dac`), so an address works in either language.
@@ -66,7 +69,7 @@ The home charger has a "current status", never "live". The trial is once per acc
 - `check-text.py`: forbidden phrases, links, anchors, icons, both languages with the same blocks, ids and labels, nothing inline.
 - `check-browser.mjs`: opens every page in Chrome with the headers of `_headers`, in both languages, at 375, 768 and 1440 px, dark and
   light. Fails on a CSP violation, console error, outside request, missing image, sideways scroll, text under 12 px, a control
-  without a tooltip or under 44 px, and if the app's public key is not served as it should. `--shots <folder>` saves captures.
+  without a tooltip or under 44 px, if a billing page doesn't answer at its address, can be indexed or is linked, and if the app's public key is not served as it should. `--shots <folder>` saves captures.
 - Prices (confirmed by the owner on 2026-12-30): MXN only, IVA included, in `index.html`, `docs/plans.html` and `faq.html`, both languages.
   Until sales open, every price and plan is marked `Coming soon` / `Próximamente` (class `planned`), with no buy, checkout or trial link.
 - The key must not change: `git diff --stat main -- .well-known` prints nothing.
