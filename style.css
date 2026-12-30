@@ -174,7 +174,7 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
 /* Plans */
 .cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--m)}
 .cols h3{font:700 1.5rem/1.1 var(--din)}
-.price{font:700 1.35rem/1.2 var(--din);margin-top:.5rem} .price small{font:400 .9375rem var(--text)}
+.soon{margin-top:.5rem} .price{font:700 1.35rem/1.2 var(--din);margin-top:.5rem} .price small{font:400 .9375rem var(--text)}
 .yr{color:var(--ink2);font-size:.9375rem} .for{font-weight:600;margin-top:.8rem}
 .cols li{margin-top:.5rem;padding-top:.5rem;border-top:1px solid var(--line);font-size:.9375rem;line-height:1.4}
 .pick{background:var(--selection);border-color:var(--brand-edge)}

@@ -34,6 +34,7 @@ URLs are relative, except `og:image`, `og:url`, `canonical` and the links in `40
 State as fact only what exists in the app today. Label the rest:
 
 - `<strong class="planned">Planned</strong>` / `Planeado`: it doesn't exist or customers can't use it.
+- `<strong class="planned">Coming soon</strong>` / `Próximamente`: only for plans, their prices and the home charger, built but not switched on.
 - `<strong class="testing">In testing</strong>` / `En pruebas`: it works today for the people we invite, not for customers.
 - `<strong class="untested">Not confirmed on a real car</strong>` / `Sin confirmar en un auto real`.
 
@@ -61,8 +62,8 @@ hold the key", and its Spanish pair. `scripts/check-text.py` has the list of phr
 - `check-browser.mjs`: opens every page in Chrome with the headers of `_headers`, in both languages, at 375, 768 and 1440 px, dark and
   light. Fails on a CSP violation, console error, outside request, missing image, sideways scroll, text under 12 px, a control
   without a tooltip or under 44 px, and if the app's public key is not served as it should. `--shots <folder>` saves captures.
-- Prices: none on the site until the owner confirms them. The commit "Prices off the site" took them out; reverting it brings them back.
-
+- Prices (confirmed by the owner on 2026-12-30): MXN only, IVA included, in `index.html`, `docs/plans.html` and `faq.html`, both languages.
+  Until sales open, every price and plan is marked `Coming soon` / `Próximamente` (class `planned`), with no buy, checkout or trial link.
 - The key must not change: `git diff --stat main -- .well-known` prints nothing.
 
 `revision/` and `docs/capturas/` have review screenshots. They aren't part of the site: `scripts/export.sh` leaves them out,
