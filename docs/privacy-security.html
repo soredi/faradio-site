@@ -44,6 +44,8 @@
 <li><a href="getting-started.html"><span class="L" lang="en">Getting started</span><span class="L" lang="es-MX">Primeros pasos</span></a></li>
 <li><a href="connect-your-car.html"><span class="L" lang="en">Connecting your car and the virtual key</span><span class="L" lang="es-MX">Conectar tu auto y la llave virtual</span></a></li>
 <li><a href="screens.html"><span class="L" lang="en">Reading the screens</span><span class="L" lang="es-MX">Cómo leer las pantallas</span></a></li>
+<li><a href="web.html"><span class="L" lang="en">Faradio in a browser</span><span class="L" lang="es-MX">Faradio en el navegador</span></a></li>
+<li><a href="service.html"><span class="L" lang="en">The optional service, step by step</span><span class="L" lang="es-MX">El servicio opcional, paso a paso</span></a></li>
 <li><a href="charging-history.html"><span class="L" lang="en">Charging history and its labels</span><span class="L" lang="es-MX">Historial de carga y sus etiquetas</span></a></li>
 <li><a href="costs.html"><span class="L" lang="en">Costs and tariffs</span><span class="L" lang="es-MX">Costos y tarifas</span></a></li>
 <li><a href="privacy-security.html" aria-current="page"><span class="L" lang="en">Privacy and security</span><span class="L" lang="es-MX">Privacidad y seguridad</span></a></li>
@@ -58,8 +60,8 @@
 <main id="main" tabindex="-1">
 <article class="L" lang="en">
 <h1>Privacy and security</h1>
-<p class="lede">What the Alpha does today, including what it doesn’t protect, and how the optional service that SOREDI is testing would work.</p>
-<nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#where">Where each thing lives</a></li><li><a href="#limits">What isn’t protected</a></li><li><a href="#leaves">What leaves your Mac</a></li><li><a href="#commands">How commands are protected</a></li><li><a href="#hosted">Recording while your Mac is off</a></li><li><a href="#delete">Delete everything</a></li><li><a href="#report">Found a security problem?</a></li></ul></nav>
+<p class="lede">What Faradio does today, including what it doesn’t protect, and how SOREDI’s optional service, which is in testing, works.</p>
+<nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#where">Where each thing lives</a></li><li><a href="#limits">What isn’t protected</a></li><li><a href="#leaves">What leaves your Mac</a></li><li><a href="#commands">How commands are protected</a></li><li><a href="#web">Your car in a browser</a></li><li><a href="#hosted">Recording while your Mac is off</a></li><li><a href="#delete">Delete everything</a></li><li><a href="#report">Found a security problem?</a></li></ul></nav>
 <p class="note">This isn’t the privacy notice. A lawyer is preparing the privacy notice and the terms, which are coming to this site before Faradio is offered to anyone.</p>
 
 <h2 id="where">Where each thing lives</h2>
@@ -81,7 +83,7 @@
 <p>The history file isn’t encrypted, and it says where your car has been. Any program running as your user could read it, and so can anyone with a copy, including a backup. Turn on FileVault and encrypt your Time Machine disk.</p>
 
 <h2 id="leaves">What leaves your Mac</h2>
-<p>Today Faradio contacts only Tesla and Apple Maps.</p>
+<p>On its own, Faradio contacts only Tesla and Apple Maps. If you connect SOREDI’s optional service, it also contacts the service.</p>
 <ul>
 <li><b>Sign-in:</b> happens in your browser, on Tesla’s page. Faradio never sees your password.</li>
 <li><b>Data and commands:</b> requests to Tesla’s Fleet API, over an encrypted connection.</li>
@@ -90,7 +92,7 @@
 <li><b>Address search:</b> Apple Maps gets what you type, the result you choose and the area to look in, rounded to about 10 km.</li>
 </ul>
 <p>Turn off <b>Settings &gt; Privacy &gt; Show where the car is</b> and Faradio hides maps and coordinates, and stops asking Apple for them.</p>
-<p>Nothing goes to SOREDI: without its optional service, which isn’t available yet, everything stays on your Mac. The app has no analytics, advertising or crash reports.</p>
+<p>Without SOREDI’s service, nothing goes to SOREDI and everything stays on your Mac. The app has no analytics, advertising or crash reports.</p>
 
 <h2 id="commands">How commands are protected</h2>
 <ul>
@@ -102,21 +104,33 @@
 </ul>
 <p>Anyone using your unlocked Mac with Faradio open can control the car. Lock your screen.</p>
 
+<h2 id="web">Your car in a browser</h2>
+<p><strong class="testing">In testing</strong> <a href="web.html">Faradio in a browser</a> is off until you turn on web access in the app.</p>
+<ul>
+<li><b>Signing in:</b> with a passkey, never a password. A new one waits 24 hours unless Tesla has just confirmed yours.</li>
+<li><b>Live data:</b> it passes through our servers on its way to the browser and isn’t stored. The browser keeps only its key, its session and how you like the page to look.</li>
+<li><b>Commands:</b> a browser only looks until you approve it on your Mac with Touch ID or its password. Our servers refuse everything outside a closed list: unlocking, the trunk, the windows, Sentry and opening the charge port aren’t on it.</li>
+<li><b>Signing:</b> commands from the app are signed on your Mac. Those from a browser are signed by SOREDI’s service, and the car checks the signature.</li>
+<li><b>The map:</b> it is Apple Maps in a separate frame, and it asks before it tells Apple where your car is.</li>
+<li><b>It ends:</b> after 30 minutes without use and 12 hours at most, or when you close it from the app.</li>
+</ul>
+<p>Anyone in front of an open browser can see your car and, if you approved it, send those commands. Don’t approve a shared computer.</p>
+
 <h2 id="hosted">Recording while your Mac is off</h2>
-<p><strong class="planned">Planned · in testing</strong> Everything in this section. The service runs only inside SOREDI. Nobody else can use it, it has no date, and it may change.</p>
-<p>It would be optional and off until you turn it on. Without it, everything stays on your Mac.</p>
-<h3 id="hosted-how">How it would work</h3>
+<p><strong class="testing">In testing</strong> It works today for the people testing Faradio by invitation, and nobody else can turn it on yet. It may change.</p>
+<p>It is optional and off until you turn it on. Without it, everything stays on your Mac. <a href="service.html">How to set it up</a>.</p>
+<h3 id="hosted-how">How it works</h3>
 <ol>
 <li>You allow recording for your cars. Location is a separate choice: without it, trips have no route.</li>
 <li>Your Mac makes the keys and shows you a recovery key, once. Recording starts only after you say you saved it.</li>
 <li>The car sends its data to SOREDI’s service, which encrypts it for your key and stores it.</li>
 <li>Your Mac downloads what was recorded when Faradio opens, when the Mac wakes or when the connection returns, and opens it with your key. It only fills silences: what your Mac saw, and the costs and purposes you typed, stay.</li>
 </ol>
-<h3 id="hosted-reads">What SOREDI could and couldn’t read</h3>
+<h3 id="hosted-reads">What SOREDI can and can’t read</h3>
 <p>Our servers read live data in memory for a moment to encrypt it and check your alerts; we can’t read the history we store, because only you hold the key.</p>
-<div class="scroll" role="region" tabindex="0" aria-label="What SOREDI could and couldn’t read">
+<div class="scroll" role="region" tabindex="0" aria-label="What SOREDI can and can’t read">
 <table>
-<thead><tr><th scope="col">What</th><th scope="col">Could SOREDI read it?</th></tr></thead>
+<thead><tr><th scope="col">What</th><th scope="col">Can SOREDI read it?</th></tr></thead>
 <tbody>
 <tr><th scope="row">Live data from the car, with location if you allow it</th><td>Yes, in memory, for the moment it takes to encrypt it</td></tr>
 <tr><th scope="row">Recorded trips, charges and places</th><td>No. They are stored encrypted for your key</td></tr>
@@ -125,17 +139,17 @@
 </tbody>
 </table>
 </div>
-<p>While it is connected, the service also holds a permission from Tesla to read your cars’ data. That permission is for reading, not for commands.</p>
+<p>While it is connected, the service also holds a permission from Tesla to read your cars’ data. If you approve a browser, it also signs the commands you send from it, only those on the closed list.</p>
 <h3 id="hosted-key">The recovery key</h3>
 <ul>
-<li>SOREDI wouldn’t have it and couldn’t give you another copy.</li>
+<li>SOREDI doesn’t have it and can’t give you another copy.</li>
 <li>If you lose all your devices and the recovery key, what the service stored can’t be opened again, by you or by SOREDI.</li>
-<li>Whoever has it and can enter your account could read the recorded history. Keep it away from your Mac, somewhere safe.</li>
+<li>Whoever has it and can enter your account can read the recorded history. Keep it away from your Mac, somewhere safe.</li>
 <li>Opening the history on another Mac with the recovery key isn’t built yet.</li>
 </ul>
 <h3 id="hosted-stop">Keeping and deleting</h3>
-<p>You would choose between keeping the recording while it is on, or only the last 7 days. When you stop, you choose whether to keep or delete what is stored. Deleting it asks for your Tesla password, on Tesla’s page.</p>
-<h3 id="hosted-before">Before anyone can use it</h3>
+<p>You choose between keeping the recording while it is on, or only the last 7 days. When you stop, you choose whether to keep or delete what is stored. Deleting it asks for your Tesla password, on Tesla’s page.</p>
+<h3 id="hosted-before">Before we offer it to customers</h3>
 <p>We will publish how the history is encrypted, and an outside firm has to review it. Neither has happened yet.</p>
 
 <h2 id="delete">Delete everything</h2>
@@ -157,8 +171,8 @@
 
 <article class="L" lang="es-MX">
 <h1>Privacidad y seguridad</h1>
-<p class="lede">Lo que hace la Alpha hoy, incluido lo que no protege, y cómo funcionaría el servicio opcional que SOREDI está probando.</p>
-<nav class="toc" aria-label="En esta página"><p>En esta página</p><ul><li><a href="#where">Dónde vive cada cosa</a></li><li><a href="#limits">Lo que no está protegido</a></li><li><a href="#leaves">Lo que sale de tu Mac</a></li><li><a href="#commands">Cómo se protegen los comandos</a></li><li><a href="#hosted">Grabar con la Mac apagada</a></li><li><a href="#delete">Borra todo</a></li><li><a href="#report">¿Encontraste un problema de seguridad?</a></li></ul></nav>
+<p class="lede">Lo que hace Faradio hoy, incluido lo que no protege, y cómo funciona el servicio opcional de SOREDI, que está en pruebas.</p>
+<nav class="toc" aria-label="En esta página"><p>En esta página</p><ul><li><a href="#where">Dónde vive cada cosa</a></li><li><a href="#limits">Lo que no está protegido</a></li><li><a href="#leaves">Lo que sale de tu Mac</a></li><li><a href="#commands">Cómo se protegen los comandos</a></li><li><a href="#web">Tu auto en el navegador</a></li><li><a href="#hosted">Grabar con la Mac apagada</a></li><li><a href="#delete">Borra todo</a></li><li><a href="#report">¿Encontraste un problema de seguridad?</a></li></ul></nav>
 <p class="note">Este no es el aviso de privacidad. Un abogado prepara el aviso y los términos, que llegarán próximamente a este sitio, antes de ofrecer Faradio a nadie.</p>
 
 <h2 id="es-where">Dónde vive cada cosa</h2>
@@ -180,7 +194,7 @@
 <p>El archivo del historial no está cifrado y dice dónde ha estado tu auto. Cualquier programa que corra con tu usuario podría leerlo, y también quien tenga una copia, incluido un respaldo. Activa FileVault y cifra tu disco de Time Machine.</p>
 
 <h2 id="es-leaves">Lo que sale de tu Mac</h2>
-<p>Hoy Faradio solo se comunica con Tesla y con Apple Maps.</p>
+<p>Por sí sola, Faradio solo se comunica con Tesla y con Apple Maps. Si conectas el servicio opcional de SOREDI, también se comunica con él.</p>
 <ul>
 <li><b>Inicio de sesión:</b> ocurre en tu navegador, en la página de Tesla. Faradio nunca ve tu contraseña.</li>
 <li><b>Datos y comandos:</b> solicitudes a la Fleet API de Tesla, por una conexión cifrada.</li>
@@ -189,7 +203,7 @@
 <li><b>Búsqueda de direcciones:</b> Apple Maps recibe lo que escribes, el resultado que eliges y la zona donde buscar, redondeada a unos 10 km.</li>
 </ul>
 <p>Apaga <b>Ajustes &gt; Privacidad &gt; Mostrar dónde está el auto</b> y Faradio oculta los mapas y las coordenadas, y deja de pedírselos a Apple.</p>
-<p>Nada va a SOREDI: sin su servicio opcional, que todavía no está disponible, todo se queda en tu Mac. La app no tiene analítica, publicidad ni reportes de fallos.</p>
+<p>Sin el servicio de SOREDI, nada va a SOREDI y todo se queda en tu Mac. La app no tiene analítica, publicidad ni reportes de fallos.</p>
 
 <h2 id="es-commands">Cómo se protegen los comandos</h2>
 <ul>
@@ -201,21 +215,33 @@
 </ul>
 <p>Quien use tu Mac desbloqueada con Faradio abierto puede controlar el auto. Bloquea tu pantalla.</p>
 
+<h2 id="es-web">Tu auto en el navegador</h2>
+<p><strong class="testing">En pruebas</strong> <a href="web.html">Faradio en el navegador</a> está apagado hasta que activas el acceso web en la app.</p>
+<ul>
+<li><b>Entrar:</b> con una llave de acceso, nunca con contraseña. Una nueva espera 24 horas, salvo que Tesla acabe de confirmar tu contraseña.</li>
+<li><b>Datos en vivo:</b> pasan por nuestros servidores camino al navegador y no se guardan. El navegador guarda solo su llave, su sesión y cómo te gusta ver la página.</li>
+<li><b>Comandos:</b> un navegador solo mira hasta que lo apruebas en tu Mac con Touch ID o su contraseña. Nuestros servidores rechazan todo lo que no esté en una lista cerrada: abrir los seguros, la cajuela, las ventanas, el Centinela y abrir el puerto de carga no están en ella.</li>
+<li><b>Firma:</b> los comandos de la app se firman en tu Mac. Los de un navegador los firma el servicio de SOREDI, y el auto comprueba la firma.</li>
+<li><b>El mapa:</b> es de Apple Maps en un marco aparte, y pregunta antes de decirle a Apple dónde está tu auto.</li>
+<li><b>Se cierra:</b> tras 30 minutos sin uso y a las 12 horas como máximo, o cuando lo cierras desde la app.</li>
+</ul>
+<p>Quien esté frente a un navegador abierto puede ver tu auto y, si lo aprobaste, enviar esos comandos. No apruebes una computadora compartida.</p>
+
 <h2 id="es-hosted">Grabar con la Mac apagada</h2>
-<p><strong class="planned">Planeado · en pruebas</strong> Todo lo de esta sección. El servicio solo funciona dentro de SOREDI. Nadie más puede usarlo, no tiene fecha y puede cambiar.</p>
-<p>Sería opcional y estaría apagado hasta que lo actives. Sin él, todo se queda en tu Mac.</p>
-<h3 id="es-hosted-how">Cómo funcionaría</h3>
+<p><strong class="testing">En pruebas</strong> Hoy funciona para quienes prueban Faradio por invitación, y nadie más lo puede activar todavía. Puede cambiar.</p>
+<p>Es opcional y está apagado hasta que lo actives. Sin él, todo se queda en tu Mac. <a href="service.html">Cómo configurarlo</a>.</p>
+<h3 id="es-hosted-how">Cómo funciona</h3>
 <ol>
 <li>Permites grabar tus autos. La ubicación se elige aparte: sin ella, los viajes no tienen ruta.</li>
 <li>Tu Mac crea las llaves y te muestra una llave de recuperación, una sola vez. La grabación empieza solo después de que digas que la guardaste.</li>
 <li>El auto envía sus datos al servicio de SOREDI, que los cifra para tu llave y los guarda.</li>
 <li>Tu Mac descarga lo grabado al abrir Faradio, al despertar o al volver la conexión, y lo abre con tu llave. Solo llena silencios: lo que tu Mac vio, y los costos y propósitos que escribiste, se quedan.</li>
 </ol>
-<h3 id="es-hosted-reads">Lo que SOREDI podría y no podría leer</h3>
+<h3 id="es-hosted-reads">Lo que SOREDI puede y no puede leer</h3>
 <p>Nuestros servidores leen los datos en vivo un instante en memoria para cifrarlos y revisar tus alertas; no podemos leer el historial que guardamos, porque solo tú tienes la llave.</p>
-<div class="scroll" role="region" tabindex="0" aria-label="Lo que SOREDI podría y no podría leer">
+<div class="scroll" role="region" tabindex="0" aria-label="Lo que SOREDI puede y no puede leer">
 <table>
-<thead><tr><th scope="col">Qué</th><th scope="col">¿Podría leerlo SOREDI?</th></tr></thead>
+<thead><tr><th scope="col">Qué</th><th scope="col">¿Puede leerlo SOREDI?</th></tr></thead>
 <tbody>
 <tr><th scope="row">Datos en vivo del auto, con ubicación si la permites</th><td>Sí, en memoria, el instante que toma cifrarlos</td></tr>
 <tr><th scope="row">Viajes, cargas y lugares grabados</th><td>No. Se guardan cifrados para tu llave</td></tr>
@@ -224,17 +250,17 @@
 </tbody>
 </table>
 </div>
-<p>Mientras está conectado, el servicio también tiene un permiso de Tesla para leer los datos de tus autos. Ese permiso es para leer, no para mandar comandos.</p>
+<p>Mientras está conectado, el servicio también tiene un permiso de Tesla para leer los datos de tus autos. Si apruebas un navegador, también firma los comandos que envías desde él, solo los de la lista cerrada.</p>
 <h3 id="es-hosted-key">La llave de recuperación</h3>
 <ul>
-<li>SOREDI no la tendría ni podría darte otra copia.</li>
+<li>SOREDI no la tiene ni puede darte otra copia.</li>
 <li>Si pierdes todos tus dispositivos y la llave de recuperación, lo que guardó el servicio ya no se puede abrir: ni tú ni SOREDI.</li>
-<li>Quien la tenga y pueda entrar a tu cuenta podría leer el historial grabado. Guárdala lejos de tu Mac, en un lugar seguro.</li>
+<li>Quien la tenga y pueda entrar a tu cuenta puede leer el historial grabado. Guárdala lejos de tu Mac, en un lugar seguro.</li>
 <li>Abrir el historial en otra Mac con la llave de recuperación todavía no está hecho.</li>
 </ul>
 <h3 id="es-hosted-stop">Guardar y borrar</h3>
-<p>Elegirías entre guardar lo grabado mientras la grabación esté activada o solo los últimos 7 días. Al detenerla, eliges si lo guardado se queda o se borra. Borrarlo pide tu contraseña de Tesla, en la página de Tesla.</p>
-<h3 id="es-hosted-before">Antes de que alguien pueda usarlo</h3>
+<p>Eliges entre guardar lo grabado mientras la grabación esté activada o solo los últimos 7 días. Al detenerla, eliges si lo guardado se queda o se borra. Borrarlo pide tu contraseña de Tesla, en la página de Tesla.</p>
+<h3 id="es-hosted-before">Antes de ofrecerlo a clientes</h3>
 <p>Vamos a publicar cómo se cifra el historial, y una empresa externa tiene que revisarlo. Ninguna de las dos cosas ha pasado todavía.</p>
 
 <h2 id="es-delete">Borra todo</h2>
@@ -257,7 +283,7 @@
 </div>
 <footer class="foot">
   <div class="wrap">
-    <p class="foot-nav"><a href="../"><span class="L" lang="en">Home</span><span class="L" lang="es-MX">Inicio</span></a> <a href="../whats-new.html"><span class="L" lang="en">What’s new</span><span class="L" lang="es-MX">Novedades</span></a> <a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a> <a href="./"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a> <span><span class="L" lang="en">Privacy notice and terms: coming</span><span class="L" lang="es-MX">Aviso de privacidad y términos: próximamente</span></span></p>
+    <p class="foot-nav"><a href="../"><span class="L" lang="en">Home</span><span class="L" lang="es-MX">Inicio</span></a> <a href="../whats-new.html"><span class="L" lang="en">What’s new</span><span class="L" lang="es-MX">Novedades</span></a> <a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a> <a href="./"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a> <a class="support" href="../support-faradio.html" hidden><span class="L" lang="en">Support Faradio</span><span class="L" lang="es-MX">Apoya a Faradio</span></a> <span><span class="L" lang="en">Privacy notice and terms: coming</span><span class="L" lang="es-MX">Aviso de privacidad y términos: próximamente</span></span></p>
     <p><span class="L" lang="en">Faradio works with Tesla vehicles through Tesla’s official Fleet API. Faradio is an independent product of Soluciones en Redes Digitales S de RL de CV (SOREDI). It is not affiliated with, authorised, endorsed or sponsored by Tesla, Inc., and no part of it is a Tesla product. “Tesla”, “Model S”, “Model 3”, “Model X”, “Model Y” and “Cybertruck” are trademarks of Tesla, Inc., used here only to identify the vehicles Faradio works with. All trademarks belong to their respective owners.</span><span class="L" lang="es-MX">Faradio funciona con vehículos Tesla a través de la Fleet API oficial de Tesla. Faradio es un producto independiente de Soluciones en Redes Digitales S de RL de CV (SOREDI). No está afiliada a Tesla, Inc., ni cuenta con su autorización, respaldo o patrocinio, y ninguna parte de ella es un producto de Tesla. «Tesla», «Model S», «Model 3», «Model X», «Model Y» y «Cybertruck» son marcas de Tesla, Inc., usadas aquí solo para identificar los vehículos con los que Faradio funciona. Todas las marcas pertenecen a sus respectivos dueños.</span></p>
     <p><span class="L" lang="en">This site uses no cookies and no trackers. It only remembers your language, in your own browser.</span><span class="L" lang="es-MX">Este sitio no usa cookies ni rastreadores. Solo recuerda tu idioma, en tu propio navegador.</span></p>
     <p>© 2026 Soluciones en Redes Digitales S de RL de CV (SOREDI)</p>

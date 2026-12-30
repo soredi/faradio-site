@@ -44,6 +44,8 @@
 <li><a href="getting-started.html"><span class="L" lang="en">Getting started</span><span class="L" lang="es-MX">Primeros pasos</span></a></li>
 <li><a href="connect-your-car.html"><span class="L" lang="en">Connecting your car and the virtual key</span><span class="L" lang="es-MX">Conectar tu auto y la llave virtual</span></a></li>
 <li><a href="screens.html"><span class="L" lang="en">Reading the screens</span><span class="L" lang="es-MX">Cómo leer las pantallas</span></a></li>
+<li><a href="web.html"><span class="L" lang="en">Faradio in a browser</span><span class="L" lang="es-MX">Faradio en el navegador</span></a></li>
+<li><a href="service.html"><span class="L" lang="en">The optional service, step by step</span><span class="L" lang="es-MX">El servicio opcional, paso a paso</span></a></li>
 <li><a href="charging-history.html"><span class="L" lang="en">Charging history and its labels</span><span class="L" lang="es-MX">Historial de carga y sus etiquetas</span></a></li>
 <li><a href="costs.html"><span class="L" lang="en">Costs and tariffs</span><span class="L" lang="es-MX">Costos y tarifas</span></a></li>
 <li><a href="privacy-security.html"><span class="L" lang="en">Privacy and security</span><span class="L" lang="es-MX">Privacidad y seguridad</span></a></li>
@@ -59,7 +61,7 @@
 <article class="L" lang="en">
 <h1>Troubleshooting</h1>
 <p class="lede">These are the app’s own messages, word for word. Use your browser’s search (⌘F) to find yours.</p>
-<nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#car">The car</a></li><li><a href="#key">The virtual key</a></li><li><a href="#commands">Commands</a></li><li><a href="#account">Tesla account and connection</a></li><li><a href="#mac">Your Mac and your history</a></li><li><a href="#data">Something is missing or looks wrong</a></li><li><a href="#help">Still stuck?</a></li></ul></nav>
+<nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#car">The car</a></li><li><a href="#key">The virtual key</a></li><li><a href="#commands">Commands</a></li><li><a href="#account">Tesla account and connection</a></li><li><a href="#mac">Your Mac and your history</a></li><li><a href="#web">The browser and the service</a></li><li><a href="#data">Something is missing or looks wrong</a></li><li><a href="#help">Still stuck?</a></li></ul></nav>
 
 <h2 id="car">The car</h2>
 <h3 id="asleep">The car is asleep or offline.</h3>
@@ -125,9 +127,24 @@
 <h3 id="unexpected">Something went wrong. Try again. (…)</h3>
 <p>Try again. If it comes back, keep the code in parentheses. It holds only the type of failure and a number, no personal data.</p>
 
+<h2 id="web">The browser and the service</h2>
+<p><strong class="testing">In testing</strong> Only for the people testing Faradio by invitation.</p>
+<h3 id="code-unknown">No browser is asking with that code. Check it, or ask again on the web page.</h3>
+<p>The request lasts five minutes. Ask again on the web page and type the new code, or open the page’s link on the same Mac.</p>
+<h3 id="passkey-waits">Does not work until …, because it was created without your Tesla password.</h3>
+<p>It is a precaution, in case it wasn’t you. Wait, or create a passkey right after signing in at Tesla with your password.</p>
+<h3 id="web-off">Web access is off. Turn it on first, below.</h3>
+<p>Turn on <b>Web access</b> in <b>Settings &gt; Security</b>.</p>
+<h3 id="browser-closed">The browser asks me to sign in again</h3>
+<p>It closes after 30 minutes without use and after 12 hours at most. Sign in again with your passkey. If you had approved it to send commands, ask again.</p>
+<h3 id="web-history">The browser doesn’t show my history</h3>
+<p>That is how it is today: history is only in the Mac app. The demo shows it with invented data. <strong class="planned">Planned</strong> History in the browser.</p>
+<h3 id="recording-stopped">Recording stopped</h3>
+<p>Faradio says why and offers the button that fixes it. <a href="service.html#stops">Every reason</a>.</p>
+
 <h2 id="data">Something is missing or looks wrong</h2>
 <h3 id="missing">A trip or a charge doesn’t appear</h3>
-<p>Faradio records only while it is open and the Mac is awake. It adds what it can work out later, marked <b>Estimated</b>. Movements under half a kilometre and top-ups of one or two points can go unnoticed. On a day without readings, the Logbook says why when it knows.</p>
+<p>Without <a href="service.html">the optional service</a>, Faradio records only while it is open and the Mac is awake. It adds what it can work out later, marked <b>Estimated</b>. Movements under half a kilometre and top-ups of one or two points can go unnoticed. On a day without readings, the Logbook says why when it knows.</p>
 <h3 id="bill">The cost doesn’t match my bill</h3>
 <p>It won’t match exactly: it is an estimate, and charging losses are left out unless your plan counts them. Check your tariff and your bills in <b>Settings &gt; Your electricity</b>. <a href="costs.html#limits">What the cost leaves out</a>.</p>
 <h3 id="battery">The battery trend goes up and down</h3>
@@ -141,7 +158,7 @@
 <article class="L" lang="es-MX">
 <h1>Solución de problemas</h1>
 <p class="lede">Estos son los mensajes de la app, palabra por palabra. Usa la búsqueda de tu navegador (⌘F) para encontrar el tuyo.</p>
-<nav class="toc" aria-label="En esta página"><p>En esta página</p><ul><li><a href="#car">El auto</a></li><li><a href="#key">La llave virtual</a></li><li><a href="#commands">Comandos</a></li><li><a href="#account">Cuenta de Tesla y conexión</a></li><li><a href="#mac">Tu Mac y tu historial</a></li><li><a href="#data">Falta algo o se ve mal</a></li><li><a href="#help">¿Sigues con el problema?</a></li></ul></nav>
+<nav class="toc" aria-label="En esta página"><p>En esta página</p><ul><li><a href="#car">El auto</a></li><li><a href="#key">La llave virtual</a></li><li><a href="#commands">Comandos</a></li><li><a href="#account">Cuenta de Tesla y conexión</a></li><li><a href="#mac">Tu Mac y tu historial</a></li><li><a href="#web">El navegador y el servicio</a></li><li><a href="#data">Falta algo o se ve mal</a></li><li><a href="#help">¿Sigues con el problema?</a></li></ul></nav>
 
 <h2 id="es-car">El auto</h2>
 <h3 id="es-asleep">El auto está dormido o sin conexión.</h3>
@@ -207,9 +224,24 @@
 <h3 id="es-unexpected">Ocurrió un problema inesperado. Intenta de nuevo. (…)</h3>
 <p>Intenta de nuevo. Si regresa, guarda el código entre paréntesis. Solo contiene el tipo de falla y un número, sin datos personales.</p>
 
+<h2 id="es-web">El navegador y el servicio</h2>
+<p><strong class="testing">En pruebas</strong> Solo para quienes prueban Faradio por invitación.</p>
+<h3 id="es-code-unknown">Ningún navegador pide permiso con ese código. Revísalo o pídelo otra vez en la página web.</h3>
+<p>La solicitud dura cinco minutos. Pídelo otra vez en la página web y escribe el código nuevo, o abre el enlace de la página en la misma Mac.</p>
+<h3 id="es-passkey-waits">No funciona hasta el …, porque se creó sin tu contraseña de Tesla.</h3>
+<p>Es una precaución, por si no fuiste tú. Espera, o crea una llave de acceso justo después de iniciar sesión en Tesla con tu contraseña.</p>
+<h3 id="es-web-off">El acceso web está desactivado. Actívalo primero, aquí abajo.</h3>
+<p>Activa <b>Acceso web</b> en <b>Ajustes &gt; Seguridad</b>.</p>
+<h3 id="es-browser-closed">El navegador me pide entrar otra vez</h3>
+<p>Se cierra tras 30 minutos sin uso y a las 12 horas como máximo. Entra otra vez con tu llave de acceso. Si lo habías aprobado para enviar comandos, pídelo de nuevo.</p>
+<h3 id="es-web-history">El navegador no muestra mi historial</h3>
+<p>Hoy es así: el historial está solo en la app para Mac. La demostración lo enseña con datos inventados. <strong class="planned">Planeado</strong> El historial en el navegador.</p>
+<h3 id="es-recording-stopped">Se detuvo la grabación</h3>
+<p>Faradio dice por qué y ofrece el botón que lo arregla. <a href="service.html#stops">Todos los motivos</a>.</p>
+
 <h2 id="es-data">Falta algo o se ve mal</h2>
 <h3 id="es-missing">No aparece un viaje o una carga</h3>
-<p>Faradio solo registra mientras está abierto y la Mac está despierta. Después agrega lo que puede calcular, marcado como <b>Estimado</b>. Los movimientos de menos de medio kilómetro y las cargas de uno o dos puntos pueden pasar inadvertidos. En un día sin lecturas, la Bitácora dice por qué cuando lo sabe.</p>
+<p>Sin <a href="service.html">el servicio opcional</a>, Faradio solo registra mientras está abierto y la Mac está despierta. Después agrega lo que puede calcular, marcado como <b>Estimado</b>. Los movimientos de menos de medio kilómetro y las cargas de uno o dos puntos pueden pasar inadvertidos. En un día sin lecturas, la Bitácora dice por qué cuando lo sabe.</p>
 <h3 id="es-bill">El costo no coincide con mi recibo</h3>
 <p>No va a coincidir exacto: es una estimación, y la pérdida al cargar no se incluye salvo que tu plan la cuente. Revisa tu tarifa y tus recibos en <b>Ajustes &gt; Tu electricidad</b>. <a href="costs.html#limits">Lo que el costo deja fuera</a>.</p>
 <h3 id="es-battery">La tendencia de batería sube y baja</h3>
@@ -223,7 +255,7 @@
 </div>
 <footer class="foot">
   <div class="wrap">
-    <p class="foot-nav"><a href="../"><span class="L" lang="en">Home</span><span class="L" lang="es-MX">Inicio</span></a> <a href="../whats-new.html"><span class="L" lang="en">What’s new</span><span class="L" lang="es-MX">Novedades</span></a> <a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a> <a href="./"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a> <span><span class="L" lang="en">Privacy notice and terms: coming</span><span class="L" lang="es-MX">Aviso de privacidad y términos: próximamente</span></span></p>
+    <p class="foot-nav"><a href="../"><span class="L" lang="en">Home</span><span class="L" lang="es-MX">Inicio</span></a> <a href="../whats-new.html"><span class="L" lang="en">What’s new</span><span class="L" lang="es-MX">Novedades</span></a> <a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a> <a href="./"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a> <a class="support" href="../support-faradio.html" hidden><span class="L" lang="en">Support Faradio</span><span class="L" lang="es-MX">Apoya a Faradio</span></a> <span><span class="L" lang="en">Privacy notice and terms: coming</span><span class="L" lang="es-MX">Aviso de privacidad y términos: próximamente</span></span></p>
     <p><span class="L" lang="en">Faradio works with Tesla vehicles through Tesla’s official Fleet API. Faradio is an independent product of Soluciones en Redes Digitales S de RL de CV (SOREDI). It is not affiliated with, authorised, endorsed or sponsored by Tesla, Inc., and no part of it is a Tesla product. “Tesla”, “Model S”, “Model 3”, “Model X”, “Model Y” and “Cybertruck” are trademarks of Tesla, Inc., used here only to identify the vehicles Faradio works with. All trademarks belong to their respective owners.</span><span class="L" lang="es-MX">Faradio funciona con vehículos Tesla a través de la Fleet API oficial de Tesla. Faradio es un producto independiente de Soluciones en Redes Digitales S de RL de CV (SOREDI). No está afiliada a Tesla, Inc., ni cuenta con su autorización, respaldo o patrocinio, y ninguna parte de ella es un producto de Tesla. «Tesla», «Model S», «Model 3», «Model X», «Model Y» y «Cybertruck» son marcas de Tesla, Inc., usadas aquí solo para identificar los vehículos con los que Faradio funciona. Todas las marcas pertenecen a sus respectivos dueños.</span></p>
     <p><span class="L" lang="en">This site uses no cookies and no trackers. It only remembers your language, in your own browser.</span><span class="L" lang="es-MX">Este sitio no usa cookies ni rastreadores. Solo recuerda tu idioma, en tu propio navegador.</span></p>
     <p>© 2026 Soluciones en Redes Digitales S de RL de CV (SOREDI)</p>

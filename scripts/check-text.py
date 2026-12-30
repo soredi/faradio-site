@@ -15,7 +15,10 @@ FORBIDDEN = [
     r"nobody\s+can\s+(see|read)\s+your\s+data", r"no\s+one\s+can\s+(see|read)\s+your\s+data",
     r"nadie\s+puede\s+(ver|leer)\s+tus\s+datos",
     r"\bdeductible\b", r"\bdeducibles?\b",
+    r"\bdonat\w*", r"\bdonaci[oó]n\w*", r"\bcharit\w*",
 ]
+# The two approved sentences of support-faradio.html, which deny what the words above would suggest.
+ALLOWED = ["is not tax-deductible, and does not buy or unlock anything", "no es un donativo deducible de impuestos y no compra ni desbloquea nada"]
 VOID = {"meta", "link", "img", "source", "br", "hr", "input", "use", "path", "circle", "rect"}
 problems = []
 
@@ -39,7 +42,7 @@ class Page(HTMLParser):
         lang = a.get("lang") if "L" in (a.get("class") or "").split() else None
         if lang: self.count[lang] = self.count.get(lang, 0) + 1
         inside = lang or next((l for _, l in reversed(self.stack) if l), None)
-        if (a.get("class") or "") in ("planned", "untested") and inside: self.planned[inside] += 1
+        if (a.get("class") or "") in ("planned", "untested", "testing") and inside: self.planned[inside] += 1
         if tag not in VOID: self.stack.append((tag, lang))
 
     def handle_startendtag(self, tag, attrs):
@@ -54,6 +57,8 @@ files = [f for f in ROOT.rglob("*") if f.is_file() and not SKIP & set(f.relative
 for f in files:
     if f.suffix in {".html", ".css", ".js", ".svg", ".txt", ".xml", ".json", ".webmanifest"}:
         text = re.sub(r"\s+", " ", re.sub(r"</?(b|strong|em|i|span|a)\b[^>]*>", "", f.read_text()))
+        if f.name == "support-faradio.html":
+            for a in ALLOWED: text = text.replace(a, "")
         for p in FORBIDDEN:
             for m in re.finditer(p, text, re.I):
                 problems.append(f"{f.relative_to(ROOT)}: forbidden: …{text[max(0, m.start() - 30):m.end() + 20]}…")
@@ -68,7 +73,7 @@ links = 0
 for f, p in pages.items():
     for i in {i for i in p.ids if p.ids.count(i) > 1}: problems.append(f"{p.name}: id twice: {i}")
     if p.count["en"] != p.count["es-MX"]: problems.append(f"{p.name}: {p.count['en']} texts in English, {p.count['es-MX']} in Spanish")
-    if p.planned["en"] != p.planned["es-MX"]: problems.append(f"{p.name}: Planned/Not confirmed labels differ: {p.planned}")
+    if p.planned["en"] != p.planned["es-MX"]: problems.append(f"{p.name}: Planned/In testing/Not confirmed labels differ: {p.planned}")
     es = {i[3:] for i in p.ids if i.startswith("es-")}
     if es:
         for i in es - set(p.ids): problems.append(f"{p.name}: es-{i} has no English pair")

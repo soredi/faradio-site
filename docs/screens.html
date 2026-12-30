@@ -44,6 +44,8 @@
 <li><a href="getting-started.html"><span class="L" lang="en">Getting started</span><span class="L" lang="es-MX">Primeros pasos</span></a></li>
 <li><a href="connect-your-car.html"><span class="L" lang="en">Connecting your car and the virtual key</span><span class="L" lang="es-MX">Conectar tu auto y la llave virtual</span></a></li>
 <li><a href="screens.html" aria-current="page"><span class="L" lang="en">Reading the screens</span><span class="L" lang="es-MX">Cómo leer las pantallas</span></a></li>
+<li><a href="web.html"><span class="L" lang="en">Faradio in a browser</span><span class="L" lang="es-MX">Faradio en el navegador</span></a></li>
+<li><a href="service.html"><span class="L" lang="en">The optional service, step by step</span><span class="L" lang="es-MX">El servicio opcional, paso a paso</span></a></li>
 <li><a href="charging-history.html"><span class="L" lang="en">Charging history and its labels</span><span class="L" lang="es-MX">Historial de carga y sus etiquetas</span></a></li>
 <li><a href="costs.html"><span class="L" lang="en">Costs and tariffs</span><span class="L" lang="es-MX">Costos y tarifas</span></a></li>
 <li><a href="privacy-security.html"><span class="L" lang="en">Privacy and security</span><span class="L" lang="es-MX">Privacidad y seguridad</span></a></li>
@@ -63,14 +65,17 @@
 <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#menu-bar">Menu bar</a></li><li><a href="#overview">Overview</a></li><li><a href="#controls">Controls</a></li><li><a href="#logbook">Logbook</a></li><li><a href="#charging">Charging</a></li><li><a href="#costs">Costs</a></li><li><a href="#battery">Battery</a></li><li><a href="#maintenance">Maintenance</a></li><li><a href="#settings">Settings</a></li><li><a href="#updates">How often the data updates</a></li></ul></nav>
 
 <h2 id="menu-bar">Menu bar</h2>
-<p>The icon is a battery that fills with the level. You choose whether it shows the percentage and the range beside it. Click it for the car’s status, the time of the last reading, the last hours as a road, your quick actions and your other cars. <b>Edit</b> changes which actions appear.</p>
+<p>The icon is a small car that fills with its charge, with the shape of your model: Model 3, Model Y, Model S, Model X or Cybertruck. It is orange at 20% or less and red at 10% or less, with an exclamation mark, and carries a bolt while charging. If the car is asleep, it is fainter and shows the last known level. You choose whether the percentage and the range appear beside it.</p>
+<p>Click it for the car’s status, the time of the last reading, the last hours as a road, your quick actions and your other cars. <b>Edit</b> changes which actions appear.</p>
 
 <h2 id="overview">Overview</h2>
 <p>The last 24 hours of battery as a road, with today’s totals below: driven, charged, cost of charging and what was lost while parked. Then your recent trips and charges, earlier days, quick actions, where the car is and what it last reported.</p>
-<p>The label under the level says whether the car is driving, charging, online, asleep or offline, and how old the reading is.</p>
+<p>An upright mark separates the record from now, and under the car it says what it is doing or when it was last read. The label under the level says whether the car is driving, charging, online, asleep or offline.</p>
+<p><b>Last 24 hours</b> has a row for each trip and charge: from where to where, how long, the battery it used or gained, energy and cost. With less room the details go first and the names stay; everything is always in the tooltip. What isn’t known is left out.</p>
+<p><b>The car</b> says what is open. Click it to see each door, window or port and when it was read. From there you can close the windows, close the charge port and lock, with the usual questions. While the car is driving there are no controls.</p>
 
 <h2 id="controls">Controls</h2>
-<p>Access, climate, seats, charging, lights, horn, media and <b>Find my car</b>, each with its state on the button. <strong class="untested">Not confirmed on a real car</strong> Only locking and unlocking are confirmed on a real car.</p>
+<p>Access, climate, seats, charging, lights, horn, media and <b>Find my car</b>, each with its state on the button. <strong class="untested">Not confirmed on a real car</strong> From the app, only locking and unlocking are confirmed on a real car.</p>
 <p>A large window adds three cards: <b>Closed and locked?</b>, <b>Before you leave</b> and <b>Tire pressure</b>. If the car is asleep, they say when the reading is from.</p>
 
 <h2 id="logbook">Logbook</h2>
@@ -80,8 +85,22 @@
 <li><b>Estimated</b>: nobody saw it. The distance comes from the odometer; it happened some time between the two times shown.</li>
 <li><b>Start not seen</b> and <b>End estimated</b>: one end is missing.</li>
 </ul>
-<p>A day without trips shows <b>Nearest days with trips</b>; click one to open it. A day without readings says why when Faradio knows: it was closed, the Mac was asleep or the car had no connection.</p>
-<p><strong class="planned">Planned</strong> With SOREDI’s service, a gap waiting to be downloaded would say <b>Recorded, not downloaded yet</b>.</p>
+<p>A day without trips shows <b>Nearest days with trips</b>; click one to open it. A stretch without readings says why when Faradio knows, with the same words here and in Overview:</p>
+<div class="scroll" role="region" tabindex="0" aria-label="Why a stretch has no readings">
+<table>
+<thead><tr><th scope="col">It says</th><th scope="col">It means</th></tr></thead>
+<tbody>
+<tr><th scope="row">Car out of reach</th><td>The car had no signal</td></tr>
+<tr><th scope="row">Car asleep</th><td>The car was sleeping, as it should</td></tr>
+<tr><th scope="row">Mac asleep</th><td>Your Mac was asleep, so Faradio couldn’t ask</td></tr>
+<tr><th scope="row">Recording was off</th><td>Nothing was recording at that time</td></tr>
+<tr><th scope="row">Not recorded: sign-in at Tesla needed</th><td>The permission at Tesla was missing</td></tr>
+<tr><th scope="row">No data</th><td>Nobody knows why</td></tr>
+</tbody>
+</table>
+</div>
+<p>A car that stood still without signal isn’t a gap: it is drawn as parked.</p>
+<p><strong class="testing">In testing</strong> With <a href="service.html">SOREDI’s service</a>, a gap waiting to be downloaded says <b>Recorded, not downloaded yet</b>.</p>
 <p>The energy of a trip is an estimate: the battery percentage used, multiplied by the battery’s usable capacity.</p>
 <p>A work mileage report can be saved as PDF or CSV, in <b>Settings &gt; Work mileage</b>. It is a record for you and your accountant, not an official document.</p>
 
@@ -99,7 +118,7 @@
 <p>What is next by distance or by time, a service log with its cost, and sets of tires that each keep their own distance. Tesla’s service history can be added; it is off until you turn it on. <strong class="untested">Not confirmed on a real car</strong></p>
 
 <h2 id="settings">Settings</h2>
-<p>General, Appearance, Accessibility, Notifications, Charging &amp; readings, Your electricity, Places, Work mileage, Privacy, Security, Cars &amp; account, and About. In <b>Appearance</b> you choose light, dark or your Mac’s mode, the color your car is shown in, or a silhouette instead of its real image. In <b>Accessibility</b>, the text size, more contrast, less motion, and differentiating without color. <b>Security</b> is for SOREDI’s optional service, and today it says that the service is not available yet.</p>
+<p>General, Appearance, Accessibility, Notifications, Charging &amp; readings, Your electricity, Places, Work mileage, Privacy, Security, Cars &amp; account, and About. In <b>Appearance</b> you choose light, dark or your Mac’s mode, the color your car is shown in, or a silhouette instead of its real image. In <b>Accessibility</b>, the text size, more contrast, less motion, and differentiating without color. <b>Security</b> is for <a href="service.html">SOREDI’s optional service</a>, your passkeys and the browsers that are open. <b>Cars &amp; account</b> has <b>Plans</b> and <b>Cars in live view</b>.</p>
 
 <h2 id="updates">How often the data updates</h2>
 <div class="scroll" role="region" tabindex="0" aria-label="How often the data updates">
@@ -117,7 +136,7 @@
 </div>
 <p>Tesla charges for live data, so a daily spending limit, US$1 for all your cars unless you change it, can make the readings while driving less frequent. Saved data never wakes the car. <b>Refresh</b> asks for live data if the car is online, and for saved data if it is asleep. <strong class="planned">Planned</strong> Real-time streaming.</p>
 
-<nav class="pn" aria-label="Previous and next guide"><a href="connect-your-car.html"><small>Previous</small>Connecting your car and the virtual key</a><a href="charging-history.html"><small>Next</small>Charging history and its labels</a></nav>
+<nav class="pn" aria-label="Previous and next guide"><a href="connect-your-car.html"><small>Previous</small>Connecting your car and the virtual key</a><a href="web.html"><small>Next</small>Faradio in a browser</a></nav>
 </article>
 
 <article class="L" lang="es-MX">
@@ -127,14 +146,17 @@
 <nav class="toc" aria-label="En esta página"><p>En esta página</p><ul><li><a href="#menu-bar">Barra de menús</a></li><li><a href="#overview">Resumen</a></li><li><a href="#controls">Controles</a></li><li><a href="#logbook">Bitácora</a></li><li><a href="#charging">Carga</a></li><li><a href="#costs">Costos</a></li><li><a href="#battery">Batería</a></li><li><a href="#maintenance">Mantenimiento</a></li><li><a href="#settings">Ajustes</a></li><li><a href="#updates">Cada cuánto se actualizan los datos</a></li></ul></nav>
 
 <h2 id="es-menu-bar">Barra de menús</h2>
-<p>El ícono es una batería que se llena con el nivel. Tú eliges si muestra al lado el porcentaje y la autonomía. Haz clic para ver el estado del auto, la hora de la última lectura, las últimas horas como camino, tus acciones rápidas y tus otros autos. <b>Editar</b> cambia qué acciones aparecen.</p>
+<p>El ícono es un auto pequeño que se llena con su carga, con la forma de tu modelo: Model 3, Model Y, Model S, Model X o Cybertruck. Es naranja con 20% o menos y rojo con 10% o menos, con un signo de exclamación, y lleva un rayo mientras carga. Si el auto duerme, se ve más tenue y muestra el último nivel conocido. Tú eliges si el porcentaje y la autonomía aparecen al lado.</p>
+<p>Haz clic para ver el estado del auto, la hora de la última lectura, las últimas horas como camino, tus acciones rápidas y tus otros autos. <b>Editar</b> cambia qué acciones aparecen.</p>
 
 <h2 id="es-overview">Resumen</h2>
 <p>Las últimas 24 horas de batería como un camino, con los totales de hoy abajo: recorrido, cargado, costo de la carga y lo que se perdió estacionado. Después, tus viajes y cargas recientes, los días anteriores, las acciones rápidas, dónde está el auto y lo último que reportó.</p>
-<p>El texto bajo el nivel dice si el auto está en movimiento, cargando, en línea, dormido o sin conexión, y de cuándo es la lectura.</p>
+<p>Una marca vertical separa lo registrado de ahora, y bajo el auto dice qué está haciendo o cuándo se leyó por última vez. El texto bajo el nivel dice si el auto está en movimiento, cargando, en línea, dormido o sin conexión.</p>
+<p><b>Últimas 24 horas</b> tiene un renglón por cada viaje y carga: de dónde a dónde, cuánto tardó, la batería que usó o ganó, la energía y el costo. Con menos espacio se van primero los detalles y se quedan los nombres; todo está siempre al dejar el puntero encima. Lo que no se sabe no se pone.</p>
+<p><b>El auto</b> dice qué está abierto. Haz clic para ver cada puerta, ventana o puerto y de cuándo es la lectura. Desde ahí puedes cerrar las ventanas, cerrar el puerto de carga y poner los seguros, con las preguntas de siempre. Con el auto en movimiento no hay controles.</p>
 
 <h2 id="es-controls">Controles</h2>
-<p>Acceso, clima, asientos, carga, luces, claxon, multimedia y <b>Encontrar mi auto</b>, cada uno con su estado en el botón. <strong class="untested">Sin confirmar en un auto real</strong> Solo cerrar y abrir los seguros está confirmado en un auto real.</p>
+<p>Acceso, clima, asientos, carga, luces, claxon, multimedia y <b>Encontrar mi auto</b>, cada uno con su estado en el botón. <strong class="untested">Sin confirmar en un auto real</strong> Desde la app, solo cerrar y abrir los seguros está confirmado en un auto real.</p>
 <p>Una ventana grande agrega tres tarjetas: <b>¿Todo cerrado?</b>, <b>Antes de salir</b> y <b>Presión de las llantas</b>. Si el auto duerme, dicen de cuándo es la lectura.</p>
 
 <h2 id="es-logbook">Bitácora</h2>
@@ -144,8 +166,22 @@
 <li><b>Estimado</b>: nadie lo vio. La distancia sale del odómetro; ocurrió en algún momento entre las dos horas que se muestran.</li>
 <li><b>Inicio no visto</b> y <b>Final estimado</b>: falta uno de los extremos.</li>
 </ul>
-<p>Un día sin viajes muestra <b>Días cercanos con viajes</b>; haz clic en uno para abrirlo. Un día sin lecturas dice por qué cuando Faradio lo sabe: estaba cerrado, la Mac dormía o el auto no tenía conexión.</p>
-<p><strong class="planned">Planeado</strong> Con el servicio de SOREDI, un hueco por descargar diría <b>Grabado, sin descargar</b>.</p>
+<p>Un día sin viajes muestra <b>Días cercanos con viajes</b>; haz clic en uno para abrirlo. Un tramo sin lecturas dice por qué cuando Faradio lo sabe, con las mismas palabras aquí y en Resumen:</p>
+<div class="scroll" role="region" tabindex="0" aria-label="Por qué un tramo no tiene lecturas">
+<table>
+<thead><tr><th scope="col">Dice que</th><th scope="col">Significa</th></tr></thead>
+<tbody>
+<tr><th scope="row">Auto sin conexión</th><td>El auto no tenía señal</td></tr>
+<tr><th scope="row">Auto dormido</th><td>El auto dormía, como debe</td></tr>
+<tr><th scope="row">Mac dormida</th><td>Tu Mac dormía y Faradio no pudo preguntar</td></tr>
+<tr><th scope="row">Grabación apagada</th><td>Nada estaba grabando a esa hora</td></tr>
+<tr><th scope="row">Sin grabar: falta iniciar sesión en Tesla</th><td>Faltaba el permiso en Tesla</td></tr>
+<tr><th scope="row">Sin datos</th><td>Nadie sabe por qué</td></tr>
+</tbody>
+</table>
+</div>
+<p>Un auto que se quedó quieto sin señal no es un hueco: se dibuja como estacionado.</p>
+<p><strong class="testing">En pruebas</strong> Con el <a href="service.html">servicio de SOREDI</a>, un hueco por descargar dice <b>Grabado, sin descargar</b>.</p>
 <p>La energía de un viaje es una estimación: el porcentaje de batería usado por la capacidad útil de la batería.</p>
 <p>El reporte de kilometraje de trabajo se guarda en PDF o CSV, en <b>Ajustes &gt; Kilometraje de trabajo</b>. Es un registro para ti y tu contador, no un documento oficial.</p>
 
@@ -163,7 +199,7 @@
 <p>Lo que sigue por distancia o por tiempo, una bitácora de servicio con su costo, y juegos de llantas que guardan cada uno su distancia. Se puede agregar el historial de servicio de Tesla; está apagado hasta que lo enciendas. <strong class="untested">Sin confirmar en un auto real</strong></p>
 
 <h2 id="es-settings">Ajustes</h2>
-<p>General, Apariencia, Accesibilidad, Notificaciones, Carga y lecturas, Tu electricidad, Lugares, Kilometraje de trabajo, Privacidad, Seguridad, Autos y cuenta, y Acerca de. En <b>Apariencia</b> eliges el modo claro, oscuro o el de tu Mac, el color en que se muestra tu auto, o una silueta en vez de su imagen real. En <b>Accesibilidad</b>, el tamaño de letra, más contraste, menos movimiento y diferenciar sin color. <b>Seguridad</b> es para el servicio opcional de SOREDI, y hoy dice que todavía no está disponible.</p>
+<p>General, Apariencia, Accesibilidad, Notificaciones, Carga y lecturas, Tu electricidad, Lugares, Kilometraje de trabajo, Privacidad, Seguridad, Autos y cuenta, y Acerca de. En <b>Apariencia</b> eliges el modo claro, oscuro o el de tu Mac, el color en que se muestra tu auto, o una silueta en vez de su imagen real. En <b>Accesibilidad</b>, el tamaño de letra, más contraste, menos movimiento y diferenciar sin color. <b>Seguridad</b> es para el <a href="service.html">servicio opcional de SOREDI</a>, tus llaves de acceso y los navegadores abiertos. <b>Autos y cuenta</b> tiene los planes y los autos en vivo.</p>
 
 <h2 id="es-updates">Cada cuánto se actualizan los datos</h2>
 <div class="scroll" role="region" tabindex="0" aria-label="Cada cuánto se actualizan los datos">
@@ -181,13 +217,13 @@
 </div>
 <p>Tesla cobra los datos en vivo, así que un límite de gasto diario, de US$1 para todos tus autos si no lo cambias, puede espaciar las lecturas al manejar. Los datos guardados nunca despiertan al auto. <b>Actualizar</b> pide datos en vivo si el auto está en línea, y datos guardados si está dormido. <strong class="planned">Planeado</strong> Transmisión en tiempo real.</p>
 
-<nav class="pn" aria-label="Guía anterior y siguiente"><a href="connect-your-car.html"><small>Anterior</small>Conectar tu auto y la llave virtual</a><a href="charging-history.html"><small>Siguiente</small>Historial de carga y sus etiquetas</a></nav>
+<nav class="pn" aria-label="Guía anterior y siguiente"><a href="connect-your-car.html"><small>Anterior</small>Conectar tu auto y la llave virtual</a><a href="web.html"><small>Siguiente</small>Faradio en el navegador</a></nav>
 </article>
 </main>
 </div>
 <footer class="foot">
   <div class="wrap">
-    <p class="foot-nav"><a href="../"><span class="L" lang="en">Home</span><span class="L" lang="es-MX">Inicio</span></a> <a href="../whats-new.html"><span class="L" lang="en">What’s new</span><span class="L" lang="es-MX">Novedades</span></a> <a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a> <a href="./"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a> <span><span class="L" lang="en">Privacy notice and terms: coming</span><span class="L" lang="es-MX">Aviso de privacidad y términos: próximamente</span></span></p>
+    <p class="foot-nav"><a href="../"><span class="L" lang="en">Home</span><span class="L" lang="es-MX">Inicio</span></a> <a href="../whats-new.html"><span class="L" lang="en">What’s new</span><span class="L" lang="es-MX">Novedades</span></a> <a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a> <a href="./"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a> <a class="support" href="../support-faradio.html" hidden><span class="L" lang="en">Support Faradio</span><span class="L" lang="es-MX">Apoya a Faradio</span></a> <span><span class="L" lang="en">Privacy notice and terms: coming</span><span class="L" lang="es-MX">Aviso de privacidad y términos: próximamente</span></span></p>
     <p><span class="L" lang="en">Faradio works with Tesla vehicles through Tesla’s official Fleet API. Faradio is an independent product of Soluciones en Redes Digitales S de RL de CV (SOREDI). It is not affiliated with, authorised, endorsed or sponsored by Tesla, Inc., and no part of it is a Tesla product. “Tesla”, “Model S”, “Model 3”, “Model X”, “Model Y” and “Cybertruck” are trademarks of Tesla, Inc., used here only to identify the vehicles Faradio works with. All trademarks belong to their respective owners.</span><span class="L" lang="es-MX">Faradio funciona con vehículos Tesla a través de la Fleet API oficial de Tesla. Faradio es un producto independiente de Soluciones en Redes Digitales S de RL de CV (SOREDI). No está afiliada a Tesla, Inc., ni cuenta con su autorización, respaldo o patrocinio, y ninguna parte de ella es un producto de Tesla. «Tesla», «Model S», «Model 3», «Model X», «Model Y» y «Cybertruck» son marcas de Tesla, Inc., usadas aquí solo para identificar los vehículos con los que Faradio funciona. Todas las marcas pertenecen a sus respectivos dueños.</span></p>
     <p><span class="L" lang="en">This site uses no cookies and no trackers. It only remembers your language, in your own browser.</span><span class="L" lang="es-MX">Este sitio no usa cookies ni rastreadores. Solo recuerda tu idioma, en tu propio navegador.</span></p>
     <p>© 2026 Soluciones en Redes Digitales S de RL de CV (SOREDI)</p>

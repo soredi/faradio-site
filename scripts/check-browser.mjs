@@ -1,6 +1,6 @@
 // Opens every page in headless Chrome, served with the headers of _headers, in both languages and three widths.
 // Fails on: Content-Security-Policy violations, console errors, requests to other hosts, broken images, sideways
-// overflow, tap targets under 44 px and text under 12 px on narrow screens, or a key file that isn't served as is.
+// overflow, controls without a tooltip, tap targets under 44 px and text under 12 px on narrow screens, or a key file that isn't served as is.
 //
 //   PLAYWRIGHT=/path/to/node_modules/playwright-core node scripts/check-browser.mjs [folder] [--shots out-folder]
 //
@@ -49,7 +49,7 @@ for (const h of ['content-security-policy', 'x-content-type-options', 'referrer-
   if (!home.headers.get(h)) bad('_headers', `no ${h}`);
 
 /* ---------- Every page ---------- */
-const pages = ['', 'whats-new.html', 'faq.html', 'no-such-page', ...fs.readdirSync(path.join(root, 'docs')).filter(f => f.endsWith('.html')).map(f => f === 'index.html' ? 'docs/' : 'docs/' + f)];
+const pages = ['', 'whats-new.html', 'faq.html', 'support-faradio.html', 'no-such-page', ...fs.readdirSync(path.join(root, 'docs')).filter(f => f.endsWith('.html')).map(f => f === 'index.html' ? 'docs/' : 'docs/' + f)];
 const browser = await chromium.launch({ channel: 'chrome' });
 let loads = 0, violations = 0;
 if (shots) fs.mkdirSync(shots, { recursive: true });
@@ -80,6 +80,7 @@ for (const lang of ['en', 'es']) for (const width of [375, 768, 1440]) for (cons
         out.push(`overflow ${doc.scrollWidth} > ${doc.clientWidth}: ${wide.map(name)}`);
       }
       for (const i of document.images) if (i.checkVisibility() && !i.naturalWidth) out.push('broken image ' + i.currentSrc);
+      for (const n of document.querySelectorAll('a,button,summary,input')) if (!n.matches('.skip') && n.checkVisibility() && !n.title) out.push('no tooltip ' + name(n));
       if (narrow) {
         for (const n of document.querySelectorAll('a,button,summary,input')) {
           if (!n.checkVisibility() || n.matches('.skip')) continue;

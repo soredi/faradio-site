@@ -44,6 +44,8 @@
 <li><a href="getting-started.html"><span class="L" lang="en">Getting started</span><span class="L" lang="es-MX">Primeros pasos</span></a></li>
 <li><a href="connect-your-car.html" aria-current="page"><span class="L" lang="en">Connecting your car and the virtual key</span><span class="L" lang="es-MX">Conectar tu auto y la llave virtual</span></a></li>
 <li><a href="screens.html"><span class="L" lang="en">Reading the screens</span><span class="L" lang="es-MX">Cómo leer las pantallas</span></a></li>
+<li><a href="web.html"><span class="L" lang="en">Faradio in a browser</span><span class="L" lang="es-MX">Faradio en el navegador</span></a></li>
+<li><a href="service.html"><span class="L" lang="en">The optional service, step by step</span><span class="L" lang="es-MX">El servicio opcional, paso a paso</span></a></li>
 <li><a href="charging-history.html"><span class="L" lang="en">Charging history and its labels</span><span class="L" lang="es-MX">Historial de carga y sus etiquetas</span></a></li>
 <li><a href="costs.html"><span class="L" lang="en">Costs and tariffs</span><span class="L" lang="es-MX">Costos y tarifas</span></a></li>
 <li><a href="privacy-security.html"><span class="L" lang="en">Privacy and security</span><span class="L" lang="es-MX">Privacidad y seguridad</span></a></li>
@@ -59,7 +61,7 @@
 <article class="L" lang="en">
 <h1>Connecting your car and the virtual key</h1>
 <p class="lede">Seeing your car and controlling it are two separate permissions. You can give the first and never give the second.</p>
-<nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#two-permissions">Two permissions</a></li><li><a href="#approve">Approve the key</a></li><li><a href="#status">Read the status</a></li><li><a href="#commands">What happens when you send a command</a></li><li><a href="#remove">Remove the key or the access</a></li></ul></nav>
+<nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#two-permissions">Two permissions</a></li><li><a href="#approve">Approve the key</a></li><li><a href="#status">Read the status</a></li><li><a href="#commands">What happens when you send a command</a></li><li><a href="#two-entries">Two names on the car’s screen</a></li><li><a href="#remove">Remove the key or the access</a></li></ul></nav>
 
 <h2 id="two-permissions">Two permissions</h2>
 <div class="scroll" role="region" tabindex="0" aria-label="Two permissions">
@@ -100,7 +102,12 @@
 <h2 id="commands">What happens when you send a command</h2>
 <p>Faradio signs the command, and the car checks the signature. If the car is asleep, Faradio wakes it first. A failed command always shows a message; you’ll find them in <a href="troubleshooting.html">Troubleshooting</a>.</p>
 <p>These ask you to confirm: unlocking, opening the trunk, frunk or charge port, venting or closing the windows, turning off Sentry Mode, stopping a charge and <b>Find my car</b>. The horn needs a long press. The trunk, frunk and windows don’t work while the car is moving.</p>
-<p>Locking and unlocking are confirmed on a real car. <strong class="untested">Not confirmed on a real car</strong> The other commands are built, but we haven’t confirmed them yet. The app says so beside them.</p>
+<p>Locking and unlocking are confirmed on a real car. <strong class="untested">Not confirmed on a real car</strong> The other commands of the app are built, but we haven’t confirmed them yet. The app says so beside them.</p>
+<p><strong class="testing">In testing</strong> An approved browser can send some commands too; flashing the lights and the climate are confirmed on a real car. <a href="web.html#commands">Which ones</a>.</p>
+
+<h2 id="two-entries">Two names on the car’s screen</h2>
+<p><strong class="testing">In testing</strong> If you use SOREDI’s service, your car or your Tesla account may show two entries that read your car’s location: <b>Faradio</b> and <b>faradio.app</b>. Both are ours. The first is the app on your Mac, and the second is the service. If you never connected the service, there should be only one.</p>
+<p>To stop the service, turn off recording, web access and location in <b>Settings &gt; Security</b>, disconnect, and then remove its permission in your Tesla account’s security settings.</p>
 
 <h2 id="remove">Remove the key or the access</h2>
 <ul>
@@ -114,7 +121,7 @@
 <article class="L" lang="es-MX">
 <h1>Conectar tu auto y la llave virtual</h1>
 <p class="lede">Ver tu auto y controlarlo son dos permisos distintos. Puedes dar el primero y nunca dar el segundo.</p>
-<nav class="toc" aria-label="En esta página"><p>En esta página</p><ul><li><a href="#two-permissions">Dos permisos</a></li><li><a href="#approve">Aprueba la llave</a></li><li><a href="#status">Lee el estado</a></li><li><a href="#commands">Qué pasa cuando envías un comando</a></li><li><a href="#remove">Quita la llave o el acceso</a></li></ul></nav>
+<nav class="toc" aria-label="En esta página"><p>En esta página</p><ul><li><a href="#two-permissions">Dos permisos</a></li><li><a href="#approve">Aprueba la llave</a></li><li><a href="#status">Lee el estado</a></li><li><a href="#commands">Qué pasa cuando envías un comando</a></li><li><a href="#two-entries">Dos nombres en la pantalla del auto</a></li><li><a href="#remove">Quita la llave o el acceso</a></li></ul></nav>
 
 <h2 id="es-two-permissions">Dos permisos</h2>
 <div class="scroll" role="region" tabindex="0" aria-label="Dos permisos">
@@ -155,7 +162,12 @@
 <h2 id="es-commands">Qué pasa cuando envías un comando</h2>
 <p>Faradio firma el comando y el auto comprueba la firma. Si el auto está dormido, Faradio lo despierta primero. Un comando que falla siempre muestra un mensaje; los encuentras en <a href="troubleshooting.html">Solución de problemas</a>.</p>
 <p>Estos te piden confirmar: abrir los seguros, la cajuela, el frunk o el puerto de carga, ventilar o cerrar las ventanas, apagar el Centinela, detener una carga y <b>Encontrar mi auto</b>. El claxon necesita que lo mantengas presionado. La cajuela, el frunk y las ventanas no funcionan mientras el auto se mueve.</p>
-<p>Cerrar y abrir los seguros está confirmado en un auto real. <strong class="untested">Sin confirmar en un auto real</strong> Los demás comandos están hechos, pero todavía no los confirmamos. La app lo dice junto a ellos.</p>
+<p>Cerrar y abrir los seguros está confirmado en un auto real. <strong class="untested">Sin confirmar en un auto real</strong> Los demás comandos de la app están hechos, pero todavía no los confirmamos. La app lo dice junto a ellos.</p>
+<p><strong class="testing">En pruebas</strong> Un navegador aprobado también puede enviar algunos comandos; destellar las luces y el clima están confirmados en un auto real. <a href="web.html#commands">Cuáles</a>.</p>
+
+<h2 id="es-two-entries">Dos nombres en la pantalla del auto</h2>
+<p><strong class="testing">En pruebas</strong> Si usas el servicio de SOREDI, tu auto o tu cuenta de Tesla pueden mostrar dos entradas que leen la ubicación de tu auto: <b>Faradio</b> y <b>faradio.app</b>. Las dos son nuestras. La primera es la app en tu Mac y la segunda es el servicio. Si nunca conectaste el servicio, debería haber solo una.</p>
+<p>Para detener el servicio, apaga la grabación, el acceso web y la ubicación en <b>Ajustes &gt; Seguridad</b>, desconéctalo y después quita su permiso en los ajustes de seguridad de tu cuenta de Tesla.</p>
 
 <h2 id="es-remove">Quita la llave o el acceso</h2>
 <ul>
@@ -169,7 +181,7 @@
 </div>
 <footer class="foot">
   <div class="wrap">
-    <p class="foot-nav"><a href="../"><span class="L" lang="en">Home</span><span class="L" lang="es-MX">Inicio</span></a> <a href="../whats-new.html"><span class="L" lang="en">What’s new</span><span class="L" lang="es-MX">Novedades</span></a> <a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a> <a href="./"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a> <span><span class="L" lang="en">Privacy notice and terms: coming</span><span class="L" lang="es-MX">Aviso de privacidad y términos: próximamente</span></span></p>
+    <p class="foot-nav"><a href="../"><span class="L" lang="en">Home</span><span class="L" lang="es-MX">Inicio</span></a> <a href="../whats-new.html"><span class="L" lang="en">What’s new</span><span class="L" lang="es-MX">Novedades</span></a> <a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a> <a href="./"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a> <a class="support" href="../support-faradio.html" hidden><span class="L" lang="en">Support Faradio</span><span class="L" lang="es-MX">Apoya a Faradio</span></a> <span><span class="L" lang="en">Privacy notice and terms: coming</span><span class="L" lang="es-MX">Aviso de privacidad y términos: próximamente</span></span></p>
     <p><span class="L" lang="en">Faradio works with Tesla vehicles through Tesla’s official Fleet API. Faradio is an independent product of Soluciones en Redes Digitales S de RL de CV (SOREDI). It is not affiliated with, authorised, endorsed or sponsored by Tesla, Inc., and no part of it is a Tesla product. “Tesla”, “Model S”, “Model 3”, “Model X”, “Model Y” and “Cybertruck” are trademarks of Tesla, Inc., used here only to identify the vehicles Faradio works with. All trademarks belong to their respective owners.</span><span class="L" lang="es-MX">Faradio funciona con vehículos Tesla a través de la Fleet API oficial de Tesla. Faradio es un producto independiente de Soluciones en Redes Digitales S de RL de CV (SOREDI). No está afiliada a Tesla, Inc., ni cuenta con su autorización, respaldo o patrocinio, y ninguna parte de ella es un producto de Tesla. «Tesla», «Model S», «Model 3», «Model X», «Model Y» y «Cybertruck» son marcas de Tesla, Inc., usadas aquí solo para identificar los vehículos con los que Faradio funciona. Todas las marcas pertenecen a sus respectivos dueños.</span></p>
     <p><span class="L" lang="en">This site uses no cookies and no trackers. It only remembers your language, in your own browser.</span><span class="L" lang="es-MX">Este sitio no usa cookies ni rastreadores. Solo recuerda tu idioma, en tu propio navegador.</span></p>
     <p>© 2026 Soluciones en Redes Digitales S de RL de CV (SOREDI)</p>

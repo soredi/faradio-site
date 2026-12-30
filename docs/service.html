@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-es="El servicio opcional, paso a paso · Faradio">The optional service, step by step · Faradio</title>
+<meta name="description" content="How the step-by-step guide sets up SOREDI’s optional service: the trial, web access, recording while your Mac is off, location and the recovery key.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#F3F4F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0C1017" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://faradio.app/docs/service">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Faradio">
+<meta property="og:title" content="The optional service, step by step · Faradio">
+<meta property="og:description" content="How the step-by-step guide sets up SOREDI’s optional service: the trial, web access, recording while your Mac is off, location and the recovery key.">
+<meta property="og:url" content="https://faradio.app/docs/service">
+<meta property="og:image" content="https://faradio.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="An amber car driving down a hill shaped like its battery level, towards a gap in the road.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../docs.css">
+<script src="../site.js"></script>
+</head>
+<body class="doc">
+<a class="skip" href="#main"><span class="L" lang="en">Skip to content</span><span class="L" lang="es-MX">Saltar al contenido</span></a>
+<header class="bar">
+  <a class="mark" href="../" aria-label="Faradio"><i></i><span>Faradio</span></a>
+  <div class="bar-right">
+    <nav class="site" aria-label="Site" data-es-label="Sitio"><a href="../whats-new.html"><span class="L" lang="en">What’s new</span><span class="L" lang="es-MX">Novedades</span></a><a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a><a href="./" aria-current="page"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a></nav>
+    <div class="lang" role="group" aria-label="Language" data-es-label="Idioma"><button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button><button type="button" data-lang="es" lang="es" aria-label="Español" aria-pressed="false">ES</button></div>
+  </div>
+</header>
+<div class="shell">
+<details class="guides" open>
+<summary><span class="L" lang="en">All guides</span><span class="L" lang="es-MX">Todas las guías</span></summary>
+<nav aria-label="Docs" data-es-label="Guías">
+<ul>
+<li><a href="./"><span class="L" lang="en">Overview</span><span class="L" lang="es-MX">Inicio</span></a></li>
+<li><a href="getting-started.html"><span class="L" lang="en">Getting started</span><span class="L" lang="es-MX">Primeros pasos</span></a></li>
+<li><a href="connect-your-car.html"><span class="L" lang="en">Connecting your car and the virtual key</span><span class="L" lang="es-MX">Conectar tu auto y la llave virtual</span></a></li>
+<li><a href="screens.html"><span class="L" lang="en">Reading the screens</span><span class="L" lang="es-MX">Cómo leer las pantallas</span></a></li>
+<li><a href="web.html"><span class="L" lang="en">Faradio in a browser</span><span class="L" lang="es-MX">Faradio en el navegador</span></a></li>
+<li><a href="service.html" aria-current="page"><span class="L" lang="en">The optional service, step by step</span><span class="L" lang="es-MX">El servicio opcional, paso a paso</span></a></li>
+<li><a href="charging-history.html"><span class="L" lang="en">Charging history and its labels</span><span class="L" lang="es-MX">Historial de carga y sus etiquetas</span></a></li>
+<li><a href="costs.html"><span class="L" lang="en">Costs and tariffs</span><span class="L" lang="es-MX">Costos y tarifas</span></a></li>
+<li><a href="privacy-security.html"><span class="L" lang="en">Privacy and security</span><span class="L" lang="es-MX">Privacidad y seguridad</span></a></li>
+<li><a href="export-backup.html"><span class="L" lang="en">Export and backup</span><span class="L" lang="es-MX">Exportar y respaldar</span></a></li>
+<li><a href="plans.html"><span class="L" lang="en">Plans</span><span class="L" lang="es-MX">Planes</span></a></li>
+<li><a href="troubleshooting.html"><span class="L" lang="en">Troubleshooting</span><span class="L" lang="es-MX">Solución de problemas</span></a></li>
+<li><a href="release-notes.html"><span class="L" lang="en">Release notes</span><span class="L" lang="es-MX">Notas de versión</span></a></li>
+<li><a href="roadmap.html"><span class="L" lang="en">Roadmap</span><span class="L" lang="es-MX">Lo que viene</span></a></li>
+</ul>
+</nav>
+</details>
+<main id="main" tabindex="-1">
+<article class="L" lang="en">
+<h1>The optional service, step by step</h1>
+<p class="lede"><strong class="testing">In testing</strong> What the guide in the Mac app asks you, what each step sends, and what to do if recording stops. It works today for the people testing Faradio by invitation.</p>
+<nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#what">What it is for</a></li><li><a href="#steps">The steps</a></li><li><a href="#recovery">Save the recovery key</a></li><li><a href="#fills">How the history fills in</a></li><li><a href="#live">Cars in live view</a></li><li><a href="#stops">If recording stops</a></li><li><a href="#off">Turn it off</a></li></ul></nav>
+
+<h2 id="what">What it is for</h2>
+<p>Faradio works without it: your Mac talks to Tesla directly and keeps the history. The service adds two things, and you can choose one or both:</p>
+<ul>
+<li>seeing your car in a browser (<a href="web.html">how it works</a>)</li>
+<li>recording trips and charges while your Mac is asleep or off</li>
+</ul>
+<p>It is part of the Trace, Meter and Station plans. In the test you use it with the Meter trial: 14 days, no card, once per person and per car.</p>
+
+<h2 id="steps">The steps</h2>
+<p>Open the guide with <b>Set Up Step by Step…</b>, at the top of <b>Settings &gt; Security</b> or in the Faradio menu. Each page has one button, says what is going to happen and what leaves your Mac, and has <b>Not Now</b>.</p>
+<ol>
+<li><b>Connect.</b> You sign in on Tesla’s page, in your browser, and allow SOREDI’s service. Faradio never sees your password.</li>
+<li><b>Your plan.</b> You start the trial, or go on with the plan you have.</li>
+<li><b>What you want.</b> The browser, recording, sharing where the car is. The next steps are only the ones for what you chose.</li>
+<li><b>Location.</b> If you want the map in the browser or the routes of recorded trips, you allow location on Tesla’s page.</li>
+<li><b>In a browser.</b> You create a passkey. <a href="web.html#sign-in">How it works</a>.</li>
+<li><b>With the Mac off.</b> You choose which cars are recorded and for how long it is kept, and save the recovery key.</li>
+<li><b>Summary.</b> What is on, and what is still waiting.</li>
+</ol>
+<p>You can leave at any point. The guide goes on where you left it, even after quitting Faradio.</p>
+
+<h2 id="recovery">Save the recovery key</h2>
+<p>Your Mac makes it and shows it once. Print it or save it as a PDF, and keep it away from your Mac. Recording starts only after you say you saved it. SOREDI doesn’t have it and can’t give you another copy. <a href="privacy-security.html#hosted-key">What it opens</a>.</p>
+
+<h2 id="fills">How the history fills in</h2>
+<p>The car sends its data to the service, which encrypts it for your key. Your Mac downloads it when Faradio opens, when the Mac wakes, when the connection returns, and every half hour while it is open. Until then a gap says <b>Recorded, not downloaded yet</b>. It only fills silences: what your Mac saw, and the costs and purposes you typed, stay.</p>
+
+<h2 id="live">Cars in live view</h2>
+<p>Each plan has a number of live places: one in Free and Trace, two in Meter, three in Station. In <b>Settings &gt; Cars &amp; account</b> you choose which cars take them. A car without a place stays in Faradio with all its history, your Mac still reads it directly from Tesla, and locking it always works.</p>
+
+<h2 id="stops">If recording stops</h2>
+<p>Faradio says why, in <b>Settings &gt; Security</b>, in a notice over the main window and in the Logbook, with the button that fixes it.</p>
+<div class="scroll" role="region" tabindex="0" aria-label="If recording stops">
+<table>
+<thead><tr><th scope="col">Reason</th><th scope="col">What to do</th></tr></thead>
+<tbody>
+<tr><th scope="row">It is turned off, or your permission was withdrawn</th><td>Set it up again</td></tr>
+<tr><th scope="row">Your plan no longer includes recording</th><td>See the plans. What is stored stays there</td></tr>
+<tr><th scope="row">The live places of your plan are taken</th><td>Choose which cars have them</td></tr>
+<tr><th scope="row">The service lost its permission at Tesla, or one is missing</th><td>Sign in at Tesla again and tick what it asks for</td></tr>
+<tr><th scope="row">Faradio’s key is not in the car</th><td><a href="connect-your-car.html#approve">Add the key</a>. Recording starts by itself</td></tr>
+<tr><th scope="row">The space for this car is full</th><td>Free up space. Nothing is deleted by itself</td></tr>
+<tr><th scope="row">Tesla isn’t answering, or a limit was reached</th><td>Nothing. It goes on by itself</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="off">Turn it off</h2>
+<p>Everything is in <b>Settings &gt; Security</b>. You can stop recording, turn off web access and stop sharing location separately. When you stop recording you choose whether what is stored stays or is deleted. <b>Disconnect</b> only signs this Mac out: recording, web access and what you share stay as they are, so turn them off first. What your Mac already downloaded stays on your Mac.</p>
+<nav class="pn" aria-label="Previous and next guide"><a href="web.html"><small>Previous</small>Faradio in a browser</a><a href="charging-history.html"><small>Next</small>Charging history and its labels</a></nav>
+</article>
+<article class="L" lang="es-MX">
+<h1>El servicio opcional, paso a paso</h1>
+<p class="lede"><strong class="testing">En pruebas</strong> Lo que te pregunta la guía de la app para Mac, qué envía cada paso y qué hacer si la grabación se detiene. Hoy funciona para quienes prueban Faradio por invitación.</p>
+<nav class="toc" aria-label="En esta página"><p>En esta página</p><ul><li><a href="#what">Para qué sirve</a></li><li><a href="#steps">Los pasos</a></li><li><a href="#recovery">Guarda la llave de recuperación</a></li><li><a href="#fills">Cómo se llena el historial</a></li><li><a href="#live">Autos en vivo</a></li><li><a href="#stops">Si la grabación se detiene</a></li><li><a href="#off">Apágalo</a></li></ul></nav>
+
+<h2 id="es-what">Para qué sirve</h2>
+<p>Faradio funciona sin él: tu Mac habla directamente con Tesla y guarda el historial. El servicio agrega dos cosas, y puedes elegir una o las dos:</p>
+<ul>
+<li>ver tu auto en un navegador (<a href="web.html">cómo funciona</a>)</li>
+<li>grabar viajes y cargas mientras tu Mac duerme o está apagada</li>
+</ul>
+<p>Es parte de los planes Trace, Meter y Station. En las pruebas lo usas con la prueba de Meter: 14 días, sin tarjeta, una vez por persona y por auto.</p>
+
+<h2 id="es-steps">Los pasos</h2>
+<p>Abre la guía con <b>Configurar paso a paso…</b>, arriba en <b>Ajustes &gt; Seguridad</b> o en el menú Faradio. Cada página tiene un botón, dice qué va a pasar y qué sale de tu Mac, y tiene <b>Ahora no</b>.</p>
+<ol>
+<li><b>Conectar.</b> Inicias sesión en la página de Tesla, en tu navegador, y permites el servicio de SOREDI. Faradio nunca ve tu contraseña.</li>
+<li><b>Tu plan.</b> Empiezas la prueba, o sigues con el plan que tienes.</li>
+<li><b>Qué quieres.</b> El navegador, grabar, compartir dónde está el auto. Los pasos que siguen son solo los de lo que elegiste.</li>
+<li><b>Ubicación.</b> Si quieres el mapa en el navegador o las rutas de los viajes grabados, permites la ubicación en la página de Tesla.</li>
+<li><b>En un navegador.</b> Creas una llave de acceso. <a href="web.html#sign-in">Cómo funciona</a>.</li>
+<li><b>Con la Mac apagada.</b> Eliges qué autos se graban y cuánto tiempo se guarda, y guardas la llave de recuperación.</li>
+<li><b>Resumen.</b> Lo que está activado y lo que todavía espera.</li>
+</ol>
+<p>Puedes salir en cualquier momento. La guía sigue donde la dejaste, aunque salgas de Faradio.</p>
+
+<h2 id="es-recovery">Guarda la llave de recuperación</h2>
+<p>Tu Mac la crea y la muestra una sola vez. Imprímela o guárdala en PDF, lejos de tu Mac. La grabación empieza solo después de que digas que la guardaste. SOREDI no la tiene ni puede darte otra copia. <a href="privacy-security.html#hosted-key">Qué abre</a>.</p>
+
+<h2 id="es-fills">Cómo se llena el historial</h2>
+<p>El auto envía sus datos al servicio, que los cifra para tu llave. Tu Mac los descarga al abrir Faradio, al despertar la Mac, al volver la conexión y cada media hora mientras está abierta. Mientras tanto, un hueco dice <b>Grabado, sin descargar</b>. Solo llena silencios: lo que tu Mac vio, y los costos y propósitos que escribiste, se quedan.</p>
+
+<h2 id="es-live">Autos en vivo</h2>
+<p>Cada plan tiene un número de lugares en vivo: uno en Free y Trace, dos en Meter, tres en Station. En <b>Ajustes &gt; Autos y cuenta</b> eliges qué autos los ocupan. Un auto sin lugar se queda en Faradio con todo su historial, tu Mac lo sigue leyendo directamente de Tesla, y poner sus seguros siempre funciona.</p>
+
+<h2 id="es-stops">Si la grabación se detiene</h2>
+<p>Faradio dice por qué, en <b>Ajustes &gt; Seguridad</b>, en un aviso sobre la ventana principal y en la Bitácora, con el botón que lo arregla.</p>
+<div class="scroll" role="region" tabindex="0" aria-label="Si la grabación se detiene">
+<table>
+<thead><tr><th scope="col">Motivo</th><th scope="col">Qué hacer</th></tr></thead>
+<tbody>
+<tr><th scope="row">Está desactivada, o se retiró tu permiso</th><td>Configúrala de nuevo</td></tr>
+<tr><th scope="row">Tu plan ya no incluye la grabación</th><td>Ve los planes. Lo guardado se queda ahí</td></tr>
+<tr><th scope="row">Los lugares en vivo de tu plan están ocupados</th><td>Elige qué autos los tienen</td></tr>
+<tr><th scope="row">El servicio perdió su permiso en Tesla, o falta uno</th><td>Inicia sesión en Tesla otra vez y marca lo que pide</td></tr>
+<tr><th scope="row">La llave de Faradio no está en el auto</th><td><a href="connect-your-car.html#approve">Agrega la llave</a>. La grabación empieza sola</td></tr>
+<tr><th scope="row">El espacio de este auto está lleno</th><td>Libera espacio. Nada se borra solo</td></tr>
+<tr><th scope="row">Tesla no contesta, o se llegó a un límite</th><td>Nada. Sigue por sí sola</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="es-off">Apágalo</h2>
+<p>Todo está en <b>Ajustes &gt; Seguridad</b>. Puedes detener la grabación, apagar el acceso web y dejar de compartir la ubicación por separado. Al detener la grabación eliges si lo guardado se queda o se borra. <b>Desconectar</b> solo cierra la sesión de esta Mac: la grabación, el acceso web y lo que compartes se quedan como están, así que apágalos antes. Lo que tu Mac ya descargó se queda en tu Mac.</p>
+<nav class="pn" aria-label="Guía anterior y siguiente"><a href="web.html"><small>Anterior</small>Faradio en el navegador</a><a href="charging-history.html"><small>Siguiente</small>Historial de carga y sus etiquetas</a></nav>
+</article>
+</main>
+</div>
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-nav"><a href="../"><span class="L" lang="en">Home</span><span class="L" lang="es-MX">Inicio</span></a> <a href="../whats-new.html"><span class="L" lang="en">What’s new</span><span class="L" lang="es-MX">Novedades</span></a> <a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a> <a href="./"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a> <a class="support" href="../support-faradio.html" hidden><span class="L" lang="en">Support Faradio</span><span class="L" lang="es-MX">Apoya a Faradio</span></a> <span><span class="L" lang="en">Privacy notice and terms: coming</span><span class="L" lang="es-MX">Aviso de privacidad y términos: próximamente</span></span></p>
+    <p><span class="L" lang="en">Faradio works with Tesla vehicles through Tesla’s official Fleet API. Faradio is an independent product of Soluciones en Redes Digitales S de RL de CV (SOREDI). It is not affiliated with, authorised, endorsed or sponsored by Tesla, Inc., and no part of it is a Tesla product. “Tesla”, “Model S”, “Model 3”, “Model X”, “Model Y” and “Cybertruck” are trademarks of Tesla, Inc., used here only to identify the vehicles Faradio works with. All trademarks belong to their respective owners.</span><span class="L" lang="es-MX">Faradio funciona con vehículos Tesla a través de la Fleet API oficial de Tesla. Faradio es un producto independiente de Soluciones en Redes Digitales S de RL de CV (SOREDI). No está afiliada a Tesla, Inc., ni cuenta con su autorización, respaldo o patrocinio, y ninguna parte de ella es un producto de Tesla. «Tesla», «Model S», «Model 3», «Model X», «Model Y» y «Cybertruck» son marcas de Tesla, Inc., usadas aquí solo para identificar los vehículos con los que Faradio funciona. Todas las marcas pertenecen a sus respectivos dueños.</span></p>
+    <p><span class="L" lang="en">This site uses no cookies and no trackers. It only remembers your language, in your own browser.</span><span class="L" lang="es-MX">Este sitio no usa cookies ni rastreadores. Solo recuerda tu idioma, en tu propio navegador.</span></p>
+    <p>© 2026 Soluciones en Redes Digitales S de RL de CV (SOREDI)</p>
+  </div>
+</footer>
+</body>
+</html>
