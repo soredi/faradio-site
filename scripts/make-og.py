@@ -28,7 +28,7 @@ small{{position:absolute;right:56px;top:56px;color:#A9AFB9;font-size:20px}}
 .phone{{left:876px;top:172px;width:284px;height:640px;border-radius:44px;border:7px solid #2A2F3A}} .phone img{{width:100%;display:block}}
 </style><div class="mark"><img src="{data(ROOT / 'mark.svg', 'svg+xml')}">Faradio</div><small>Sample data</small>
 <h1>Every day of your car,<br>yours forever.</h1>
-<p><b>For Mac, iPhone and iPad.</b><br>Trips, charges and what the electricity cost.</p>
+<p><b>For Mac, iPhone and iPad. Apple Watch coming soon.</b><br>Trips, charges and what the electricity cost.</p>
 <div class="win mac"><img src="{data(SHOTS / 'mac/en-US/01-overview.png', 'png')}"></div>
 <div class="win phone"><img src="{data(SHOTS / 'iphone-6.9/en-US/01-overview.png', 'png')}"></div>"""
 with tempfile.TemporaryDirectory() as d:

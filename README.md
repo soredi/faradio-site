@@ -25,8 +25,8 @@ JavaScript: no build step, no dependencies, no external requests.
   `docs.css` adds what the FAQ, the guides and What's new need.
 - `mark.svg`: the logo in the header of every page. Replace this file to change it everywhere; its size is
   in `.mark i` in `style.css`. The favicons, `apple-touch-icon.png` and `og-2.png` are separate files.
-- `og-2.png`: the picture of a shared link, drawn by `scripts/make-og.py <app repo> og-2.png`. It says no version. Chat apps keep it by its address, so a
-  change needs a new name, in `og:image` and `twitter:image` of every page. `og.png` is the one before: it stays for links already shared.
+- `og-3.png`: the picture of a shared link, drawn by `scripts/make-og.py <app repo> og-3.png`. It says no version. Chat apps keep it by its address, so a
+  change needs a new name, in `og:image` and `twitter:image` of every page. `og.png` and `og-2.png` are the ones before: it stays for links already shared.
 - `icons.svg`: the app's icons. `img/`: captures of the app with sample data, `name-language-scheme.webp`;
   `-s` are crops for tablets (up to 60rem) and `-xs` for phones (up to 30rem), small enough to be read there.
   `scripts/make-images.sh <app repo>` cuts most of them again; it says where each comes from.
