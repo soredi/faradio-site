@@ -55,14 +55,17 @@ update `whats-new.html`, the version in `index.html`, `docs/index.html` and `faq
 Captures: only from the app's demo or its tests with sample cars. Never one with a real car, place or account.
 The app's captures since 0.26 have maps with streets: cut around them, as `make-images.sh` does.
 
-### SOREDI's optional service (web access, plans, trial, home charger)
+### The optional Faradio account (web access, plans, trial, home charger)
+
+Call it "your Faradio account", and "Faradio's servers" when they have to be told apart from the app; never "SOREDI's service". SOREDI is named only as the
+company: who makes Faradio, who charges, the footer and the legal texts. `scripts/check-text.py` fails otherwise.
 
 It works only for the people testing Faradio by invitation: always `In testing`, never a date. That includes recording with the Mac off, since 0.49. History in the
 browser isn't built: `Planned`. Unlocking and opening from a browser is also `Not confirmed on a real car`.
 
 About privacy, say only: "Our servers read live data in memory for a moment to encrypt it. The recorded
 history is stored encrypted.", and its Spanish pair. Until the protocol is published and an outside audit passes, never say who
-holds the keys or that SOREDI can't read the history: not in text, alt text or inside a capture. The app's consent and recovery
+holds the keys or that we can't read the history: not in text, alt text or inside a capture. The app's consent and recovery
 key sheets say it, so they are not shown. `scripts/check-text.py` has the list of phrases that must never appear.
 
 The home charger has a "current status", never "live". The trial is once per account.

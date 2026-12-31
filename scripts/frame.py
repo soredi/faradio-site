@@ -34,11 +34,11 @@ GROUPS = [
     ]),
     ("web", "web", "In a browser", "En el navegador", [
         ("web", "Your car in a browser", "Tu auto en un navegador", "Sign in, approve commands, allow delicate ones.", "Entra, aprueba comandos y permite los delicados.", ["web", "web-free", "web-delicate"]),
-        ("service", "SOREDI’s service", "El servicio de SOREDI", "What it is for, how to connect it and turn it off.", "Para qué sirve, cómo conectarlo y apagarlo.", ["soredi-sees", "mac-asleep"]),
+        ("service", "Your Faradio account", "Tu cuenta de Faradio", "What it is for, how to connect it and turn it off.", "Para qué sirve, cómo conectarla y apagarla.", ["soredi-sees", "mac-asleep"]),
         ("recording", "Recording with your Mac off", "Grabar con la Mac apagada", "Turn it on, the recovery key, and your other Macs.", "Enciéndela, la llave de recuperación y tus otras Macs.", ["mac-asleep", "recovery-key", "another-mac"]),
     ]),
     ("data", "lock", "Your data", "Tus datos", [
-        ("privacy-security", "Privacy and security", "Privacidad y seguridad", "Where your data lives, and what SOREDI can see.", "Dónde viven tus datos y qué puede ver SOREDI.", ["soredi-sees", "storage", "commands"]),
+        ("privacy-security", "Privacy and security", "Privacidad y seguridad", "Where your data lives, and what Faradio’s staff can see.", "Dónde viven tus datos y qué puede ver el personal de Faradio.", ["soredi-sees", "storage", "commands"]),
         ("export-backup", "Export and back up", "Exporta y respalda", "Take your history with you, or bring it from another app.", "Llévate tu historial, o tráelo de otra app.", ["export", "backup", "import"]),
         ("delete-data", "Delete your data", "Borra tus datos", "The history, the account, or everything.", "El historial, la cuenta o todo.", ["delete-history", "delete-account", "delete"]),
     ]),

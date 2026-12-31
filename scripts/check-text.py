@@ -16,7 +16,7 @@ FORBIDDEN = [
     r"nadie\s+puede\s+(ver|leer)\s+tus\s+datos",
     # Not until the protocol is published and an outside audit passes.
     r"you\s+hold\s+the\s+key", r"t[uú]\s+tienes\s+la\s+llave", r"la\s+llave\s+la\s+tienes",
-    r"(we|soredi)\s+(can[’']t|cannot|can\s+not)\s+(read|open|see)", r"no\s+podemos\s+(leer|abrir|ver)", r"by\s+you\s+or\s+by\s+soredi", r"ni\s+t[uú]\s+ni\s+soredi",
+    r"(we|soredi|faradio[’']s\s+\w+)\s+(can[’']t|cannot|can\s+not)\s+(read|open|see)", r"no\s+podemos\s+(leer|abrir|ver)", r"by\s+you\s+or\s+by\s+soredi", r"ni\s+t[uú]\s+ni\s+soredi",
     r"soredi\s+(doesn[’']t|does\s+not)\s+have", r"soredi\s+no\s+(la|lo|tiene)\b", r"for\s+your\s+key", r"para\s+tu\s+llave",
     r"per\s+person\s+and\s+per\s+car", r"por\s+persona\s+y\s+por\s+auto",
     r"\bdeductible\b", r"\bdeducibles?\b",
@@ -24,6 +24,13 @@ FORBIDDEN = [
 ]
 # The two approved sentences of support-faradio.html, which deny what the words above would suggest.
 ALLOWED = ["is not tax-deductible, and does not buy or unlock anything", "no es un donativo deducible de impuestos y no compra ni desbloquea nada"]
+# Customers have a Faradio account and Faradio's servers. SOREDI is named only as the company: who makes it, who charges, the footer.
+OLD_NAME = [
+    r"soredi[’']s\s+(\w+\s+)?(services?|servers?|accounts?|staff|support)\b", r"\bsoredi\s+(services?|servers?|accounts?)\b", r"\b(service|account|gift)s?\s+(from|at|by|with)\s+soredi\b",
+    r"\b(servicios?|servidor(es)?|cuentas?|regalos?|personal|soporte)\s+(\w+\s+)?(de|en|con)\s+soredi\b",
+]
+# The legal texts name the company on purpose.
+LEGAL = {"terms.html", "privacy.html"}
 VOID = {"meta", "link", "img", "source", "br", "hr", "input", "use", "path", "circle", "rect"}
 problems = []
 
@@ -64,7 +71,7 @@ for f in files:
         text = re.sub(r"\s+", " ", re.sub(r"</?(b|strong|em|i|span|a)\b[^>]*>", "", f.read_text()))
         if f.name == "support-faradio.html":
             for a in ALLOWED: text = text.replace(a, "")
-        for p in FORBIDDEN:
+        for p in FORBIDDEN + ([] if str(f.relative_to(ROOT)) in LEGAL else OLD_NAME):
             for m in re.finditer(p, text, re.I):
                 problems.append(f"{f.relative_to(ROOT)}: forbidden: …{text[max(0, m.start() - 30):m.end() + 20]}…")
 
