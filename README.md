@@ -5,7 +5,10 @@ JavaScript: no build step, no dependencies, no external requests.
 
 - `index.html`: the home page, laid out like the app: toolbar, sidebar and one section per screen.
 - `whats-new.html`: one entry per packaged version, in plain words. Add the newest at the top, in both languages.
-- `faq.html` and `docs/*.html`: the FAQ and the guides.
+- `faq.html` and `docs/*.html`: the FAQ and the guides. Write only inside their two `<article>`. What they share (the list of guides,
+  "On this page", the version note, previous and next, the contact at the end) and `search-index.js` are written by
+  `python3 scripts/frame.py`: run it after changing a guide or a question. It never changes your text, and running it twice changes nothing.
+  To add a guide, copy one, write it, and add it to `GROUPS` in that script and to `TIPS` in `site.js`.
 - `support-faradio.html`: voluntary contributions. The PayPal address goes in `SUPPORT_PAYPAL_URL`, at the top of `site.js`.
   While it is empty the button is disabled and the footer link of every page stays hidden. A plain link: no PayPal script.
 - `billing/paid.html`, `billing/cancelled.html` and `billing/portal-return.html`: where Stripe sends people back, at `/billing/paid`,
@@ -14,7 +17,7 @@ JavaScript: no build step, no dependencies, no external requests.
 - Every page has both languages, as pairs of `class="L" lang="en"` and `class="L" lang="es-MX"`. Change both.
   Spanish ids are the English ones with `es-` in front, and links always use the English one
   (`costs.html#dac`), so an address works in either language.
-- `site.js` (every page): the language (`faradio-lang` in localStorage), answer links, the FAQ filter and the
+- `site.js` (every page): the language (`faradio-lang` in localStorage), answer links, the search of the FAQ and the guides, the dot that follows the scroll, and the
   tooltip of every control (`title` and `data-es-title` in the HTML, or the `TIPS` list for links between pages).
   `app.js` (home only): the selected row of the sidebar and the tariff card.
 - `style.css`: the app's colours and measures, copied from its `ColorTokens.swift` and `ThemeMetrics.swift`:
@@ -25,6 +28,7 @@ JavaScript: no build step, no dependencies, no external requests.
 - `icons.svg`: the app's icons. `img/`: captures of the app with sample data, `name-language-scheme.webp`;
   `-s` are crops for tablets (up to 60rem) and `-xs` for phones (up to 30rem), small enough to be read there.
   `scripts/make-images.sh <app repo>` cuts most of them again; it says where each comes from.
+  `scripts/make-images-047.py <app repo> <web app repo>` cuts those of 0.35 to 0.47. `road.svg` is the drawn road at the top of the FAQ and the guides.
 - `_headers`: a strict Content-Security-Policy (only this site's own scripts, styles and images) and the other
   security headers. No inline scripts or styles, or the browser blocks them. Anything a third party injects
   (Cloudflare Web Analytics, for one) is blocked too. `Strict-Transport-Security` covers only faradio.app, not its
@@ -37,21 +41,21 @@ URLs are relative, except `og:image`, `og:url`, `canonical` and the links in `40
 State as fact only what exists in the app today. Label the rest:
 
 - `<strong class="planned">Planned</strong>` / `Planeado`: it doesn't exist or customers can't use it.
-- `<strong class="planned">Coming soon</strong>` / `Próximamente`: only for plans, their prices and the home charger, built but not switched on.
+- `<strong class="planned">Coming soon</strong>` / `Próximamente`: for something built but not switched on. Today nothing uses it.
 - `<strong class="testing">In testing</strong>` / `En pruebas`: it works today for the people we invite, not for customers.
 - `<strong class="untested">Not confirmed on a real car</strong>` / `Sin confirmar en un auto real`.
 
 UI labels and error messages are copied from the app's `Localizable.strings`. With each app release,
-update `whats-new.html`, the version in `index.html`, `docs/index.html` and `faq.html`, and the labels that
-no longer apply. Adding a guide means adding it to the sidebar of every page in `docs/`.
+update `whats-new.html`, the version in `index.html`, `docs/index.html` and `faq.html`, `VERSION` and `CHECKED` in `scripts/frame.py`
+(only after checking the guides again), and the labels that no longer apply.
 
 Captures: only from the app's demo or its tests with sample cars. Never one with a real car, place or account.
 The app's captures since 0.26 have maps with streets: cut around them, as `make-images.sh` does.
 
-### SOREDI's optional service (recording with the Mac off, web access, trial)
+### SOREDI's optional service (web access, plans, trial, home charger)
 
-It works only for the people testing Faradio by invitation: always `In testing`, never a date. What isn't built (history in the
-browser, delicate commands from it, buying a plan) is `Planned`.
+It works only for the people testing Faradio by invitation: always `In testing`, never a date. Recording with the Mac off is not open and history in the
+browser isn't built: both are `Planned`. Unlocking and opening from a browser is also `Not confirmed on a real car`.
 
 About privacy, say only: "Our servers read live data in memory for a moment to encrypt it and check your alerts. The recorded
 history is stored encrypted.", and its Spanish pair. Until the protocol is published and an outside audit passes, never say who
@@ -71,7 +75,7 @@ The home charger has a "current status", never "live". The trial is once per acc
   light. Fails on a CSP violation, console error, outside request, missing image, sideways scroll, text under 12 px, a control
   without a tooltip or under 44 px, if a billing page doesn't answer at its address, can be indexed or is linked, and if the app's public key is not served as it should. `--shots <folder>` saves captures.
 - Prices (confirmed by the owner on 2026-12-30): MXN only, IVA included, in `index.html`, `docs/plans.html` and `faq.html`, both languages.
-  Until sales open, every price and plan is marked `Coming soon` / `Próximamente` (class `planned`), with no buy, checkout or trial link.
+  Until sales open to everyone, plans say `In testing` / `En pruebas` and that only invited people can buy, with no checkout link.
 - The key must not change: `git diff --stat main -- .well-known` prints nothing.
 
 `revision/` and `docs/capturas/` have review screenshots. They aren't part of the site: `scripts/export.sh` leaves them out,
@@ -79,6 +83,9 @@ so never deploy the repo folder itself.
 
 ## Changes
 
+- **0.47.1 (December 2026).** Every page checked against 0.47.1. The FAQ and the guides were redesigned with shared parts: topics, search
+  without any service, links to each answer, contents and version note. Eight new guides. New in the home page: Security, last drive, month,
+  usage counter and home charger. Recording with the Mac off is `Planned` again. Inventory and captures in `docs/capturas/al-dia/`.
 - **0.34.0 (December 2026).** Texts and captures up to date with 0.27.1 to 0.34.0. New: the section "Your car in a browser", the guides
   `docs/web.html` and `docs/service.html`, the label "In testing", `support-faradio.html`, and a tooltip and hover state on every control.
   Plans are sold directly first, and in the App Store in parallel later. Before and after in `docs/capturas/puesta-al-dia/`.

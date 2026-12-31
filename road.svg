@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 220" preserveAspectRatio="xMidYMax slice">
+<style>.h{fill:#1A2A3D}.g{fill:#14442F}.b{stroke:#0B0E14;stroke-opacity:.35}.p{stroke:#A9AFB9}.d{stroke:#4C9BFF}.c{stroke:#35D07F}.n{stroke:#A9AFB9}.o{fill:#E99F20;stroke:#E7EBEF}
+@media (prefers-color-scheme:light){.h{fill:#BFD3E6}.g{fill:#A9D8BD}.b{stroke:#fff;stroke-opacity:.5}.p{stroke:#535861}.d{stroke:#1F62C4}.c{stroke:#127540}.n{stroke:#535861}.o{fill:#DF9516;stroke:#fff}}</style>
+<path class="h" d="M0 120C180 70 320 40 520 62S860 96 1040 44 1420 20 1600 58V220H0Z"/>
+<path class="g" d="M0 96 L150 96 L260 132 L330 132 L430 70 L560 70 L700 118 L800 118 L900 58 L1010 58 L1120 92V220H0Z"/>
+<path class="b" fill="none" stroke-width="2" d="M16 96V220M48 96V220M80 96V220M112 96V220M144 96V220M176 105V220M208 115V220M240 125V220M272 132V220M304 132V220M336 128V220M368 108V220M400 89V220M432 70V220M464 70V220M496 70V220M528 70V220M560 70V220M592 81V220M624 92V220M656 103V220M688 114V220M720 118V220M752 118V220M784 118V220M816 108V220M848 89V220M880 70V220M912 58V220M944 58V220M976 58V220M1008 58V220M1040 67V220M1072 77V220M1104 87V220"/>
+<g fill="none" stroke-width="5" stroke-linecap="round"><path class="p" d="M0 96L150 96M260 132L330 132M430 70L560 70M700 118L800 118M900 58L1010 58"/><path class="d" d="M150 96L260 132M560 70L700 118M1010 58L1120 92"/><path class="c" d="M330 132L430 70M800 118L900 58"/><path class="n" stroke-width="4" stroke-dasharray="4 14" d="M1144 90 1300 62H1600"/></g>
+<circle class="o" stroke-width="4" cx="1120" cy="92" r="10"/>
+</svg>

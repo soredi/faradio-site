@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-es="Tu cargador de casa · Faradio">Your home charger · Faradio</title>
+<meta name="description" content="See your Tesla Wall Connector in Faradio: its status, its charges, energy and estimated cost by month, and how often it is read.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#F3F4F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0C1017" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://faradio.app/docs/home-charger">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Faradio">
+<meta property="og:title" content="Your home charger · Faradio">
+<meta property="og:description" content="See your Tesla Wall Connector in Faradio: its status, its charges, energy and estimated cost by month, and how often it is read.">
+<meta property="og:url" content="https://faradio.app/docs/home-charger">
+<meta property="og:image" content="https://faradio.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="An amber car driving down a hill shaped like its battery level, towards a gap in the road.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../docs.css">
+<script src="../site.js"></script>
+</head>
+<body class="doc guide">
+<a class="skip" href="#main"><span class="L" lang="en">Skip to content</span><span class="L" lang="es-MX">Saltar al contenido</span></a>
+<header class="bar">
+  <a class="mark" href="../" aria-label="Faradio"><i></i><span>Faradio</span></a>
+  <div class="bar-right">
+    <nav class="site" aria-label="Site" data-es-label="Sitio"><a href="../whats-new.html"><span class="L" lang="en">What’s new</span><span class="L" lang="es-MX">Novedades</span></a><a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a><a href="./" aria-current="page"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a></nav>
+    <div class="lang" role="group" aria-label="Language" data-es-label="Idioma"><button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button><button type="button" data-lang="es" lang="es" aria-label="Español" aria-pressed="false">ES</button></div>
+  </div>
+</header>
+<div class="shell">
+<div class="aside docs">
+<div class="find js-only small"><label class="vh" for="s"><span class="L" lang="en">Search the guides and the questions</span><span class="L" lang="es-MX">Busca en las guías y las preguntas</span></label><div class="field"><svg class="ic" aria-hidden="true"><use href="../icons.svg#search"/></svg><input type="search" id="s" autocomplete="off" spellcheck="false"><kbd aria-hidden="true">/</kbd></div><p role="status"></p><div class="hits" hidden></div></div>
+<details class="guides" open>
+<summary><span class="L" lang="en">All the guides</span><span class="L" lang="es-MX">Todas las guías</span></summary>
+<nav aria-label="Guides" data-es-label="Guías">
+<a class="home" href="index.html"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a>
+<p><span class="L" lang="en">Start</span><span class="L" lang="es-MX">Empieza</span></p>
+<ul>
+<li><a href="getting-started.html"><span class="L" lang="en">Set up and sign in</span><span class="L" lang="es-MX">Configura e inicia sesión</span></a></li>
+<li><a href="connect-your-car.html"><span class="L" lang="en">The virtual key</span><span class="L" lang="es-MX">La llave virtual</span></a></li>
+</ul>
+<p><span class="L" lang="en">Every day</span><span class="L" lang="es-MX">Todos los días</span></p>
+<ul>
+<li><a href="overview.html"><span class="L" lang="en">Overview, last drive, month</span><span class="L" lang="es-MX">Resumen, último viaje y mes</span></a></li>
+<li><a href="screens.html"><span class="L" lang="en">Every screen</span><span class="L" lang="es-MX">Todas las pantallas</span></a></li>
+<li><a href="alerts-maintenance.html"><span class="L" lang="en">Alerts and maintenance</span><span class="L" lang="es-MX">Avisos y mantenimiento</span></a></li>
+<li><a href="usage.html"><span class="L" lang="en">Usage counter</span><span class="L" lang="es-MX">Contador de uso</span></a></li>
+</ul>
+<p><span class="L" lang="en">Charging and costs</span><span class="L" lang="es-MX">Carga y costos</span></p>
+<ul>
+<li><a href="charging-history.html"><span class="L" lang="en">Charging history</span><span class="L" lang="es-MX">Historial de carga</span></a></li>
+<li><a href="costs.html"><span class="L" lang="en">Costs, CFE and DAC</span><span class="L" lang="es-MX">Costos, CFE y DAC</span></a></li>
+<li><a href="home-charger.html" aria-current="page"><span class="L" lang="en">Home charger</span><span class="L" lang="es-MX">Cargador de casa</span></a></li>
+</ul>
+<p><span class="L" lang="en">Plans and account</span><span class="L" lang="es-MX">Planes y cuenta</span></p>
+<ul>
+<li><a href="plans.html"><span class="L" lang="en">Plans, trial and gifts</span><span class="L" lang="es-MX">Planes, prueba y regalos</span></a></li>
+<li><a href="buy.html"><span class="L" lang="en">Buy a plan</span><span class="L" lang="es-MX">Compra un plan</span></a></li>
+<li><a href="change-plan.html"><span class="L" lang="en">Change plan</span><span class="L" lang="es-MX">Cambia de plan</span></a></li>
+<li><a href="account.html"><span class="L" lang="en">Account code and nickname</span><span class="L" lang="es-MX">Código de cuenta y apodo</span></a></li>
+</ul>
+<p><span class="L" lang="en">In a browser</span><span class="L" lang="es-MX">En el navegador</span></p>
+<ul>
+<li><a href="web.html"><span class="L" lang="en">Your car in a browser</span><span class="L" lang="es-MX">Tu auto en un navegador</span></a></li>
+<li><a href="service.html"><span class="L" lang="en">SOREDI’s service</span><span class="L" lang="es-MX">El servicio de SOREDI</span></a></li>
+</ul>
+<p><span class="L" lang="en">Your data</span><span class="L" lang="es-MX">Tus datos</span></p>
+<ul>
+<li><a href="privacy-security.html"><span class="L" lang="en">Privacy and security</span><span class="L" lang="es-MX">Privacidad y seguridad</span></a></li>
+<li><a href="export-backup.html"><span class="L" lang="en">Export and back up</span><span class="L" lang="es-MX">Exporta y respalda</span></a></li>
+<li><a href="delete-data.html"><span class="L" lang="en">Delete your data</span><span class="L" lang="es-MX">Borra tus datos</span></a></li>
+</ul>
+<p><span class="L" lang="en">When something fails</span><span class="L" lang="es-MX">Cuando algo falla</span></p>
+<ul>
+<li><a href="troubleshooting.html"><span class="L" lang="en">Troubleshooting</span><span class="L" lang="es-MX">Solución de problemas</span></a></li>
+</ul>
+<p><span class="L" lang="en">Versions</span><span class="L" lang="es-MX">Versiones</span></p>
+<ul>
+<li><a href="roadmap.html"><span class="L" lang="en">Roadmap</span><span class="L" lang="es-MX">Lo que viene</span></a></li>
+<li><a href="release-notes.html"><span class="L" lang="en">First versions</span><span class="L" lang="es-MX">Primeras versiones</span></a></li>
+</ul>
+</nav>
+</details>
+</div>
+<main id="main" tabindex="-1">
+<article class="L" lang="en">
+<h1>Your home charger</h1>
+<p class="lede"><strong class="testing">In testing</strong> What your Wall Connector is doing and what it delivered each month, beside your car’s own figures.</p>
+<!--frame--><p class="applies">Applies to version 0.47.1. Checked on 30 December 2026.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#need">What you need</a></li><li><a href="#see">What each plan shows</a></li><li><a href="#readings">It isn’t live</a></li><li><a href="#energy">What the figures mean</a></li></ul></div></details></nav><!--/frame-->
+<h2 id="need">What you need</h2>
+<ul>
+<li>A Tesla Wall Connector that already appears in your Tesla account</li>
+<li>Faradio connected to <a href="service.html">SOREDI’s service</a>, with Trace, Meter, Station or the trial</li>
+<li>The energy permission at Tesla. If you left it out when you signed in, Faradio opens the page again</li>
+</ul>
+<h2 id="see">What each plan shows</h2>
+<div class="scroll" role="region" tabindex="0" aria-label="What you see">
+<table>
+<thead><tr><th scope="col">What you see</th><th scope="col">Trace</th><th scope="col">Meter</th><th scope="col">Station</th></tr></thead>
+<tbody>
+<tr><th scope="row">Current status and power</th><td><span aria-hidden="true" class="yes">✓</span><span class="vh">Yes</span></td><td><span aria-hidden="true" class="yes">✓</span><span class="vh">Yes</span></td><td><span aria-hidden="true" class="yes">✓</span><span class="vh">Yes</span></td></tr>
+<tr><th scope="row">Charges, energy and estimated cost by month</th><td><span aria-hidden="true" class="no">–</span><span class="vh">No</span></td><td><span aria-hidden="true" class="yes">✓</span><span class="vh">Yes</span></td><td><span aria-hidden="true" class="yes">✓</span><span class="vh">Yes</span></td></tr>
+<tr><th scope="row">Readings a day</th><td>5</td><td>8</td><td>18</td></tr>
+<tr><th scope="row">By itself, at most every</th><td>8 hours</td><td>6 hours</td><td>2 hours</td></tr>
+</tbody>
+</table>
+</div>
+<figure class="shot"><div class="win"><img src="../img/charger-en.webp" width="1400" height="1179" loading="lazy" decoding="async" alt="A garage charger at 7.4 kW, read at 12:53 p.m. with 3 readings left today, at least 898.6 kWh this month, an estimated cost, energy by month and the latest charges. Sample data."></div></figure>
+<h2 id="readings">It isn’t live</h2>
+<p>Faradio reads the charger only while it is on your screen, a few times a day. Read again uses one of the readings of the day, and the card says how many are left and when the last one was.</p>
+<p>A short charge can fall between two readings. It appears later among the charges.</p>
+<h2 id="energy">What the figures mean</h2>
+<ul>
+<li><b>Energy</b> is as Tesla gives it. “At least” means that some charge came without its figure.</li>
+<li><b>The cost</b> is an estimate with <a href="costs.html">your electricity plan</a>.</li>
+<li><b>The car</b> is worked out from the time of each charge. If two could be, it says More than one possible car.</li>
+<li><b>Several chargers</b> at one place come together: Tesla gives their charges as one list.</li>
+</ul>
+<div class="call plan"><svg class="ic" aria-hidden="true"><use href="../icons.svg#clock"/></svg><div><p><strong class="planned">Planned</strong> Putting the energy from the wall beside the energy in the battery, to see what was lost.</p></div></div>
+<!--frame--><aside class="ask" aria-label="Help"><div><h2>Quick answers</h2><ul><li><a href="../faq.html#home-charger">Does it work with my home charger?</a></li></ul></div><div><h2>Still have a question?</h2><p>Write to <a href="mailto:support@faradio.app">support@faradio.app</a>. If you have an account, add its code.</p><p>About security: <a href="mailto:security@faradio.app">security@faradio.app</a>. About privacy: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
+<!--frame--><nav class="pn" aria-label="Previous and next guide"><a href="costs.html"><small>Previous</small>Costs, CFE and DAC</a><a href="plans.html"><small>Next</small>Plans, trial and gifts</a></nav><!--/frame-->
+</article>
+
+<article class="L" lang="es-MX">
+<h1>Tu cargador de casa</h1>
+<p class="lede"><strong class="testing">En pruebas</strong> Lo que hace tu Wall Connector y lo que entregó cada mes, junto a las cifras de tu auto.</p>
+<!--frame--><p class="applies">Vale para la versión 0.47.1. Revisado el 30 de diciembre de 2026.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#need">Lo que necesitas</a></li><li><a href="#see">Lo que muestra cada plan</a></li><li><a href="#readings">No es en vivo</a></li><li><a href="#energy">Qué significan las cifras</a></li></ul></div></details></nav><!--/frame-->
+<h2 id="es-need">Lo que necesitas</h2>
+<ul>
+<li>Un Wall Connector de Tesla que ya aparezca en tu cuenta de Tesla</li>
+<li>Faradio conectado al <a href="service.html">servicio de SOREDI</a>, con Trace, Meter, Station o la prueba</li>
+<li>El permiso de energía en Tesla. Si lo quitaste al iniciar sesión, Faradio vuelve a abrir la página</li>
+</ul>
+<h2 id="es-see">Lo que muestra cada plan</h2>
+<div class="scroll" role="region" tabindex="0" aria-label="Lo que ves">
+<table>
+<thead><tr><th scope="col">Lo que ves</th><th scope="col">Trace</th><th scope="col">Meter</th><th scope="col">Station</th></tr></thead>
+<tbody>
+<tr><th scope="row">Estado y potencia actuales</th><td><span aria-hidden="true" class="yes">✓</span><span class="vh">Sí</span></td><td><span aria-hidden="true" class="yes">✓</span><span class="vh">Sí</span></td><td><span aria-hidden="true" class="yes">✓</span><span class="vh">Sí</span></td></tr>
+<tr><th scope="row">Cargas, energía y costo estimado por mes</th><td><span aria-hidden="true" class="no">–</span><span class="vh">No</span></td><td><span aria-hidden="true" class="yes">✓</span><span class="vh">Sí</span></td><td><span aria-hidden="true" class="yes">✓</span><span class="vh">Sí</span></td></tr>
+<tr><th scope="row">Lecturas al día</th><td>5</td><td>8</td><td>18</td></tr>
+<tr><th scope="row">Por sí solo, como máximo cada</th><td>8 horas</td><td>6 horas</td><td>2 horas</td></tr>
+</tbody>
+</table>
+</div>
+<figure class="shot"><div class="win"><img src="../img/charger-es.webp" width="1400" height="1179" loading="lazy" decoding="async" alt="Un cargador de cochera a 7.4 kW, leído a las 12:53 p.m., con 3 lecturas restantes hoy, al menos 898.6 kWh este mes, un costo estimado, la energía por mes y las últimas cargas. Datos de ejemplo."></div></figure>
+<h2 id="es-readings">No es en vivo</h2>
+<p>Faradio lee el cargador solo mientras lo tienes en pantalla, unas cuantas veces al día. Leer de nuevo gasta una de las lecturas del día, y la tarjeta dice cuántas quedan y de cuándo es la última.</p>
+<p>Una carga corta puede quedar entre dos lecturas. Aparece después entre las cargas.</p>
+<h2 id="es-energy">Qué significan las cifras</h2>
+<ul>
+<li><b>La energía</b> es la que da Tesla. “Al menos” significa que alguna carga llegó sin su cifra.</li>
+<li><b>El costo</b> es una estimación con <a href="costs.html">tu plan de luz</a>.</li>
+<li><b>El auto</b> se deduce de la hora de cada carga. Si pudieron ser dos, dice que hay más de un auto posible.</li>
+<li><b>Varios cargadores</b> en un mismo lugar vienen juntos: Tesla da sus cargas en una sola lista.</li>
+</ul>
+<div class="call plan"><svg class="ic" aria-hidden="true"><use href="../icons.svg#clock"/></svg><div><p><strong class="planned">Planeado</strong> Poner la energía de la pared junto a la de la batería, para ver cuánta se perdió.</p></div></div>
+<!--frame--><aside class="ask" aria-label="Ayuda"><div><h2>Respuestas rápidas</h2><ul><li><a href="../faq.html#home-charger">¿Funciona con mi cargador de casa?</a></li></ul></div><div><h2>¿Todavía tienes una pregunta?</h2><p>Escribe a <a href="mailto:support@faradio.app">support@faradio.app</a>. Si tienes una cuenta, agrega su código.</p><p>Sobre seguridad: <a href="mailto:security@faradio.app">security@faradio.app</a>. Sobre privacidad: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
+<!--frame--><nav class="pn" aria-label="Guía anterior y siguiente"><a href="costs.html"><small>Anterior</small>Costos, CFE y DAC</a><a href="plans.html"><small>Siguiente</small>Planes, prueba y regalos</a></nav><!--/frame-->
+</article>
+</main>
+</div>
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-nav"><a href="../"><span class="L" lang="en">Home</span><span class="L" lang="es-MX">Inicio</span></a> <a href="../whats-new.html"><span class="L" lang="en">What’s new</span><span class="L" lang="es-MX">Novedades</span></a> <a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a> <a href="./"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a> <a class="support" href="../support-faradio.html" hidden><span class="L" lang="en">Support Faradio</span><span class="L" lang="es-MX">Apoya a Faradio</span></a> <span><span class="L" lang="en">Privacy notice and terms: coming</span><span class="L" lang="es-MX">Aviso de privacidad y términos: próximamente</span></span></p>
+    <p><span class="L" lang="en">Faradio works with Tesla vehicles through Tesla’s official Fleet API. Faradio is an independent product of Soluciones en Redes Digitales S de RL de CV (SOREDI). It is not affiliated with, authorised, endorsed or sponsored by Tesla, Inc., and no part of it is a Tesla product. “Tesla”, “Model S”, “Model 3”, “Model X”, “Model Y” and “Cybertruck” are trademarks of Tesla, Inc., used here only to identify the vehicles Faradio works with. All trademarks belong to their respective owners.</span><span class="L" lang="es-MX">Faradio funciona con vehículos Tesla a través de la Fleet API oficial de Tesla. Faradio es un producto independiente de Soluciones en Redes Digitales S de RL de CV (SOREDI). No está afiliada a Tesla, Inc., ni cuenta con su autorización, respaldo o patrocinio, y ninguna parte de ella es un producto de Tesla. «Tesla», «Model S», «Model 3», «Model X», «Model Y» y «Cybertruck» son marcas de Tesla, Inc., usadas aquí solo para identificar los vehículos con los que Faradio funciona. Todas las marcas pertenecen a sus respectivos dueños.</span></p>
+    <p><span class="L" lang="en">This site uses no cookies and no trackers. It only remembers your language, in your own browser.</span><span class="L" lang="es-MX">Este sitio no usa cookies ni rastreadores. Solo recuerda tu idioma, en tu propio navegador.</span></p>
+    <p>© 2026 Soluciones en Redes Digitales S de RL de CV (SOREDI)</p>
+  </div>
+</footer>
+</body>
+</html>

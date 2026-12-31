@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-es="Faradio en el navegador · Faradio">Faradio in a browser · Faradio</title>
-<meta name="description" content="How to open Faradio at app.faradio.app with a passkey, approve a browser to send commands, show the map, and close it again.">
+<title data-es="Tu auto en un navegador · Faradio">Your car in a browser · Faradio</title>
+<meta name="description" content="Set up web access, sign in with a passkey, approve a browser for commands, allow delicate commands and close browsers from the Mac app.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#F3F4F6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0C1017" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://faradio.app/docs/web">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Faradio">
-<meta property="og:title" content="Faradio in a browser · Faradio">
-<meta property="og:description" content="How to open Faradio at app.faradio.app with a passkey, approve a browser to send commands, show the map, and close it again.">
+<meta property="og:title" content="Your car in a browser · Faradio">
+<meta property="og:description" content="Set up web access, sign in with a passkey, approve a browser for commands, allow delicate commands and close browsers from the Mac app.">
 <meta property="og:url" content="https://faradio.app/docs/web">
 <meta property="og:image" content="https://faradio.app/og.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <link rel="stylesheet" href="../docs.css">
 <script src="../site.js"></script>
 </head>
-<body class="doc">
+<body class="doc guide">
 <a class="skip" href="#main"><span class="L" lang="en">Skip to content</span><span class="L" lang="es-MX">Saltar al contenido</span></a>
 <header class="bar">
   <a class="mark" href="../" aria-label="Faradio"><i></i><span>Faradio</span></a>
@@ -36,138 +36,182 @@
   </div>
 </header>
 <div class="shell">
+<div class="aside docs">
+<div class="find js-only small"><label class="vh" for="s"><span class="L" lang="en">Search the guides and the questions</span><span class="L" lang="es-MX">Busca en las guías y las preguntas</span></label><div class="field"><svg class="ic" aria-hidden="true"><use href="../icons.svg#search"/></svg><input type="search" id="s" autocomplete="off" spellcheck="false"><kbd aria-hidden="true">/</kbd></div><p role="status"></p><div class="hits" hidden></div></div>
 <details class="guides" open>
-<summary><span class="L" lang="en">All guides</span><span class="L" lang="es-MX">Todas las guías</span></summary>
-<nav aria-label="Docs" data-es-label="Guías">
+<summary><span class="L" lang="en">All the guides</span><span class="L" lang="es-MX">Todas las guías</span></summary>
+<nav aria-label="Guides" data-es-label="Guías">
+<a class="home" href="index.html"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a>
+<p><span class="L" lang="en">Start</span><span class="L" lang="es-MX">Empieza</span></p>
 <ul>
-<li><a href="./"><span class="L" lang="en">Overview</span><span class="L" lang="es-MX">Inicio</span></a></li>
-<li><a href="getting-started.html"><span class="L" lang="en">Getting started</span><span class="L" lang="es-MX">Primeros pasos</span></a></li>
-<li><a href="connect-your-car.html"><span class="L" lang="en">Connecting your car and the virtual key</span><span class="L" lang="es-MX">Conectar tu auto y la llave virtual</span></a></li>
-<li><a href="screens.html"><span class="L" lang="en">Reading the screens</span><span class="L" lang="es-MX">Cómo leer las pantallas</span></a></li>
-<li><a href="web.html" aria-current="page"><span class="L" lang="en">Faradio in a browser</span><span class="L" lang="es-MX">Faradio en el navegador</span></a></li>
-<li><a href="service.html"><span class="L" lang="en">The optional service, step by step</span><span class="L" lang="es-MX">El servicio opcional, paso a paso</span></a></li>
-<li><a href="charging-history.html"><span class="L" lang="en">Charging history and its labels</span><span class="L" lang="es-MX">Historial de carga y sus etiquetas</span></a></li>
-<li><a href="costs.html"><span class="L" lang="en">Costs and tariffs</span><span class="L" lang="es-MX">Costos y tarifas</span></a></li>
+<li><a href="getting-started.html"><span class="L" lang="en">Set up and sign in</span><span class="L" lang="es-MX">Configura e inicia sesión</span></a></li>
+<li><a href="connect-your-car.html"><span class="L" lang="en">The virtual key</span><span class="L" lang="es-MX">La llave virtual</span></a></li>
+</ul>
+<p><span class="L" lang="en">Every day</span><span class="L" lang="es-MX">Todos los días</span></p>
+<ul>
+<li><a href="overview.html"><span class="L" lang="en">Overview, last drive, month</span><span class="L" lang="es-MX">Resumen, último viaje y mes</span></a></li>
+<li><a href="screens.html"><span class="L" lang="en">Every screen</span><span class="L" lang="es-MX">Todas las pantallas</span></a></li>
+<li><a href="alerts-maintenance.html"><span class="L" lang="en">Alerts and maintenance</span><span class="L" lang="es-MX">Avisos y mantenimiento</span></a></li>
+<li><a href="usage.html"><span class="L" lang="en">Usage counter</span><span class="L" lang="es-MX">Contador de uso</span></a></li>
+</ul>
+<p><span class="L" lang="en">Charging and costs</span><span class="L" lang="es-MX">Carga y costos</span></p>
+<ul>
+<li><a href="charging-history.html"><span class="L" lang="en">Charging history</span><span class="L" lang="es-MX">Historial de carga</span></a></li>
+<li><a href="costs.html"><span class="L" lang="en">Costs, CFE and DAC</span><span class="L" lang="es-MX">Costos, CFE y DAC</span></a></li>
+<li><a href="home-charger.html"><span class="L" lang="en">Home charger</span><span class="L" lang="es-MX">Cargador de casa</span></a></li>
+</ul>
+<p><span class="L" lang="en">Plans and account</span><span class="L" lang="es-MX">Planes y cuenta</span></p>
+<ul>
+<li><a href="plans.html"><span class="L" lang="en">Plans, trial and gifts</span><span class="L" lang="es-MX">Planes, prueba y regalos</span></a></li>
+<li><a href="buy.html"><span class="L" lang="en">Buy a plan</span><span class="L" lang="es-MX">Compra un plan</span></a></li>
+<li><a href="change-plan.html"><span class="L" lang="en">Change plan</span><span class="L" lang="es-MX">Cambia de plan</span></a></li>
+<li><a href="account.html"><span class="L" lang="en">Account code and nickname</span><span class="L" lang="es-MX">Código de cuenta y apodo</span></a></li>
+</ul>
+<p><span class="L" lang="en">In a browser</span><span class="L" lang="es-MX">En el navegador</span></p>
+<ul>
+<li><a href="web.html" aria-current="page"><span class="L" lang="en">Your car in a browser</span><span class="L" lang="es-MX">Tu auto en un navegador</span></a></li>
+<li><a href="service.html"><span class="L" lang="en">SOREDI’s service</span><span class="L" lang="es-MX">El servicio de SOREDI</span></a></li>
+</ul>
+<p><span class="L" lang="en">Your data</span><span class="L" lang="es-MX">Tus datos</span></p>
+<ul>
 <li><a href="privacy-security.html"><span class="L" lang="en">Privacy and security</span><span class="L" lang="es-MX">Privacidad y seguridad</span></a></li>
-<li><a href="export-backup.html"><span class="L" lang="en">Export and backup</span><span class="L" lang="es-MX">Exportar y respaldar</span></a></li>
-<li><a href="plans.html"><span class="L" lang="en">Plans</span><span class="L" lang="es-MX">Planes</span></a></li>
+<li><a href="export-backup.html"><span class="L" lang="en">Export and back up</span><span class="L" lang="es-MX">Exporta y respalda</span></a></li>
+<li><a href="delete-data.html"><span class="L" lang="en">Delete your data</span><span class="L" lang="es-MX">Borra tus datos</span></a></li>
+</ul>
+<p><span class="L" lang="en">When something fails</span><span class="L" lang="es-MX">Cuando algo falla</span></p>
+<ul>
 <li><a href="troubleshooting.html"><span class="L" lang="en">Troubleshooting</span><span class="L" lang="es-MX">Solución de problemas</span></a></li>
-<li><a href="release-notes.html"><span class="L" lang="en">Release notes</span><span class="L" lang="es-MX">Notas de versión</span></a></li>
+</ul>
+<p><span class="L" lang="en">Versions</span><span class="L" lang="es-MX">Versiones</span></p>
+<ul>
 <li><a href="roadmap.html"><span class="L" lang="en">Roadmap</span><span class="L" lang="es-MX">Lo que viene</span></a></li>
+<li><a href="release-notes.html"><span class="L" lang="en">First versions</span><span class="L" lang="es-MX">Primeras versiones</span></a></li>
 </ul>
 </nav>
 </details>
+</div>
 <main id="main" tabindex="-1">
 <article class="L" lang="en">
-<h1>Faradio in a browser</h1>
-<p class="lede"><strong class="testing">In testing</strong> Your car at app.faradio.app, on a computer or a phone. It works today for the people testing Faradio by invitation. The demo is open to everyone.</p>
-<nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#demo">Try the demo</a></li><li><a href="#need">What you need</a></li><li><a href="#sign-in">Create your passkey and sign in</a></li><li><a href="#see">What you see</a></li><li><a href="#approve">Approve a browser to send commands</a></li><li><a href="#commands">What it can and can’t do</a></li><li><a href="#map">The map</a></li><li><a href="#close">Close a browser</a></li></ul></nav>
-
+<h1>Your car in a browser</h1>
+<p class="lede"><strong class="testing">In testing</strong> See your car at app.faradio.app and, if you allow it, send it commands. It works today for the people testing Faradio by invitation.</p>
+<!--frame--><p class="applies">Applies to version 0.47.1. Checked on 30 December 2026.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#demo">Try the demo</a></li><li><a href="#need">What each plan gives you</a></li><li><a href="#sign-in">Turn it on and sign in</a></li><li><a href="#see">What you see</a></li><li><a href="#approve">Approve a browser for commands</a></li><li><a href="#commands">What an approved browser can do</a></li><li><a href="#delicate">Allow delicate commands</a></li><li><a href="#map">The map</a></li><li><a href="#close">Close a browser</a></li></ul></div></details></nav><!--/frame-->
 <h2 id="demo">Try the demo</h2>
-<p>Open <a href="https://app.faradio.app/#/demo">app.faradio.app/#/demo</a>. It has four invented cars with an invented year of trips and charges. There is no account, no real car, and nothing you press leaves the page. The yellow bar always says that the data is a sample.</p>
-
-<h2 id="need">What you need</h2>
-<ul>
-<li>the Mac app, connected to <a href="service.html">SOREDI’s optional service</a></li>
-<li>the Trace, Meter or Station plan, or the Meter trial. <strong class="planned">Planned</strong> Free too, view only: no commands</li>
-<li>a recent browser that supports passkeys</li>
-</ul>
-
-<h2 id="sign-in">Create your passkey and sign in</h2>
-<ol>
-<li>In the Mac app, open <b>Settings &gt; Security</b> and turn on <b>Web access</b>. The step-by-step guide takes you there too.</li>
-<li>Create a passkey. Your Mac keeps it, and your password manager carries it to your other devices.</li>
-<li>Open <a href="https://app.faradio.app/">app.faradio.app</a> in the browser and sign in with that passkey: Touch ID, Face ID or your device’s code.</li>
+<p>Open <a href="https://app.faradio.app/#/demo">app.faradio.app/#/demo</a>. It has four invented cars with an invented year of trips and charges. There is no account and no real car, and nothing you press leaves the page. The yellow bar always says that it is sample data.</p>
+<h2 id="need">What each plan gives you</h2>
+<div class="scroll" role="region" tabindex="0" aria-label="In the browser">
+<table>
+<thead><tr><th scope="col">In the browser</th><th scope="col">Free</th><th scope="col">Trace, Meter, Station</th></tr></thead>
+<tbody>
+<tr><th scope="row">See the car</th><td><span aria-hidden="true" class="yes">✓</span><span class="vh">Yes</span></td><td><span aria-hidden="true" class="yes">✓</span><span class="vh">Yes</span></td></tr>
+<tr><th scope="row">Readings</th><td>About two a day</td><td>Live</td></tr>
+<tr><th scope="row">Where it is</th><td><span aria-hidden="true" class="no">–</span><span class="vh">No</span></td><td>If you allow it</td></tr>
+<tr><th scope="row">Commands</th><td><span aria-hidden="true" class="no">–</span><span class="vh">No</span></td><td>From a browser you approve</td></tr>
+</tbody>
+</table>
+</div>
+<p>On Free, opening the page uses one of the two readings, and Read again uses the other. The page says how many are left. You also need the Mac app connected to <a href="service.html">SOREDI’s service</a>, and a recent browser that accepts passkeys.</p>
+<h2 id="sign-in">Turn it on and sign in</h2>
+<ol class="steps">
+<li>In the Mac app, open <b>Settings &gt; Security</b> and turn on Web access. If you already have passkeys, for example one made to change plan, the page lists them: they will open your cars in a browser. Remove any you don’t recognize.</li>
+<li>Create a passkey if you have none. Your Mac keeps it, and your password manager takes it to your other devices.</li>
+<li>Open <a href="https://app.faradio.app/">app.faradio.app</a> and sign in with it: Touch ID, Face ID or your device’s code.</li>
 </ol>
-<p>There is no Faradio password and you can’t sign up on the web page. If Tesla has just confirmed your password, a new passkey works at once; otherwise it waits 24 hours, so that nobody who borrows your Mac can open a browser right away. You can have up to 10 passkeys and remove any of them in the app.</p>
-
+<figure class="shot"><div class="win"><img src="../img/turn-on-web-en.webp" width="960" height="1156" loading="lazy" decoding="async" alt="Turn on web access: the passkeys that will open your cars, whether browsers show where the car is, and the choice between your Tesla password and a 24-hour wait."></div></figure>
+<p>There is no Faradio password and no sign-up on the web page. If Tesla has just confirmed your password, it all works right away; if not, it waits 24 hours, so that somebody who borrows your Mac can’t open a browser at once. You can have up to 10 passkeys and remove any of them in the app.</p>
 <h2 id="see">What you see</h2>
-<p>Your cars live: battery and range, the charge under way, climate, doors and windows, tire pressure and when each reading was made. A sleeping car shows its last known data and isn’t woken by opening the page.</p>
-<p>The history screens say that they aren’t available here yet. <strong class="planned">Planned</strong> Your recorded history in the browser. Today it is only in the Mac app.</p>
-
-<h2 id="approve">Approve a browser to send commands</h2>
-<p>A browser only looks until you approve it in the Mac app.</p>
-<ol>
+<p>Battery and range, the charge under way, climate, doors and windows, tire pressure and when each reading was made. A sleeping car shows its last known data and isn’t woken by opening the page. If you connected your <a href="home-charger.html">home charger</a>, it is there too.</p>
+<div class="call plan"><svg class="ic" aria-hidden="true"><use href="../icons.svg#clock"/></svg><div><p><strong class="planned">Planned</strong> Your recorded history in the browser. Today it is only in the Mac app; the demo shows it with invented data.</p></div></div>
+<h2 id="approve">Approve a browser for commands</h2>
+<p>From Trace up. A browser only looks until you approve it in the Mac app.</p>
+<ol class="steps">
 <li>On the web page, ask for permission to send commands. It shows a code of 12 characters.</li>
 <li>Open the page’s link on your Mac, or open <b>Settings &gt; Security &gt; Commands from a browser</b> and type the code.</li>
-<li>Check that the browser, the time and the code are the ones you see. If the code isn’t the same, press <b>Deny</b>.</li>
-<li>Press <b>Approve</b> and confirm with Touch ID or your Mac’s password.</li>
+<li>Check that the browser, the time and the code are the ones you see. If the code differs, press Deny.</li>
+<li>Press Approve and confirm with Touch ID or your Mac’s password.</li>
 </ol>
-<p>A request lasts five minutes at most. If nobody answers, it runs out and the browser goes on only looking.</p>
-<p class="note">Never approve a code that someone sends you or reads to you. Approve only a browser that is in front of you.</p>
-
-<h2 id="commands">What it can and can’t do</h2>
-<div class="scroll" role="region" tabindex="0" aria-label="What it can and can’t do">
+<div class="call warn"><svg class="ic" aria-hidden="true"><use href="../icons.svg#warn"/></svg><div><p>Never approve a code that somebody sends or reads to you. Approve only a browser that is in front of you. A request lasts five minutes at most.</p></div></div>
+<h2 id="commands">What an approved browser can do</h2>
+<div class="scroll" role="region" tabindex="0" aria-label="From any approved browser">
 <table>
-<thead><tr><th scope="col">From an approved browser</th><th scope="col">Only in the Mac app</th></tr></thead>
+<thead><tr><th scope="col">From any approved browser</th><th scope="col">Only if you allow delicate commands</th></tr></thead>
 <tbody>
-<tr><th scope="row">Climate on and off, temperature, seat and steering wheel heat</th><td>Unlocking</td></tr>
-<tr><th scope="row">Start and stop charging, charge limit and current</th><td>Trunk and frunk</td></tr>
-<tr><th scope="row">Close the charge port</th><td>Opening the charge port</td></tr>
+<tr><th scope="row">Climate on and off, temperature, seat and steering wheel heat</th><td>Unlock</td></tr>
+<tr><th scope="row">Start and stop charging, limit and current</th><td>Trunk and frunk</td></tr>
+<tr><th scope="row">Close the charge port</th><td>Open the charge port</td></tr>
 <tr><th scope="row">Flash the lights, sound the horn</th><td>Windows</td></tr>
 <tr><th scope="row">Lock, wake the car</th><td>Sentry Mode</td></tr>
 </tbody>
 </table>
 </div>
 <p>Flashing the lights and the climate are confirmed on a real car. <strong class="untested">Not confirmed on a real car</strong> The other commands from a browser.</p>
-<p>The horn, stopping a charge and waking the car ask you to confirm. A command doesn’t wake a sleeping car by itself: wake it first. There is a limit of commands per minute and per day. Model S and Model X made before 2021 can’t receive commands from a browser for now.</p>
-<p><strong class="planned">Planned</strong> Sending some of the commands on the right from an approved browser, with your passkey each time.</p>
-
+<p>The horn, stopping a charge and waking the car ask you to confirm. A command doesn’t wake a sleeping car by itself: wake it first. There is a limit of commands per minute and per day. For now, Model S and Model X made before 2021 can’t receive commands from a browser.</p>
+<h2 id="delicate">Allow delicate commands <strong class="testing">In testing</strong></h2>
+<p>Unlocking and opening from a browser is off until you turn it on. It takes three separate yeses:</p>
+<ol class="steps">
+<li>In <b>Settings &gt; Security &gt; Web access</b>, turn on “Allow unlocking and opening from browsers, confirmed with a passkey each time”. It works right away with your Tesla password, or in 24 hours without it.</li>
+<li>Choose which passkeys may do it, with Allow for Delicate Commands. The others keep working for everything else.</li>
+<li>Each time you unlock or open something, the browser asks for one of those passkeys again.</li>
+</ol>
+<figure class="shot"><div class="win"><img src="../img/delicate-en.webp" width="960" height="882" loading="lazy" decoding="async" alt="Allow unlocking and opening from browsers: what it adds, that each command asks for a passkey, and a warning that whoever has the passkey and an approved browser can open the car."></div></figure>
+<p>The Mac app keeps a list of them in Delicate commands from browsers, and there is a daily limit.</p>
+<div class="call warn"><svg class="ic" aria-hidden="true"><use href="../icons.svg#warn"/></svg><div><p><strong class="untested">Not confirmed on a real car</strong> Don’t count on this to get into your car: carry your key or your phone. Leave it off if you don’t need it.</p></div></div>
 <h2 id="map">The map</h2>
-<p>The map comes from Apple Maps, and showing it tells Apple where your car is. The page asks once in each browser before it shows the map, and you can hide it again.</p>
-<p>To hide the car’s location from every browser, turn off <b>Show where the car is in browsers</b> in <b>Settings &gt; Security</b>. The map appears only if you chose to share where the car is with the service.</p>
-
+<p>The map comes from Apple Maps, and showing it tells Apple where your car is. The page asks once in each browser before it shows it, and you can hide it again.</p>
+<p>To hide the car’s location in every browser, turn off Show where the car is in browsers in <b>Settings &gt; Security</b>. The map appears only if you chose to share where the car is with the service.</p>
 <h2 id="close">Close a browser</h2>
 <ul>
-<li>By itself: after 30 minutes without use, and after 12 hours at most. Its permission to send commands ends with it.</li>
-<li>From the app: <b>Settings &gt; Security &gt; Open browsers</b> lists up to three, each marked <b>Can send commands</b> or <b>Only looking</b>. <b>Stop Commands</b> leaves it only looking at once; <b>Close</b> signs it out.</li>
-<li>All of them: turn off <b>Web access</b>.</li>
+<li><b>By itself</b>: after 30 minutes without use, and after 12 hours at most. Its permission to send commands ends with it.</li>
+<li><b>From the app</b>: <b>Settings &gt; Security &gt; Open browsers</b> lists up to three, and says which can send commands. Stop Commands leaves one only looking; Close ends its session.</li>
+<li><b>All of them</b>: turn off Web access.</li>
 </ul>
-<p>If you lose a phone or a computer, close its browser and remove its passkey in the app.</p>
-<nav class="pn" aria-label="Previous and next guide"><a href="screens.html"><small>Previous</small>Reading the screens</a><a href="service.html"><small>Next</small>The optional service, step by step</a></nav>
+<div class="call warn"><svg class="ic" aria-hidden="true"><use href="../icons.svg#warn"/></svg><div><p>If you lose a phone or a computer, close its browser and remove its passkey in the app.</p></div></div>
+<!--frame--><aside class="ask" aria-label="Help"><div><h2>Quick answers</h2><ul><li><a href="../faq.html#web">Can I see my car in a browser?</a></li><li><a href="../faq.html#web-free">What does the browser do on Free?</a></li><li><a href="../faq.html#web-delicate">Can a browser unlock or open the car?</a></li></ul></div><div><h2>Still have a question?</h2><p>Write to <a href="mailto:support@faradio.app">support@faradio.app</a>. If you have an account, add its code.</p><p>About security: <a href="mailto:security@faradio.app">security@faradio.app</a>. About privacy: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
+<!--frame--><nav class="pn" aria-label="Previous and next guide"><a href="account.html"><small>Previous</small>Account code and nickname</a><a href="service.html"><small>Next</small>SOREDI’s service</a></nav><!--/frame-->
 </article>
-<article class="L" lang="es-MX">
-<h1>Faradio en el navegador</h1>
-<p class="lede"><strong class="testing">En pruebas</strong> Tu auto en app.faradio.app, en una computadora o un teléfono. Hoy funciona para quienes prueban Faradio por invitación. La demostración está abierta a cualquiera.</p>
-<nav class="toc" aria-label="En esta página"><p>En esta página</p><ul><li><a href="#demo">Prueba la demostración</a></li><li><a href="#need">Lo que necesitas</a></li><li><a href="#sign-in">Crea tu llave de acceso y entra</a></li><li><a href="#see">Lo que ves</a></li><li><a href="#approve">Aprueba un navegador para enviar comandos</a></li><li><a href="#commands">Lo que puede y lo que no</a></li><li><a href="#map">El mapa</a></li><li><a href="#close">Cierra un navegador</a></li></ul></nav>
 
+<article class="L" lang="es-MX">
+<h1>Tu auto en un navegador</h1>
+<p class="lede"><strong class="testing">En pruebas</strong> Ve tu auto en app.faradio.app y, si lo permites, mándale comandos. Hoy funciona para quienes prueban Faradio por invitación.</p>
+<!--frame--><p class="applies">Vale para la versión 0.47.1. Revisado el 30 de diciembre de 2026.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#demo">Prueba la demostración</a></li><li><a href="#need">Lo que te da cada plan</a></li><li><a href="#sign-in">Actívalo y entra</a></li><li><a href="#see">Lo que ves</a></li><li><a href="#approve">Aprueba un navegador para enviar comandos</a></li><li><a href="#commands">Lo que puede un navegador aprobado</a></li><li><a href="#delicate">Permite los comandos delicados</a></li><li><a href="#map">El mapa</a></li><li><a href="#close">Cierra un navegador</a></li></ul></div></details></nav><!--/frame-->
 <h2 id="es-demo">Prueba la demostración</h2>
 <p>Abre <a href="https://app.faradio.app/#/demo">app.faradio.app/#/demo</a>. Tiene cuatro autos inventados con un año inventado de viajes y cargas. No hay cuenta ni auto real, y nada de lo que oprimas sale de la página. La barra amarilla siempre dice que los datos son de ejemplo.</p>
-
-<h2 id="es-need">Lo que necesitas</h2>
-<ul>
-<li>la app para Mac, conectada al <a href="service.html">servicio opcional de SOREDI</a></li>
-<li>el plan Trace, Meter o Station, o la prueba de Meter. <strong class="planned">Planeado</strong> También Free, solo para ver: sin comandos</li>
-<li>un navegador reciente que acepte llaves de acceso</li>
-</ul>
-
-<h2 id="es-sign-in">Crea tu llave de acceso y entra</h2>
-<ol>
-<li>En la app para Mac, abre <b>Ajustes &gt; Seguridad</b> y activa <b>Acceso web</b>. La guía paso a paso también te lleva ahí.</li>
-<li>Crea una llave de acceso. Tu Mac la guarda, y tu administrador de contraseñas la lleva a tus otros dispositivos.</li>
-<li>Abre <a href="https://app.faradio.app/">app.faradio.app</a> en el navegador y entra con esa llave: Touch ID, Face ID o el código de tu dispositivo.</li>
+<h2 id="es-need">Lo que te da cada plan</h2>
+<div class="scroll" role="region" tabindex="0" aria-label="En el navegador">
+<table>
+<thead><tr><th scope="col">En el navegador</th><th scope="col">Free</th><th scope="col">Trace, Meter, Station</th></tr></thead>
+<tbody>
+<tr><th scope="row">Ver el auto</th><td><span aria-hidden="true" class="yes">✓</span><span class="vh">Sí</span></td><td><span aria-hidden="true" class="yes">✓</span><span class="vh">Sí</span></td></tr>
+<tr><th scope="row">Lecturas</th><td>Unas dos al día</td><td>En vivo</td></tr>
+<tr><th scope="row">Dónde está</th><td><span aria-hidden="true" class="no">–</span><span class="vh">No</span></td><td>Si lo permites</td></tr>
+<tr><th scope="row">Comandos</th><td><span aria-hidden="true" class="no">–</span><span class="vh">No</span></td><td>Desde un navegador que apruebes</td></tr>
+</tbody>
+</table>
+</div>
+<p>Con Free, abrir la página usa una de las dos lecturas, y Leer de nuevo usa la otra. La página dice cuántas quedan. También necesitas la app para Mac conectada al <a href="service.html">servicio de SOREDI</a>, y un navegador reciente que acepte llaves de acceso.</p>
+<h2 id="es-sign-in">Actívalo y entra</h2>
+<ol class="steps">
+<li>En la app para Mac, abre <b>Ajustes &gt; Seguridad</b> y activa Acceso web. Si ya tienes llaves de acceso, por ejemplo una que creaste para cambiar de plan, la página las enlista: van a abrir tus autos en un navegador. Quita las que no reconozcas.</li>
+<li>Crea una llave de acceso si no tienes. Tu Mac la guarda, y tu administrador de contraseñas la lleva a tus otros dispositivos.</li>
+<li>Abre <a href="https://app.faradio.app/">app.faradio.app</a> y entra con ella: Touch ID, Face ID o el código de tu dispositivo.</li>
 </ol>
-<p>No hay contraseña de Faradio y no puedes registrarte en la página web. Si Tesla acaba de confirmar tu contraseña, una llave nueva sirve de inmediato; si no, espera 24 horas, para que nadie que tome tu Mac prestada pueda abrir un navegador al momento. Puedes tener hasta 10 llaves de acceso y quitar cualquiera en la app.</p>
-
+<figure class="shot"><div class="win"><img src="../img/turn-on-web-es.webp" width="960" height="1156" loading="lazy" decoding="async" alt="Activar el acceso web: las llaves que abrirán tus autos, si los navegadores muestran dónde está el auto, y la opción entre tu contraseña de Tesla y esperar 24 horas."></div></figure>
+<p>No hay contraseña de Faradio y no puedes registrarte en la página web. Si Tesla acaba de confirmar tu contraseña, todo sirve de inmediato; si no, espera 24 horas, para que nadie que tome tu Mac prestada pueda abrir un navegador al momento. Puedes tener hasta 10 llaves de acceso y quitar cualquiera en la app.</p>
 <h2 id="es-see">Lo que ves</h2>
-<p>Tus autos en vivo: batería y autonomía, la carga en curso, clima, puertas y ventanas, presión de las llantas y de cuándo es cada lectura. Un auto dormido muestra sus últimos datos conocidos y no se despierta por abrir la página.</p>
-<p>Las pantallas de historial dicen que aquí todavía no están disponibles. <strong class="planned">Planeado</strong> Tu historial grabado en el navegador. Hoy está solo en la app para Mac.</p>
-
+<p>Batería y autonomía, la carga en curso, clima, puertas y ventanas, presión de las llantas y de cuándo es cada lectura. Un auto dormido muestra sus últimos datos conocidos y no se despierta por abrir la página. Si conectaste tu <a href="home-charger.html">cargador de casa</a>, también está ahí.</p>
+<div class="call plan"><svg class="ic" aria-hidden="true"><use href="../icons.svg#clock"/></svg><div><p><strong class="planned">Planeado</strong> Tu historial grabado en el navegador. Hoy está solo en la app para Mac; la demostración lo enseña con datos inventados.</p></div></div>
 <h2 id="es-approve">Aprueba un navegador para enviar comandos</h2>
-<p>Un navegador solo mira hasta que lo apruebas en la app para Mac.</p>
-<ol>
+<p>Desde Trace. Un navegador solo mira hasta que lo apruebas en la app para Mac.</p>
+<ol class="steps">
 <li>En la página web, pide permiso para enviar comandos. Te muestra un código de 12 caracteres.</li>
 <li>Abre el enlace de la página en tu Mac, o abre <b>Ajustes &gt; Seguridad &gt; Comandos desde un navegador</b> y escribe el código.</li>
-<li>Revisa que el navegador, la hora y el código sean los que ves. Si el código no es igual, oprime <b>Rechazar</b>.</li>
-<li>Oprime <b>Aprobar</b> y confirma con Touch ID o la contraseña de tu Mac.</li>
+<li>Revisa que el navegador, la hora y el código sean los que ves. Si el código no es igual, oprime Rechazar.</li>
+<li>Oprime Aprobar y confirma con Touch ID o la contraseña de tu Mac.</li>
 </ol>
-<p>Una solicitud dura cinco minutos como máximo. Si nadie contesta, se vence y el navegador sigue solo mirando.</p>
-<p class="note">Nunca apruebes un código que alguien te mande o te dicte. Aprueba solo un navegador que tengas enfrente.</p>
-
-<h2 id="es-commands">Lo que puede y lo que no</h2>
-<div class="scroll" role="region" tabindex="0" aria-label="Lo que puede y lo que no">
+<div class="call warn"><svg class="ic" aria-hidden="true"><use href="../icons.svg#warn"/></svg><div><p>Nunca apruebes un código que alguien te mande o te dicte. Aprueba solo un navegador que tengas enfrente. Una solicitud dura cinco minutos como máximo.</p></div></div>
+<h2 id="es-commands">Lo que puede un navegador aprobado</h2>
+<div class="scroll" role="region" tabindex="0" aria-label="Desde cualquier navegador aprobado">
 <table>
-<thead><tr><th scope="col">Desde un navegador aprobado</th><th scope="col">Solo en la app para Mac</th></tr></thead>
+<thead><tr><th scope="col">Desde cualquier navegador aprobado</th><th scope="col">Solo si permites los comandos delicados</th></tr></thead>
 <tbody>
 <tr><th scope="row">Encender y apagar el clima, temperatura, calor de asientos y volante</th><td>Abrir los seguros</td></tr>
 <tr><th scope="row">Iniciar y detener la carga, límite y corriente</th><td>Cajuela y frunk</td></tr>
@@ -179,20 +223,28 @@
 </div>
 <p>Destellar las luces y el clima están confirmados en un auto real. <strong class="untested">Sin confirmar en un auto real</strong> Los demás comandos desde un navegador.</p>
 <p>El claxon, detener una carga y despertar el auto piden confirmación. Un comando no despierta por sí solo a un auto dormido: despiértalo primero. Hay un límite de comandos por minuto y por día. Los Model S y Model X anteriores a 2021 por ahora no pueden recibir comandos desde un navegador.</p>
-<p><strong class="planned">Planeado</strong> Enviar algunos de los comandos de la derecha desde un navegador aprobado, con tu llave de acceso cada vez.</p>
-
+<h2 id="es-delicate">Permite los comandos delicados <strong class="testing">En pruebas</strong></h2>
+<p>Abrir el auto desde un navegador está apagado hasta que lo actives. Hacen falta tres permisos distintos:</p>
+<ol class="steps">
+<li>En <b>Ajustes &gt; Seguridad &gt; Acceso web</b>, activa que se pueda abrir desde navegadores, confirmando con una llave de acceso cada vez. Funciona de inmediato con tu contraseña de Tesla, o en 24 horas sin ella.</li>
+<li>Elige qué llaves de acceso pueden hacerlo, con Permitir comandos delicados. Las demás siguen sirviendo para lo demás.</li>
+<li>Cada vez que abres algo, el navegador vuelve a pedir una de esas llaves.</li>
+</ol>
+<figure class="shot"><div class="win"><img src="../img/delicate-es.webp" width="966" height="914" loading="lazy" decoding="async" alt="Permitir abrir desde navegadores: lo que agrega, que cada comando pide una llave de acceso, y la advertencia de que quien tenga la llave y un navegador aprobado puede abrir el auto."></div></figure>
+<p>La app para Mac guarda una lista de ellos en Comandos delicados desde navegadores, y hay un límite diario.</p>
+<div class="call warn"><svg class="ic" aria-hidden="true"><use href="../icons.svg#warn"/></svg><div><p><strong class="untested">Sin confirmar en un auto real</strong> No dependas de esto para entrar a tu auto: lleva tu llave o tu teléfono. Déjalo apagado si no lo necesitas.</p></div></div>
 <h2 id="es-map">El mapa</h2>
 <p>El mapa viene de Apple Maps, y mostrarlo le dice a Apple dónde está tu auto. La página pregunta una vez en cada navegador antes de mostrarlo, y puedes volver a ocultarlo.</p>
-<p>Para ocultar la ubicación del auto en todos los navegadores, apaga <b>Mostrar dónde está el auto en los navegadores</b> en <b>Ajustes &gt; Seguridad</b>. El mapa aparece solo si elegiste compartir con el servicio dónde está el auto.</p>
-
+<p>Para ocultar la ubicación del auto en todos los navegadores, apaga Mostrar dónde está el auto en los navegadores en <b>Ajustes &gt; Seguridad</b>. El mapa aparece solo si elegiste compartir con el servicio dónde está el auto.</p>
 <h2 id="es-close">Cierra un navegador</h2>
 <ul>
-<li>Por sí solo: tras 30 minutos sin uso, y a las 12 horas como máximo. Su permiso para enviar comandos termina con él.</li>
-<li>Desde la app: <b>Ajustes &gt; Seguridad &gt; Navegadores abiertos</b> muestra hasta tres, y cada uno dice <b>Puede enviar comandos</b> o <b>Solo para ver</b>. <b>Detener comandos</b> lo deja solo mirando al momento; <b>Cerrar</b> termina su sesión.</li>
-<li>Todos: apaga <b>Acceso web</b>.</li>
+<li><b>Por sí solo</b>: tras 30 minutos sin uso, y a las 12 horas como máximo. Su permiso para enviar comandos termina con él.</li>
+<li><b>Desde la app</b>: <b>Ajustes &gt; Seguridad &gt; Navegadores abiertos</b> muestra hasta tres, y dice cuáles pueden enviar comandos. Detener comandos deja a uno solo mirando; Cerrar termina su sesión.</li>
+<li><b>Todos</b>: apaga Acceso web.</li>
 </ul>
-<p>Si pierdes un teléfono o una computadora, cierra su navegador y quita su llave de acceso en la app.</p>
-<nav class="pn" aria-label="Guía anterior y siguiente"><a href="screens.html"><small>Anterior</small>Cómo leer las pantallas</a><a href="service.html"><small>Siguiente</small>El servicio opcional, paso a paso</a></nav>
+<div class="call warn"><svg class="ic" aria-hidden="true"><use href="../icons.svg#warn"/></svg><div><p>Si pierdes un teléfono o una computadora, cierra su navegador y quita su llave de acceso en la app.</p></div></div>
+<!--frame--><aside class="ask" aria-label="Ayuda"><div><h2>Respuestas rápidas</h2><ul><li><a href="../faq.html#web">¿Puedo ver mi auto en un navegador?</a></li><li><a href="../faq.html#web-free">¿Qué hace el navegador con Free?</a></li><li><a href="../faq.html#web-delicate">¿Un navegador puede abrir el auto?</a></li></ul></div><div><h2>¿Todavía tienes una pregunta?</h2><p>Escribe a <a href="mailto:support@faradio.app">support@faradio.app</a>. Si tienes una cuenta, agrega su código.</p><p>Sobre seguridad: <a href="mailto:security@faradio.app">security@faradio.app</a>. Sobre privacidad: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
+<!--frame--><nav class="pn" aria-label="Guía anterior y siguiente"><a href="account.html"><small>Anterior</small>Código de cuenta y apodo</a><a href="service.html"><small>Siguiente</small>El servicio de SOREDI</a></nav><!--/frame-->
 </article>
 </main>
 </div>

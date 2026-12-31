@@ -3,35 +3,108 @@
 .doc h2{font-size:1.65rem;margin-top:3rem}
 .doc h3{font-size:1.125rem;margin-top:1.75rem;text-wrap:pretty}
 .doc main{min-width:0;outline:0;padding:clamp(1.5rem,3.5vw,2.75rem) clamp(1.25rem,4vw,3.5rem) 4rem}
-.doc main>article{max-width:46rem}
+.doc main>article{position:relative;max-width:46rem} .doc main>article:has(.band){max-width:none}
+/* Guides: contents on the right when there is room, a folded list above the text when there isn't */
+.guide main>article{max-width:62rem} .guide main>article:has(.toc){padding-right:16rem}
+.toc{position:absolute;right:0;top:0;bottom:0;width:13rem} .toc details{position:sticky;top:calc(var(--bar) + 1.5rem);max-height:calc(100vh - var(--bar) - 3rem);overflow-y:auto;padding:4px 0} .toc summary{list-style:none;pointer-events:none} .toc summary::-webkit-details-marker{display:none} .toc ul{margin-top:.5rem}
 .doc .lede{margin-top:.9rem;font-size:1.125rem}
 .solo{max-width:53rem;margin-inline:auto}
 
 article>p,article>ul,article>ol,.a>p{max-width:42rem;margin-top:.9rem}
-article>ul:not(.cards),article>ol{padding-left:1.35rem}
-article>ul:not(.cards){list-style:disc} article>ol{list-style:decimal}
-article>ul:not(.cards) li,article>ol li{margin-top:.45rem;padding-left:.2rem}
+article>ul,article>ol{padding-left:1.35rem}
+article>ul{list-style:disc} article>ol{list-style:decimal}
+article>ul li,article>ol li{margin-top:.45rem;padding-left:.2rem}
 article li::marker{color:var(--ink2)}
 code{font:.9em/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--tile);padding:.1em .35em;border-radius:5px;overflow-wrap:anywhere}
 /* The app's notice bar */
 .note{padding:.8rem 1rem;background:var(--card);border:1px solid var(--line);border-radius:var(--r-tile)}
 
-/* Guide list, as the app's sidebar */
-.guides{position:sticky;top:var(--bar);height:calc(100vh - var(--bar));height:calc(100dvh - var(--bar));overflow-y:auto;padding:1.1rem .75rem;background:var(--sidebar);border-right:1px solid var(--line);font-size:.9375rem;line-height:1.3}
+/* Left column of the FAQ and the guides, as the app's sidebar: it stays, and scrolls on its own */
+.aside{position:sticky;z-index:5;top:var(--bar);height:calc(100vh - var(--bar));height:calc(100dvh - var(--bar));background:var(--sidebar);border-right:1px solid var(--line)}
+.aside .side{position:static;height:100%;border:0}
+.aside.docs{display:flex;flex-direction:column}
+.guides{flex:1;min-height:0;overflow-y:auto;padding:.4rem .75rem 1.1rem;font-size:.9375rem;line-height:1.3}
 .guides summary{display:none}
-.guides a{display:flex;align-items:center;min-height:2.25rem;padding:.35rem .65rem;border-radius:var(--r-button);color:var(--ink);text-decoration:none}
+.guides p{margin:1rem .65rem .2rem;color:var(--ink2);font-size:.8125rem;font-weight:600}
+.guides a{display:flex;align-items:center;min-height:2.1rem;padding:.3rem .65rem;border-radius:var(--r-button);color:var(--ink);text-decoration:none}
 .guides a:hover{background:var(--tile)}
 .guides [aria-current]{background:var(--selection);color:var(--brand);font-weight:600}
 
-.toc{margin-top:1.75rem;padding:.9rem 1.1rem;background:var(--card);border:1px solid var(--line);border-radius:var(--r-card);font-size:.9688rem}
-.toc p{font-weight:600} .toc ul{columns:2;column-gap:2rem;margin-top:.3rem}
-.toc li{break-inside:avoid;padding:.2rem 0}
+/* The road: where you are on a page. Solid is what exists, dashed is what is planned, and the dot is "now", as in the app */
+.road{position:relative}
+.road li{position:relative;padding-left:1.25rem}
+.road li::before{content:"";position:absolute;left:.35rem;top:0;bottom:0;border-left:2px solid var(--switch-off);opacity:.55}
+.road li.dashed::before{border-left-style:dashed;opacity:.9}
+.road li:first-child::before{top:50%} .road li:last-child::before{bottom:50%}
+.now{position:absolute;z-index:1;left:calc(.35rem - 5px);top:-6px;width:12px;height:12px;border-radius:50%;background:var(--brand-fill);box-shadow:0 0 0 3px var(--page);opacity:0}
+.aside .now{box-shadow:0 0 0 3px var(--sidebar)}
+.now.on{opacity:1}
+.topics a{padding-inline:.5rem}
+.topics .ic{width:1.2rem;height:1.2rem;color:var(--ink2)}
 
-.cards{max-width:none;background:var(--card);border:1px solid var(--line);border-radius:var(--r-card)}
-.cards li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:.1rem 1.5rem;padding:.75rem 1.1rem}
-.cards li+li{border-top:1px solid var(--line)}
-.cards a{font-weight:600} .cards span{color:var(--ink2)}
+.toc summary{font-weight:600;font-size:.875rem;color:var(--ink2)}
+.toc a{display:block;padding:.28rem 0;color:var(--ink2);font-size:.9rem;line-height:1.35;text-decoration:none}
+.toc a:hover{color:var(--ink);text-decoration:underline} .toc a[aria-current]{color:var(--ink);font-weight:600}
+.applies{color:var(--ink2);font-size:.875rem}
 
+/* Search, the same in the FAQ and the guides */
+.find{position:relative;margin-top:1.75rem;max-width:42rem} .find label{display:block;font-weight:600}
+.field{position:relative;margin-top:.4rem} .find label.vh+.field{margin-top:0}
+.field .ic{position:absolute;left:.85rem;top:50%;width:1.2rem;height:1.2rem;transform:translateY(-50%);color:var(--ink2);pointer-events:none}
+.field input{width:100%;height:3.25rem;padding:0 2.75rem;font:inherit;font-size:1.125rem;color:inherit;background:var(--card);border:1px solid var(--ink2);border-radius:var(--r-card)}
+.field input::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
+.field kbd{position:absolute;right:.8rem;top:50%;transform:translateY(-50%);padding:.05rem .5rem;border:1px solid var(--line);border-radius:5px;color:var(--ink2);font:500 .8125rem/1.5 var(--text);pointer-events:none}
+.field input:focus~kbd{display:none}
+.find>p{min-height:1.6em;margin-top:.4rem;color:var(--ink2);font-size:.9375rem}
+.hits{margin-top:.25rem;background:var(--card);border:1px solid var(--line);border-radius:var(--r-card);overflow:hidden}
+.hits p{padding:.7rem 1.1rem .1rem;color:var(--ink2);font-size:.875rem;font-weight:600}
+.hits a{display:block;padding:.6rem 1.1rem;color:var(--ink);text-decoration:none} .hits li+li{border-top:1px solid var(--line)}
+.hits b{display:block;font-weight:600} .hits small{display:block;color:var(--ink2);font-size:.875rem;line-height:1.4}
+.hits mark{background:none;color:var(--brand);font-weight:600}
+.hits a:focus-visible{outline-offset:-3px}
+.find.small{margin:.85rem .75rem .25rem} .small input{height:2.25rem;font-size:.9375rem;padding-left:2.3rem;border-color:var(--line);border-radius:var(--r-tile)} .small .field .ic{left:.65rem;width:1.05rem;height:1.05rem}
+.small>p{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.small .hits{position:absolute;left:0;top:calc(100% + .35rem);width:min(27rem,calc(100vw - 2rem));max-height:70vh;overflow-y:auto;box-shadow:0 24px 60px -20px rgb(0 0 0/.6)}
+
+/* Top of the FAQ and of the guides' first page: the sky and the road of Overview */
+.band{margin:calc(-1*clamp(1.5rem,3.5vw,2.75rem)) calc(-1*clamp(1.25rem,4vw,3.5rem)) 2.5rem;padding:clamp(1.75rem,4vw,3.25rem) clamp(1.25rem,4vw,3.5rem) 9rem;border-bottom:1px solid var(--line);
+  background:url(road.svg) center bottom/100% 8.5rem no-repeat,linear-gradient(var(--sky),var(--sky-end))}
+.band .lede{color:var(--ink)} .doc .band h1{font-size:clamp(2.4rem,5vw,3.75rem)}
+.band .find>p{color:var(--ink)}
+/* While searching, the results take the place of the road */
+.band:has(.hits:not([hidden])){padding-bottom:1.75rem;background:linear-gradient(var(--sky),var(--sky-end))}
+
+/* Callouts: the icon says which kind, so colour isn't alone */
+.call{display:flex;gap:.8rem;max-width:42rem;margin-top:1.2rem;padding:.85rem 1.1rem;background:var(--card);border:1px solid var(--line);border-radius:var(--r-tile)}
+.call p+p{margin-top:.5rem} .call .ic{margin-top:.1rem;color:var(--ink2)}
+.call.warn{border-color:var(--caution)} .call.warn .ic{color:var(--caution)}
+.call.plan{border-style:dashed;border-color:var(--ink2)} .call.plan .ic{color:var(--brand)}
+.steps{counter-reset:s} article>ol.steps,.a ol.steps{list-style:none;padding-left:0}
+article>ol.steps>li,.a ol.steps>li{position:relative;counter-increment:s;margin-top:.9rem;padding-left:2.6rem}
+.steps>li::before{content:counter(s);position:absolute;left:0;top:-.05em;width:1.75rem;height:1.75rem;border:1px solid var(--brand-edge);border-radius:50%;color:var(--brand);font:700 1rem/1.65rem var(--din);text-align:center}
+.shot{max-width:42rem;margin-top:1.5rem} .shot .win{box-shadow:none} .shot figcaption{margin-top:.5rem;color:var(--ink2);font-size:.9375rem}
+.shot img[width="960"],.shot img[width="962"],.shot img[width="964"],.shot img[width="966"]{max-width:30rem} .shot:has(img[width="960"],img[width="962"],img[width="964"],img[width="966"]){max-width:30rem}
+
+/* When a change of plan starts: the same stretch of road, twice */
+.when{max-width:42rem;margin-top:1.2rem}
+.when-ends{display:grid;grid-template-columns:62% 1fr;color:var(--ink2);font-size:.875rem}
+.when-row{padding-top:.6rem} .when-row+.when-row{margin-top:.9rem} .when-row p{margin-top:.55rem;font-size:.9688rem}
+.when-row i{position:relative;display:block;height:6px;border-radius:3px;background:var(--brand-fill)}
+.when-row.down i{background:linear-gradient(90deg,var(--switch-off) 62%,var(--brand-fill) 62%)}
+.when-row i::before{content:"";position:absolute;top:-5px;left:0;width:16px;height:16px;border-radius:50%;background:var(--brand-fill);border:3px solid var(--card)}
+.when-row.down i::before{left:62%;margin-left:-8px}
+
+.ask{max-width:64rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(17rem,100%),1fr));gap:1.5rem 2.5rem;margin-top:4rem;padding-top:1.5rem;border-top:1px solid var(--line)}
+.doc .ask h2{margin:0;font-size:1.35rem} .ask p{margin-top:.5rem} .ask ul{margin-top:.35rem} .ask li a{display:block;padding:.3rem 0}
+
+/* Landing of the guides */
+.tasks{columns:2;column-gap:3rem;max-width:64rem} .tasks section{break-inside:avoid;padding-bottom:2.5rem}
+.doc .tasks h2{display:flex;align-items:center;gap:.6rem;margin:0;font-size:1.45rem} .tasks .ic{color:var(--brand)}
+.tasks li{padding:.7rem 0;border-top:1px solid var(--line)} .tasks ul{margin-top:.8rem}
+.tasks a{font-weight:600} .tasks p{color:var(--ink2);font-size:.9688rem}
+article>ul.legend{padding:0;list-style:none} article>ul.legend li{padding:0;margin-top:.7rem}
+
+.yes{color:var(--charging);font-weight:700}
 .scroll{position:relative;overflow-x:auto;margin-top:1.2rem;background:var(--card);border:1px solid var(--line);border-radius:var(--r-card)}
 table{border-collapse:collapse;width:100%;font-size:.9688rem;line-height:1.4;font-variant-numeric:tabular-nums}
 th,td{text-align:left;vertical-align:top;padding:.6rem 1.1rem;border-bottom:1px solid var(--line)}
@@ -50,22 +123,27 @@ thead th,thead td{color:var(--ink2);font-size:.875rem} th{font-weight:600}
 .pn a{font-weight:600;text-decoration:none} .pn a:hover{text-decoration:underline} .pn a+a,.pn span+a{text-align:right} .pn small{display:block;color:var(--ink2);font-weight:400}
 
 /* FAQ */
-.find{margin-top:1.75rem} .find label{display:block;font-weight:600}
-.find input{width:100%;height:2.75rem;margin-top:.4rem;padding:0 .9rem;font:inherit;color:inherit;background:var(--card);border:1px solid var(--ink2);border-radius:var(--r-tile)}
-.find p{min-height:1.6em;margin-top:.4rem;color:var(--ink2);font-size:.9375rem}
-.group{margin-top:2.5rem} .group h2{margin:0 0 .75rem} .js .group:first-of-type{margin-top:1rem}
-.group details{padding-inline:1.1rem;background:var(--card);border:1px solid var(--line);border-top-width:0}
-.group h2+details{border-top-width:1px;border-radius:var(--r-card) var(--r-card) 0 0} .group details:last-child{border-radius:0 0 var(--r-card) var(--r-card)}
-.group summary{display:flex;gap:1rem;justify-content:space-between;align-items:center;padding:.7rem 0;min-height:2.75rem;cursor:pointer;list-style:none}
+.short{margin-top:1.5rem;max-width:64rem}
+.doc .short h2{margin:0;font-size:1.45rem}
+.short ul{margin-top:.8rem} .short li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:.2rem 2rem;padding:.85rem 0;border-top:1px solid var(--line)}
+.short h3{margin:0;font:700 1.2rem/1.3 var(--din)} .short p{color:var(--ink2)}
+.group{margin-top:3.25rem;max-width:64rem} .doc .group h2{display:flex;align-items:center;gap:.65rem;margin:0 0 .85rem} .group h2 .ic{color:var(--brand);width:1.6rem;height:1.6rem}
+.group details{border-top:1px solid var(--line)} .group details:last-of-type{border-bottom:1px solid var(--line)}
+.group summary{display:flex;flex-wrap:wrap;gap:.2rem .8rem;align-items:center;padding:.75rem 2rem .75rem 0;min-height:2.75rem;position:relative;cursor:pointer;list-style:none}
 .group summary::-webkit-details-marker{display:none}
 .group summary h3{margin:0;font:600 1.0625rem/1.4 var(--text)}
-.group summary::after{content:"";flex:none;width:.5rem;height:.5rem;margin-right:.35rem;border:solid var(--ink2);border-width:0 2px 2px 0;transform:rotate(45deg)}
-.group [open]>summary::after{transform:rotate(-135deg)}
-.a{padding-bottom:1.1rem} .a>p:first-child{margin-top:0}
-.perma{font-size:.875rem;margin-top:.7rem!important} .perma a{color:var(--ink2)}
+.group summary::after{content:"";position:absolute;right:.5rem;top:50%;width:.5rem;height:.5rem;margin-top:-.4rem;border:solid var(--ink2);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.group [open]>summary::after{transform:rotate(-135deg);margin-top:-.15rem}
+.group [open]>summary h3{color:var(--brand)}
+.a{padding-bottom:1.5rem} .a p,.a ul,.a ol{max-width:42rem;margin-top:.8rem} .a>p:first-child,.a>div>p:first-child,.a>ul:first-child,.a>div>ul:first-child{margin-top:.1rem}
+.a ul{list-style:disc;padding-left:1.35rem} .a li{margin-top:.4rem} .a .call{margin-top:1rem} .a .call p{margin-top:0} .a .when p{margin-top:0} .a .when-row p{margin-top:.55rem}
+.a.pic{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,25rem);gap:2.5rem;align-items:start} .a .shot{margin-top:.3rem}
+.a.pic:has(img[src*="last-drive"],img[src*="charger"]){grid-template-columns:minmax(0,1fr)} .a.pic:has(img[src*="charger"]) .shot{max-width:34rem}
+.perma{font-size:.875rem} .perma a{color:var(--ink2)}
 .doc [hidden]{display:none}
 
-@media (hover:hover){.cards li:hover,.group summary:hover,.guides summary:hover{background:var(--tile)} .group details:hover>summary h3{color:var(--brand)} .find input:hover{border-color:var(--brand)}}
+@media (hover:hover){.group summary:hover h3{color:var(--brand)} .guides summary:hover,.hits a:hover{background:var(--tile)} .field input:hover{border-color:var(--brand)}}
+@media (prefers-reduced-motion:no-preference){.now{transition:transform .28s ease-out,opacity .2s} .group summary::after{transition:transform .18s}}
 /* Support Faradio */
 .paypal-note{color:var(--ink2);font-size:.9375rem}
 
@@ -73,25 +151,38 @@ thead th,thead td{color:var(--ink2);font-size:.875rem} th{font-weight:600}
 .ver{margin-top:1rem;padding:1.15rem 1.25rem} .ver h2{margin:0;font-size:1.5rem} .ver time{display:block;color:var(--ink2);font-size:.9375rem}
 .ver ul{list-style:disc;padding-left:1.2rem;margin-top:.6rem} .ver li{margin-top:.4rem} .ver li::marker{color:var(--ink2)}
 
+@media (max-width:80rem){
+  .guide main>article:has(.toc){padding-right:0;max-width:46rem}
+  .toc{position:static;width:auto;max-width:42rem;margin-top:1.25rem;padding:0 1.1rem;background:var(--card);border:1px solid var(--line);border-radius:var(--r-tile)}
+  .toc details{position:static;max-height:none;padding:0;overflow:visible} .toc summary{display:list-item;list-style:disclosure-closed inside;pointer-events:auto;min-height:2.75rem;padding:.65rem 0;cursor:pointer;font-size:1rem;color:var(--ink)} .toc [open] summary{list-style-type:disclosure-open} .toc summary::-webkit-details-marker{display:inline}
+  .toc ul{margin:0 0 .75rem} .toc .now{display:none} .toc a{display:flex;align-items:center;min-height:2.75rem;padding:0;font-size:1rem}
+}
 @media (max-width:59.99rem){
-  .guides{position:static;height:auto;padding:0 1.25rem;border-right:0;border-bottom:1px solid var(--line)}
-  .guides summary{display:list-item;min-height:2.75rem;padding:.65rem 0;font-weight:600;cursor:pointer}
+  .aside{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line)}
+  /* The topics become a strip that stays below the toolbar, as on the home page */
+  .aside:has(.topics){position:sticky;z-index:9}
+  .aside .side.topics{height:auto;overflow-x:auto;padding:.4rem .75rem;scrollbar-width:none}
+  .topics ul{display:flex;gap:.25rem} .topics .now,.topics li::before{display:none} .topics li{flex:none;padding:0} .topics a{min-height:2.75rem;gap:.45rem}
+  .guides{padding:0 1.25rem;overflow:visible} .guides summary{display:list-item;min-height:2.75rem;padding:.65rem 0;font-weight:600;cursor:pointer}
   .guides nav{padding-bottom:.75rem} .guides a{min-height:2.75rem}
-  .doc [id]{scroll-margin-top:calc(var(--bar) + 1.25rem)}
-  .toc li{padding:0} .toc a,.cards a,.perma a,.a>p>a:only-child{display:flex;align-items:center;min-height:2.75rem} .perma a{display:inline-flex;min-width:2.75rem}
+  .find.small{margin:.75rem 1.25rem 0} .small input{height:2.75rem}
+  .doc [id]{scroll-margin-top:calc(var(--bar) + 1.25rem)} .doc:not(.guide) [id]{scroll-margin-top:calc(var(--bar) + 4.75rem)}
+  .go a,.tasks a,.perma a,.ask li a,.a>p>a:only-child,.a>div>p>a:only-child{display:inline-flex;align-items:center;min-height:2.75rem} .ask li a{display:flex}
   .pn a{min-height:2.75rem}
+  .tasks{column-gap:2rem} .a.pic{grid-template-columns:minmax(0,1fr)} .a .shot{max-width:30rem}
 }
 @media (max-width:40rem){
-  .doc main,.guides{padding-inline:1rem}
+  .doc main{padding-inline:1rem} .band{margin-inline:-1rem;padding-inline:1rem;background-size:44rem 8.5rem,auto;background-position:78% bottom,0 0} .guides{padding-inline:1rem} .find.small{margin-inline:1rem}
   .log li{grid-template-columns:3rem 1fr} .amt{grid-column:2;text-align:left}
-  .toc ul{columns:1} .cards li{grid-template-columns:1fr}
-  .doc h2{font-size:1.45rem;margin-top:2.5rem} .doc .group h2,.doc .ver h2{margin-top:0}
+  .tasks{columns:1} .short li{grid-template-columns:minmax(0,1fr)}
+  .doc h2{font-size:1.45rem;margin-top:2.5rem} .doc .group h2,.doc .ver h2,.doc .short h2{margin-top:0} .group{margin-top:2.5rem}
+  .field kbd{display:none} .field input{padding-right:.9rem} th,td{padding:.6rem .8rem}
 }
 
 @media print{
   :root{--page:#fff;--card:#fff;--tile:#f1f1f1;--sidebar:#fff;--ink:#000;--ink2:#444;--line:#bbb;--brand:#000;color-scheme:light}
   body{font-size:10.5pt}
-  .bar,.skip,.guides,.toc,.pn,.find,.perma,.foot-nav{display:none!important}
+  .bar,.skip,.aside,.toc,.pn,.find,.perma,.foot-nav{display:none!important}
   .shell{display:block} .doc main{padding:0}
   .doc h1{font-size:24pt} .doc h2{font-size:15pt;margin-top:18pt} .doc h3{font-size:12pt;margin-top:10pt}
   h2,h3,summary{break-after:avoid} tr,.note,.log li{break-inside:avoid}
