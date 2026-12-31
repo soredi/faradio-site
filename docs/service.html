@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-es="El servicio opcional de SOREDI · Faradio">SOREDI’s optional service · Faradio</title>
-<meta name="description" content="What the optional service is for, how to connect it step by step, which cars are live, and how to turn it off. Recording with the Mac off is planned.">
+<meta name="description" content="What the optional service is for, how to connect it step by step, which cars are live, and how to turn it off. Recording with the Mac off is in testing.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#F3F4F6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0C1017" media="(prefers-color-scheme: dark)">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Faradio">
 <meta property="og:title" content="SOREDI’s optional service · Faradio">
-<meta property="og:description" content="What the optional service is for, how to connect it step by step, which cars are live, and how to turn it off. Recording with the Mac off is planned.">
+<meta property="og:description" content="What the optional service is for, how to connect it step by step, which cars are live, and how to turn it off. Recording with the Mac off is in testing.">
 <meta property="og:url" content="https://faradio.app/docs/service">
 <meta property="og:image" content="https://faradio.app/og.png">
 <meta property="og:image:width" content="1200">
@@ -71,6 +71,7 @@
 <ul>
 <li><a href="web.html"><span class="L" lang="en">Your car in a browser</span><span class="L" lang="es-MX">Tu auto en un navegador</span></a></li>
 <li><a href="service.html" aria-current="page"><span class="L" lang="en">SOREDI’s service</span><span class="L" lang="es-MX">El servicio de SOREDI</span></a></li>
+<li><a href="recording.html"><span class="L" lang="en">Recording with your Mac off</span><span class="L" lang="es-MX">Grabar con la Mac apagada</span></a></li>
 </ul>
 <p><span class="L" lang="en">Your data</span><span class="L" lang="es-MX">Tus datos</span></p>
 <ul>
@@ -94,13 +95,14 @@
 <article class="L" lang="en">
 <h1>SOREDI’s optional service</h1>
 <p class="lede"><strong class="testing">In testing</strong> What it is for, how to connect it and how to turn it off. It works today for the people testing Faradio by invitation.</p>
-<!--frame--><p class="applies">Applies to version 0.47.1. Checked on 30 December 2026.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#what">What it is for</a></li><li><a href="#steps">Connect it</a></li><li><a href="#live">Cars in live view</a></li><li class="dashed"><a href="#recording">Recording with your Mac off</a></li><li><a href="#off">Turn it off</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Applies to version 0.50.0. Checked on 30 December 2026.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#what">What it is for</a></li><li><a href="#steps">Connect it</a></li><li><a href="#live">Cars in live view</a></li><li><a href="#recording">Recording with your Mac off</a></li><li><a href="#off">Turn it off</a></li></ul></div></details></nav><!--/frame-->
 <h2 id="what">What it is for</h2>
 <p>Faradio works without it: your Mac talks to Tesla directly and keeps the history. Connect the service for:</p>
 <ul>
 <li class="go"><a href="web.html">seeing your car in a browser</a></li>
 <li class="go"><a href="plans.html">the trial, a plan or a gift</a></li>
 <li class="go"><a href="home-charger.html">your home charger</a></li>
+<li class="go"><a href="recording.html">recording with your Mac off</a></li>
 <li class="go"><a href="account.html">your account code and nickname</a></li>
 </ul>
 <h2 id="steps">Connect it</h2>
@@ -116,32 +118,28 @@
 <h2 id="live">Cars in live view</h2>
 <p>Each plan has a number of live places: one on Free and Trace, two on Meter, three on Station. In <b>Settings &gt; Cars &amp; account</b> you choose which cars take them.</p>
 <p>A car without a place stays in Faradio with all its history, your Mac keeps reading it directly from Tesla, and locking it always works.</p>
-<h2 id="recording">Recording with your Mac off <strong class="planned">Planned</strong></h2>
-<p>It isn’t open. Today Faradio records only while it is open and the Mac is awake. This is what the service will do, on Trace, Meter and Station:</p>
-<ul>
-<li>You choose which cars are recorded, whether with location, and how long the service keeps it.</li>
-<li>The car sends its data to the service. Our servers read live data in memory for a moment to encrypt it and check your alerts. The recorded history is stored encrypted.</li>
-<li>Your Mac downloads it when it wakes, and fills only the gaps.</li>
-<li>The app will show a recovery key once. If you lose it and all your devices, you may lose what the service stored.</li>
-</ul>
-<p>First we have to publish how the history is encrypted and have an outside firm review it. Neither has happened yet.</p>
+<h2 id="recording">Recording with your Mac off <strong class="testing">In testing</strong></h2>
+<p>From Trace up, and only if you turn it on. The service records your cars’ trips and charges while your Mac is asleep or off, and your Mac downloads them later and fills only the gaps.</p>
+<p>Our servers read live data in memory for a moment to encrypt it. The recorded history is stored encrypted. An outside review of how it is encrypted is still pending.</p>
+<p><a href="recording.html">Turn it on, save the recovery key and open it on another Mac</a>.</p>
 <h2 id="off">Turn it off</h2>
-<p>Everything is in <b>Settings &gt; Security</b>. You can turn off web access and stop sharing location separately.</p>
+<p>Everything is in <b>Settings &gt; Security</b>. You can turn off web access, stop recording and stop sharing location separately.</p>
 <div class="call warn"><svg class="ic" aria-hidden="true"><use href="../icons.svg#warn"/></svg><div><p>Disconnect only signs this Mac out: web access and what you share stay as they are, so turn them off first. To remove the account itself, see <a href="delete-data.html#account">Delete your data</a>.</p></div></div>
 <!--frame--><aside class="ask" aria-label="Help"><div><h2>Quick answers</h2><ul><li><a href="../faq.html#soredi-sees">What can SOREDI see?</a></li><li><a href="../faq.html#mac-asleep">Does it record while my Mac is asleep or off?</a></li></ul></div><div><h2>Still have a question?</h2><p>Write to <a href="mailto:support@faradio.app">support@faradio.app</a>. If you have an account, add its code.</p><p>About security: <a href="mailto:security@faradio.app">security@faradio.app</a>. About privacy: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
-<!--frame--><nav class="pn" aria-label="Previous and next guide"><a href="web.html"><small>Previous</small>Your car in a browser</a><a href="privacy-security.html"><small>Next</small>Privacy and security</a></nav><!--/frame-->
+<!--frame--><nav class="pn" aria-label="Previous and next guide"><a href="web.html"><small>Previous</small>Your car in a browser</a><a href="recording.html"><small>Next</small>Recording with your Mac off</a></nav><!--/frame-->
 </article>
 
 <article class="L" lang="es-MX">
 <h1>El servicio opcional de SOREDI</h1>
 <p class="lede"><strong class="testing">En pruebas</strong> Para qué sirve, cómo conectarlo y cómo apagarlo. Hoy funciona para quienes prueban Faradio por invitación.</p>
-<!--frame--><p class="applies">Vale para la versión 0.47.1. Revisado el 30 de diciembre de 2026.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#what">Para qué sirve</a></li><li><a href="#steps">Conéctalo</a></li><li><a href="#live">Autos en vivo</a></li><li class="dashed"><a href="#recording">Grabar con la Mac apagada</a></li><li><a href="#off">Apágalo</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Vale para la versión 0.50.0. Revisado el 30 de diciembre de 2026.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#what">Para qué sirve</a></li><li><a href="#steps">Conéctalo</a></li><li><a href="#live">Autos en vivo</a></li><li><a href="#recording">Grabar con la Mac apagada</a></li><li><a href="#off">Apágalo</a></li></ul></div></details></nav><!--/frame-->
 <h2 id="es-what">Para qué sirve</h2>
 <p>Faradio funciona sin él: tu Mac habla directamente con Tesla y guarda el historial. Conecta el servicio para:</p>
 <ul>
 <li class="go"><a href="web.html">ver tu auto en un navegador</a></li>
 <li class="go"><a href="plans.html">la prueba, un plan o un regalo</a></li>
 <li class="go"><a href="home-charger.html">tu cargador de casa</a></li>
+<li class="go"><a href="recording.html">grabar con la Mac apagada</a></li>
 <li class="go"><a href="account.html">tu código de cuenta y tu apodo</a></li>
 </ul>
 <h2 id="es-steps">Conéctalo</h2>
@@ -157,20 +155,15 @@
 <h2 id="es-live">Autos en vivo</h2>
 <p>Cada plan tiene un número de lugares en vivo: uno en Free y Trace, dos en Meter, tres en Station. En <b>Ajustes &gt; Autos y cuenta</b> eliges qué autos los ocupan.</p>
 <p>Un auto sin lugar se queda en Faradio con todo su historial, tu Mac lo sigue leyendo directamente de Tesla, y poner sus seguros siempre funciona.</p>
-<h2 id="es-recording">Grabar con la Mac apagada <strong class="planned">Planeado</strong></h2>
-<p>No está abierto. Hoy Faradio registra solo mientras está abierto y la Mac está despierta. Esto es lo que hará el servicio, en Trace, Meter y Station:</p>
-<ul>
-<li>Eliges qué autos se graban, si con ubicación, y cuánto tiempo lo guarda el servicio.</li>
-<li>El auto envía sus datos al servicio. Nuestros servidores leen los datos en vivo un instante en memoria para cifrarlos y revisar tus alertas. El historial grabado se guarda cifrado.</li>
-<li>Tu Mac lo descarga cuando despierta, y llena solo los huecos.</li>
-<li>La app mostrará una llave de recuperación una sola vez. Si la pierdes junto con todos tus dispositivos, puedes perder lo que guardó el servicio.</li>
-</ul>
-<p>Antes tenemos que publicar cómo se cifra el historial y que una empresa externa lo revise. Ninguna de las dos cosas ha pasado todavía.</p>
+<h2 id="es-recording">Grabar con la Mac apagada <strong class="testing">En pruebas</strong></h2>
+<p>Desde Trace, y solo si la activas. El servicio graba los viajes y las cargas de tus autos mientras tu Mac duerme o está apagada, y tu Mac los descarga después y llena solo los huecos.</p>
+<p>Nuestros servidores leen los datos en vivo un instante en memoria para cifrarlos. El historial grabado se guarda cifrado. Todavía falta una revisión externa de cómo se cifra.</p>
+<p><a href="recording.html">Actívala, guarda la llave de recuperación y ábrelo en otra Mac</a>.</p>
 <h2 id="es-off">Apágalo</h2>
-<p>Todo está en <b>Ajustes &gt; Seguridad</b>. Puedes apagar el acceso web y dejar de compartir la ubicación por separado.</p>
+<p>Todo está en <b>Ajustes &gt; Seguridad</b>. Puedes apagar el acceso web, detener la grabación y dejar de compartir la ubicación por separado.</p>
 <div class="call warn"><svg class="ic" aria-hidden="true"><use href="../icons.svg#warn"/></svg><div><p>Desconectar solo cierra la sesión de esta Mac: el acceso web y lo que compartes se quedan como están, así que apágalos antes. Para quitar la cuenta, consulta <a href="delete-data.html#account">Borra tus datos</a>.</p></div></div>
 <!--frame--><aside class="ask" aria-label="Ayuda"><div><h2>Respuestas rápidas</h2><ul><li><a href="../faq.html#soredi-sees">¿Qué puede ver SOREDI?</a></li><li><a href="../faq.html#mac-asleep">¿Registra con la Mac dormida o apagada?</a></li></ul></div><div><h2>¿Todavía tienes una pregunta?</h2><p>Escribe a <a href="mailto:support@faradio.app">support@faradio.app</a>. Si tienes una cuenta, agrega su código.</p><p>Sobre seguridad: <a href="mailto:security@faradio.app">security@faradio.app</a>. Sobre privacidad: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
-<!--frame--><nav class="pn" aria-label="Guía anterior y siguiente"><a href="web.html"><small>Anterior</small>Tu auto en un navegador</a><a href="privacy-security.html"><small>Siguiente</small>Privacidad y seguridad</a></nav><!--/frame-->
+<!--frame--><nav class="pn" aria-label="Guía anterior y siguiente"><a href="web.html"><small>Anterior</small>Tu auto en un navegador</a><a href="recording.html"><small>Siguiente</small>Grabar con la Mac apagada</a></nav><!--/frame-->
 </article>
 </main>
 </div>

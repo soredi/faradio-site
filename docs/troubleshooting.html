@@ -71,6 +71,7 @@
 <ul>
 <li><a href="web.html"><span class="L" lang="en">Your car in a browser</span><span class="L" lang="es-MX">Tu auto en un navegador</span></a></li>
 <li><a href="service.html"><span class="L" lang="en">SOREDI’s service</span><span class="L" lang="es-MX">El servicio de SOREDI</span></a></li>
+<li><a href="recording.html"><span class="L" lang="en">Recording with your Mac off</span><span class="L" lang="es-MX">Grabar con la Mac apagada</span></a></li>
 </ul>
 <p><span class="L" lang="en">Your data</span><span class="L" lang="es-MX">Tus datos</span></p>
 <ul>
@@ -94,7 +95,7 @@
 <article class="L" lang="en">
 <h1>Troubleshooting</h1>
 <p class="lede">These are the app’s own messages, word for word. Type a few words of yours in the search, or use your browser’s (⌘F).</p>
-<!--frame--><p class="applies">Applies to version 0.47.1. Checked on 30 December 2026.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#car">The car</a></li><li><a href="#key">The virtual key</a></li><li><a href="#commands">Commands</a></li><li><a href="#account">Tesla account and connection</a></li><li><a href="#mac">Your Mac and your history</a></li><li><a href="#web">The browser and the service</a></li><li><a href="#plans">Plans and payment</a></li><li><a href="#data">Something is missing or looks wrong</a></li><li><a href="#help">Still stuck?</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Applies to version 0.50.0. Checked on 30 December 2026.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#car">The car</a></li><li><a href="#key">The virtual key</a></li><li><a href="#commands">Commands</a></li><li><a href="#account">Tesla account and connection</a></li><li><a href="#mac">Your Mac and your history</a></li><li><a href="#web">The browser and the service</a></li><li><a href="#plans">Plans and payment</a></li><li><a href="#data">Something is missing or looks wrong</a></li><li><a href="#help">Still stuck?</a></li></ul></div></details></nav><!--/frame-->
 <h2 id="car">The car</h2>
 <h3 id="asleep">The car is asleep or offline.</h3>
 <p>This is normal after the car has been parked for a while. You still see its last reading. Press <b>Wake</b> if you need live data.</p>
@@ -170,7 +171,13 @@
 <h3 id="browser-closed">The browser asks me to sign in again</h3>
 <p>It closes after 30 minutes without use and after 12 hours at most. Sign in again with your passkey. If you had approved it to send commands, ask again.</p>
 <h3 id="web-history">The browser doesn’t show my history</h3>
-<p>That is how it is today: history is only in the Mac app. The demo shows it with invented data. <strong class="planned">Planned</strong> History in the browser.</p>
+<p>Your history is in the Mac app, and the web page can’t open it yet. The past charges of the home charger do show, if you turn on <b>Settings &gt; Security &gt; Recorded history in browsers</b> in the Mac app and then press <b>Read again</b> on the page. <strong class="planned">Planned</strong> History in the browser.</p>
+<h3 id="recording-stopped">Recording with my Mac off stopped</h3>
+<p><b>Settings &gt; Security &gt; Record while this Mac is off</b> says which car and why. What was recorded stays. <a href="recording.html#stops">The reasons</a>.</p>
+<h3 id="recorded-elsewhere">This Mac can’t open the recorded history</h3>
+<p>Choose <b>Open My History…</b> in <b>Settings &gt; Security</b>, and use your recovery key or your other Mac. <a href="recording.html#another-mac">Step by step</a>.</p>
+<h3 id="old-recovery-key">Faradio asks me to update my recovery key</h3>
+<p>You saved it before version 0.50. Press <b>Update…</b> on the Mac that has the history and type it. The same paper stays good. <a href="recording.html#update-key">Why</a>.</p>
 <h3 id="free-readings">The browser says I have no readings left today</h3>
 <p>On Free you have two looks a day, up to 30 a month, for all your browsers together. What you already saw stays on the page. With Trace, Meter or Station you see the car live. <a href="web.html#need">What each plan gives you</a>.</p>
 
@@ -209,7 +216,7 @@
 <article class="L" lang="es-MX">
 <h1>Solución de problemas</h1>
 <p class="lede">Estos son los mensajes de la app, palabra por palabra. Escribe unas palabras del tuyo en la búsqueda, o usa la de tu navegador (⌘F).</p>
-<!--frame--><p class="applies">Vale para la versión 0.47.1. Revisado el 30 de diciembre de 2026.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#car">El auto</a></li><li><a href="#key">La llave virtual</a></li><li><a href="#commands">Comandos</a></li><li><a href="#account">Cuenta de Tesla y conexión</a></li><li><a href="#mac">Tu Mac y tu historial</a></li><li><a href="#web">El navegador y el servicio</a></li><li><a href="#plans">Planes y pago</a></li><li><a href="#data">Falta algo o se ve mal</a></li><li><a href="#help">¿Sigues con el problema?</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Vale para la versión 0.50.0. Revisado el 30 de diciembre de 2026.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#car">El auto</a></li><li><a href="#key">La llave virtual</a></li><li><a href="#commands">Comandos</a></li><li><a href="#account">Cuenta de Tesla y conexión</a></li><li><a href="#mac">Tu Mac y tu historial</a></li><li><a href="#web">El navegador y el servicio</a></li><li><a href="#plans">Planes y pago</a></li><li><a href="#data">Falta algo o se ve mal</a></li><li><a href="#help">¿Sigues con el problema?</a></li></ul></div></details></nav><!--/frame-->
 <h2 id="es-car">El auto</h2>
 <h3 id="es-asleep">El auto está dormido o sin conexión.</h3>
 <p>Es normal cuando el auto lleva un rato estacionado. Sigues viendo su última lectura. Oprime <b>Despertar</b> si necesitas datos en vivo.</p>
@@ -285,7 +292,13 @@
 <h3 id="es-browser-closed">El navegador me pide entrar otra vez</h3>
 <p>Se cierra tras 30 minutos sin uso y a las 12 horas como máximo. Entra otra vez con tu llave de acceso. Si lo habías aprobado para enviar comandos, pídelo de nuevo.</p>
 <h3 id="es-web-history">El navegador no muestra mi historial</h3>
-<p>Hoy es así: el historial está solo en la app para Mac. La demostración lo enseña con datos inventados. <strong class="planned">Planeado</strong> El historial en el navegador.</p>
+<p>Tu historial está en la app para Mac, y la página web todavía no lo puede abrir. Las cargas anteriores del cargador de casa sí se ven, si activas <b>Ajustes &gt; Seguridad &gt; Historial grabado en navegadores</b> en la app para Mac y luego presionas <b>Leer de nuevo</b> en la página. <strong class="planned">Planeado</strong> El historial en el navegador.</p>
+<h3 id="es-recording-stopped">La grabación con la Mac apagada se detuvo</h3>
+<p><b>Ajustes &gt; Seguridad &gt; Grabar con esta Mac apagada</b> dice qué auto y por qué. Lo grabado se queda. <a href="recording.html#stops">Los motivos</a>.</p>
+<h3 id="es-recorded-elsewhere">Esta Mac no puede abrir el historial grabado</h3>
+<p>Elige <b>Abrir mi historial…</b> en <b>Ajustes &gt; Seguridad</b>, y usa tu llave de recuperación o tu otra Mac. <a href="recording.html#another-mac">Paso a paso</a>.</p>
+<h3 id="es-old-recovery-key">Faradio me pide actualizar mi llave de recuperación</h3>
+<p>La guardaste antes de la versión 0.50. Presiona <b>Actualizar…</b> en la Mac que tiene el historial y escríbela. El mismo papel sigue sirviendo. <a href="recording.html#update-key">Por qué</a>.</p>
 <h3 id="es-free-readings">El navegador dice que ya no tengo lecturas hoy</h3>
 <p>Con Free tienes dos vistazos al día, hasta 30 al mes, entre todos tus navegadores. Lo que ya viste se queda en la página. Con Trace, Meter o Station ves el auto en vivo. <a href="web.html#need">Lo que te da cada plan</a>.</p>
 

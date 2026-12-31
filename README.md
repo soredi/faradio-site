@@ -28,7 +28,7 @@ JavaScript: no build step, no dependencies, no external requests.
 - `icons.svg`: the app's icons. `img/`: captures of the app with sample data, `name-language-scheme.webp`;
   `-s` are crops for tablets (up to 60rem) and `-xs` for phones (up to 30rem), small enough to be read there.
   `scripts/make-images.sh <app repo>` cuts most of them again; it says where each comes from.
-  `scripts/make-images-047.py <app repo> <web app repo>` cuts those of 0.35 to 0.47. `road.svg` is the drawn road at the top of the FAQ and the guides.
+  `scripts/make-images-047.py <app repo> <web app repo>` cuts those of 0.35 to 0.47, and `scripts/make-images-050.py <app repo>` those of 0.48 to 0.50. `road.svg` is the drawn road at the top of the FAQ and the guides.
 - `_headers`: a strict Content-Security-Policy (only this site's own scripts, styles and images) and the other
   security headers. No inline scripts or styles, or the browser blocks them. Anything a third party injects
   (Cloudflare Web Analytics, for one) is blocked too. `Strict-Transport-Security` covers only faradio.app, not its
@@ -54,10 +54,10 @@ The app's captures since 0.26 have maps with streets: cut around them, as `make-
 
 ### SOREDI's optional service (web access, plans, trial, home charger)
 
-It works only for the people testing Faradio by invitation: always `In testing`, never a date. Recording with the Mac off is not open and history in the
-browser isn't built: both are `Planned`. Unlocking and opening from a browser is also `Not confirmed on a real car`.
+It works only for the people testing Faradio by invitation: always `In testing`, never a date. That includes recording with the Mac off, since 0.49. History in the
+browser isn't built: `Planned`. Unlocking and opening from a browser is also `Not confirmed on a real car`.
 
-About privacy, say only: "Our servers read live data in memory for a moment to encrypt it and check your alerts. The recorded
+About privacy, say only: "Our servers read live data in memory for a moment to encrypt it. The recorded
 history is stored encrypted.", and its Spanish pair. Until the protocol is published and an outside audit passes, never say who
 holds the keys or that SOREDI can't read the history: not in text, alt text or inside a capture. The app's consent and recovery
 key sheets say it, so they are not shown. `scripts/check-text.py` has the list of phrases that must never appear.
@@ -69,6 +69,7 @@ The home charger has a "current status", never "live". The trial is once per acc
     scripts/export.sh /tmp/faradio-site-out            # only what is committed
     python3 scripts/check-text.py /tmp/faradio-site-out
     PLAYWRIGHT=<folder of playwright-core> node scripts/check-browser.mjs /tmp/faradio-site-out
+    scripts/test-legal.sh                              # the legal drafts can't get out
 
 - `check-text.py`: forbidden phrases, links, anchors, icons, both languages with the same blocks, ids and labels, nothing inline.
 - `check-browser.mjs`: opens every page in Chrome with the headers of `_headers`, in both languages, at 375, 768 and 1440 px, dark and
@@ -78,11 +79,20 @@ The home charger has a "current status", never "live". The trial is once per acc
   Until sales open to everyone, plans say `In testing` / `En pruebas` and that only invited people can buy, with no checkout link.
 - The key must not change: `git diff --stat main -- .well-known` prints nothing.
 
+## Terms and privacy notice: built, not published
+
+The texts live in the app's repo (`docs/legal/`), and are never copied or committed here while they are drafts. `scripts/legal.py <legal folder> <output folder>`
+builds `terms.html` and `privacy.html`, in both languages, to look at them. Nothing on the site links to them.
+To publish them, once approved: `scripts/export.sh <output folder> <legal folder>`. It refuses, and leaves no output, while any text has a
+`[REVISAR: …]` or `[COMPLETAR: …]` note or says that it is a draft. Without the second folder, the pages are never in the output. Add the links in the footer then.
+
 `revision/` and `docs/capturas/` have review screenshots. They aren't part of the site: `scripts/export.sh` leaves them out,
 so never deploy the repo folder itself.
 
 ## Changes
 
+- **0.50.0 (December 2026).** Up to date with 0.48 to 0.50. New guide `docs/recording.html`; recording with the Mac off goes from `Planned` to `In testing`.
+  Four new questions, the day panel, car size and appearance, and recorded history off in browsers. Captures in `docs/capturas/al-dia-050/`.
 - **0.47.1 (December 2026).** Every page checked against 0.47.1. The FAQ and the guides were redesigned with shared parts: topics, search
   without any service, links to each answer, contents and version note. Eight new guides. New in the home page: Security, last drive, month,
   usage counter and home charger. Recording with the Mac off is `Planned` again. Inventory and captures in `docs/capturas/al-dia/`.
