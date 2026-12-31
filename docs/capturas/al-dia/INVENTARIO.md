@@ -7,7 +7,7 @@ Revisado el 30 de diciembre de 2026. Compara lo que decía el sitio publicado (0
 | Todo el sitio | Alpha 0.34.0 | Atrasado | 0.47.1 |
 | Inicio, preguntas, guías | Grabar con la Mac apagada: en pruebas | No está abierto | Planeado, sin capturas |
 | Inicio, web | Abrir el auto desde el navegador: planeado | Atrasado (0.35) | En pruebas y sin confirmar en un auto real |
-| Inicio, web | Free en el navegador: planeado | Atrasado | Solo ver, unas dos lecturas al día |
+| Inicio, web | Free en el navegador: planeado | Atrasado | Solo ver, dos vistazos al día (hasta 30 al mes) |
 | Inicio, planes | No se puede comprar, todo "Próximamente" | Atrasado (0.38, 0.45) | En pruebas, solo por invitación |
 | Planes | Lo que ahorra el año | Faltaba | MX$229, MX$429 y MX$849 |
 | Planes | Meter recomendado | Faltaba (0.45) | Etiqueta en inicio y guía |
