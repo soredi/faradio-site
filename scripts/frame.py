@@ -7,7 +7,7 @@ adding a guide (put it in GROUPS), renaming a heading, or changing VERSION. Runn
 import html, json, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-VERSION, CHECKED = "0.50.0", ("30 December 2026", "30 de diciembre de 2026")
+VERSION, CHECKED = "0.54.0", ("31 December 2026", "31 de diciembre de 2026")
 
 # Task, icon, and its guides: file, short name, what it answers, and the questions of the FAQ that go with it.
 GROUPS = [
@@ -42,8 +42,9 @@ GROUPS = [
         ("export-backup", "Export and back up", "Exporta y respalda", "Take your history with you, or bring it from another app.", "Llévate tu historial, o tráelo de otra app.", ["export", "backup", "import"]),
         ("delete-data", "Delete your data", "Borra tus datos", "The history, the account, or everything.", "El historial, la cuenta o todo.", ["delete-history", "delete-account", "delete"]),
     ]),
-    ("help", "warn", "When something fails", "Cuando algo falla", [
+    ("help", "warn", "Help and suggestions", "Ayuda y sugerencias", [
         ("troubleshooting", "Troubleshooting", "Solución de problemas", "The app’s messages, and what to do about each.", "Los mensajes de la app, y qué hacer con cada uno.", ["problem", "report"]),
+        ("suggestions", "Suggestions", "Sugerencias", "Tell us what to improve, and read our answer.", "Dinos qué mejorar, y lee nuestra respuesta.", ["suggestions", "report"]),
     ]),
     ("next", "clock", "Versions", "Versiones", [
         ("roadmap", "Roadmap", "Lo que viene", "What we plan to build, without dates.", "Lo que planeamos construir, sin fechas.", ["dates"]),

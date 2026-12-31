@@ -24,11 +24,14 @@ JavaScript: no build step, no dependencies, no external requests.
   dark by default, light with the system, and a set for increased contrast. Text on amber is always navy.
   `docs.css` adds what the FAQ, the guides and What's new need.
 - `mark.svg`: the logo in the header of every page. Replace this file to change it everywhere; its size is
-  in `.mark i` in `style.css`. The favicons, `apple-touch-icon.png` and `og.png` are separate files.
+  in `.mark i` in `style.css`. The favicons, `apple-touch-icon.png` and `og-2.png` are separate files.
+- `og-2.png`: the picture of a shared link, drawn by `scripts/make-og.py <app repo> og-2.png`. It says no version. Chat apps keep it by its address, so a
+  change needs a new name, in `og:image` and `twitter:image` of every page. `og.png` is the one before: it stays for links already shared.
 - `icons.svg`: the app's icons. `img/`: captures of the app with sample data, `name-language-scheme.webp`;
   `-s` are crops for tablets (up to 60rem) and `-xs` for phones (up to 30rem), small enough to be read there.
   `scripts/make-images.sh <app repo>` cuts most of them again; it says where each comes from.
-  `scripts/make-images-047.py <app repo> <web app repo>` cuts those of 0.35 to 0.47, and `scripts/make-images-050.py <app repo>` those of 0.48 to 0.50. `road.svg` is the drawn road at the top of the FAQ and the guides.
+  `scripts/make-images-047.py <app repo> <web app repo>` cuts those of 0.35 to 0.47, and `scripts/make-images-050.py <app repo>` those of 0.48 to 0.50, and
+  `scripts/make-images-054.py <app repo>` those of iPhone and iPad. `road.svg` is the drawn road at the top of the FAQ and the guides.
 - `_headers`: a strict Content-Security-Policy (only this site's own scripts, styles and images) and the other
   security headers. No inline scripts or styles, or the browser blocks them. Anything a third party injects
   (Cloudflare Web Analytics, for one) is blocked too. `Strict-Transport-Security` covers only faradio.app, not its
@@ -91,6 +94,8 @@ so never deploy the repo folder itself.
 
 ## Changes
 
+- **0.54.0 (December 2026).** Up to date with 0.51 to 0.54: iPhone and iPad go from `Planned` to `In testing`, with a section in the home page; Apple Watch stays `Planned`.
+  New guide `docs/suggestions.html`. The email that says a suggestion was answered is `Planned` until the service sends it. New picture for shared links, `og-2.png`.
 - **0.50.0 (December 2026).** Up to date with 0.48 to 0.50. New guide `docs/recording.html`; recording with the Mac off goes from `Planned` to `In testing`.
   Four new questions, the day panel, car size and appearance, and recorded history off in browsers. Captures in `docs/capturas/al-dia-050/`.
 - **0.47.1 (December 2026).** Every page checked against 0.47.1. The FAQ and the guides were redesigned with shared parts: topics, search

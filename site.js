@@ -43,6 +43,7 @@ addEventListener('DOMContentLoaded', () => {
     'docs/service': ['What the optional service is for', 'Para qué sirve el servicio opcional'], 'docs/privacy-security': ['Where your data lives and what SOREDI can see', 'Dónde viven tus datos y qué puede ver SOREDI'],
     'docs/export-backup': ['Take your history with you', 'Llévate tu historial'], 'docs/delete-data': ['Delete the history, the account or everything', 'Borra el historial, la cuenta o todo'],
     'docs/troubleshooting': ['The app’s messages, and what to do', 'Los mensajes de la app y qué hacer'], 'docs/release-notes': ['The first four versions', 'Las primeras cuatro versiones'],
+    'docs/suggestions': ['How to write to us, and where we answer', 'Cómo escribirnos, y dónde respondemos'],
     'docs/roadmap': ['What we plan to build', 'Lo que planeamos construir'],
   };
   const home = new URL(document.querySelector('.mark').href).pathname;
@@ -66,6 +67,7 @@ addEventListener('DOMContentLoaded', () => {
   function setLang(l, save){
     lang = l; paint();
     document.title = l === 'es' ? title.dataset.es : en;
+    document.querySelectorAll('meta[data-es]').forEach(n => { n.dataset.en ??= n.content; n.content = n.dataset[l] });
     labelled.forEach(n => n.setAttribute('aria-label', n.dataset[l + 'Label']));
     tips.forEach(([n, t]) => n.title = t[l === 'es' ? 1 : 0]);
     document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l));
