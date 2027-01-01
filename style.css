@@ -69,8 +69,13 @@ html:not(.es) .L[lang|="es"],html.es .L[lang="en"]{display:none!important}
 .bar{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:var(--l);
   min-height:var(--bar);padding-inline:1.25rem;background:var(--sidebar);border-bottom:1px solid var(--line);font-size:.9375rem}
 .mark{display:flex;align-items:center;gap:.6rem;color:var(--ink);text-decoration:none;font:700 1.25rem var(--din);min-height:2.75rem}
-/* The logo of the whole site: replace mark.svg (and this size, if its shape changes). The favicons are separate files. */
-.mark i{width:1.6rem;height:1.6rem;background:url(mark.svg) center/contain no-repeat}
+/* The logo of the whole site: mark.svg and the drawn name, written by scripts/make-brand.py. The name keeps the proportions of the approved lockup
+   (0.46 of the icon's side, 0.26 apart). Its text stays for screen readers and for forced colors. */
+.mark{gap:.47rem}
+.mark i{width:1.8rem;height:1.8rem;background:url(mark.svg) center/contain no-repeat}
+.mark span{width:3.27rem;height:.83rem;overflow:hidden;color:transparent;white-space:nowrap;background:url(wordmark-dark.svg) left center/contain no-repeat}
+@media (prefers-color-scheme:light){.mark span{background-image:url(wordmark-light.svg)}}
+@media (forced-colors:active){.mark span{width:auto;height:auto;color:LinkText;background:none}}
 .bar-right{display:flex;align-items:center;gap:clamp(.75rem,2vw,1.5rem)}
 .site{display:flex;gap:clamp(.75rem,2vw,1.5rem)}
 .site a{display:flex;align-items:center;min-height:2.75rem;color:var(--ink2);text-decoration:none;white-space:nowrap}
@@ -217,3 +222,6 @@ figure.after{margin-top:1.5rem;max-width:62rem}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth} .side a,.lang button{transition:background .16s ease-out}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
 .page>h1+.lede,.lede+p{margin-top:1rem}
+
+/* Widgets have their own corners and background: no window around them. */
+.win.clear{background:none;border:0;border-radius:0;box-shadow:none}

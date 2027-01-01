@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-es="Centro de control y botón de acción · Faradio">Control Center and the Action button · Faradio</title>
+<meta name="description" content="Faradio’s controls for Control Center, the Lock Screen and the Action button, with iOS 18 or later.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#F3F4F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0C1017" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://faradio.app/docs/ios-controls">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Faradio">
+<meta property="og:title" content="Control Center and the Action button · Faradio">
+<meta property="og:description" content="Faradio’s controls for Control Center, the Lock Screen and the Action button, with iOS 18 or later.">
+<meta property="og:url" content="https://faradio.app/docs/ios-controls">
+<meta property="og:image" content="https://faradio.app/og-5.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A sample car on Faradio’s Overview, on a Mac and on an iPhone: 75%, 369 km, and the last 24 hours of battery drawn as a road.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://faradio.app/og-5.png">
+<meta name="twitter:image:alt" content="A sample car on Faradio’s Overview, on a Mac and on an iPhone: 75%, 369 km, and the last 24 hours of battery drawn as a road.">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="mask-icon" href="../mask-icon.svg" color="#161E2B">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../docs.css">
+<script src="../site.js"></script>
+</head>
+<body class="doc guide">
+<a class="skip" href="#main"><span class="L" lang="en">Skip to content</span><span class="L" lang="es-MX">Saltar al contenido</span></a>
+<header class="bar">
+  <a class="mark" href="../" aria-label="Faradio"><i></i><span>Faradio</span></a>
+  <div class="bar-right">
+    <nav class="site" aria-label="Site" data-es-label="Sitio"><a href="../whats-new.html"><span class="L" lang="en">What’s new</span><span class="L" lang="es-MX">Novedades</span></a><a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a><a href="./" aria-current="page"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a></nav>
+    <div class="lang" role="group" aria-label="Language" data-es-label="Idioma"><button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button><button type="button" data-lang="es" lang="es" aria-label="Español" aria-pressed="false">ES</button></div>
+  </div>
+</header>
+<div class="shell">
+<div class="aside docs">
+<div class="find js-only small"><label class="vh" for="s"><span class="L" lang="en">Search the guides and the questions</span><span class="L" lang="es-MX">Busca en las guías y las preguntas</span></label><div class="field"><svg class="ic" aria-hidden="true"><use href="../icons.svg#search"/></svg><input type="search" id="s" autocomplete="off" spellcheck="false"><kbd aria-hidden="true">/</kbd></div><p role="status"></p><div class="hits" hidden></div></div>
+<details class="guides" open>
+<summary><span class="L" lang="en">All the guides</span><span class="L" lang="es-MX">Todas las guías</span></summary>
+<nav aria-label="Guides" data-es-label="Guías">
+<a class="home" href="index.html"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a>
+<p><span class="L" lang="en">Start</span><span class="L" lang="es-MX">Empieza</span></p>
+<ul>
+<li><a href="getting-started.html"><span class="L" lang="en">Set up and sign in</span><span class="L" lang="es-MX">Configura e inicia sesión</span></a></li>
+<li><a href="connect-your-car.html"><span class="L" lang="en">The virtual key</span><span class="L" lang="es-MX">La llave virtual</span></a></li>
+</ul>
+<p><span class="L" lang="en">Every day</span><span class="L" lang="es-MX">Todos los días</span></p>
+<ul>
+<li><a href="overview.html"><span class="L" lang="en">Overview, last drive, month</span><span class="L" lang="es-MX">Resumen, último viaje y mes</span></a></li>
+<li><a href="screens.html"><span class="L" lang="en">Every screen</span><span class="L" lang="es-MX">Todas las pantallas</span></a></li>
+<li><a href="controls.html"><span class="L" lang="en">Controls and remote start</span><span class="L" lang="es-MX">Controles y arranque remoto</span></a></li>
+<li><a href="orders.html"><span class="L" lang="en">Orders from this device</span><span class="L" lang="es-MX">Órdenes desde este dispositivo</span></a></li>
+<li><a href="garage.html"><span class="L" lang="en">Open your garage</span><span class="L" lang="es-MX">Abre tu cochera</span></a></li>
+<li><a href="widgets.html"><span class="L" lang="en">Widgets and the Lock Screen</span><span class="L" lang="es-MX">Widgets y pantalla de bloqueo</span></a></li>
+<li><a href="ios-controls.html" aria-current="page"><span class="L" lang="en">Control Center and Action button</span><span class="L" lang="es-MX">Centro de control y botón de acción</span></a></li>
+<li><a href="siri.html"><span class="L" lang="en">Siri and Shortcuts</span><span class="L" lang="es-MX">Siri y Atajos</span></a></li>
+<li><a href="alerts-maintenance.html"><span class="L" lang="en">Alerts and maintenance</span><span class="L" lang="es-MX">Avisos y mantenimiento</span></a></li>
+<li><a href="usage.html"><span class="L" lang="en">Usage counter</span><span class="L" lang="es-MX">Contador de uso</span></a></li>
+<li><a href="dashcam.html"><span class="L" lang="en">Dashcam: the car’s videos</span><span class="L" lang="es-MX">Dashcam: los videos del auto</span></a></li>
+<li><a href="apple-watch.html"><span class="L" lang="en">Apple Watch</span><span class="L" lang="es-MX">Apple Watch</span></a></li>
+</ul>
+<p><span class="L" lang="en">Charging and costs</span><span class="L" lang="es-MX">Carga y costos</span></p>
+<ul>
+<li><a href="charging-history.html"><span class="L" lang="en">Charging history</span><span class="L" lang="es-MX">Historial de carga</span></a></li>
+<li><a href="by-hand.html"><span class="L" lang="en">By hand, drivers and tires</span><span class="L" lang="es-MX">A mano, conductores y llantas</span></a></li>
+<li><a href="costs.html"><span class="L" lang="en">Costs, CFE and DAC</span><span class="L" lang="es-MX">Costos, CFE y DAC</span></a></li>
+<li><a href="home-charger.html"><span class="L" lang="en">Home charger</span><span class="L" lang="es-MX">Cargador de casa</span></a></li>
+</ul>
+<p><span class="L" lang="en">Plans and account</span><span class="L" lang="es-MX">Planes y cuenta</span></p>
+<ul>
+<li><a href="plans.html"><span class="L" lang="en">Plans, trial and gifts</span><span class="L" lang="es-MX">Planes, prueba y regalos</span></a></li>
+<li><a href="buy.html"><span class="L" lang="en">Buy a plan</span><span class="L" lang="es-MX">Compra un plan</span></a></li>
+<li><a href="change-plan.html"><span class="L" lang="en">Change plan</span><span class="L" lang="es-MX">Cambia de plan</span></a></li>
+<li><a href="account.html"><span class="L" lang="en">Account code and nickname</span><span class="L" lang="es-MX">Código de cuenta y apodo</span></a></li>
+</ul>
+<p><span class="L" lang="en">In a browser</span><span class="L" lang="es-MX">En el navegador</span></p>
+<ul>
+<li><a href="web.html"><span class="L" lang="en">Your car in a browser</span><span class="L" lang="es-MX">Tu auto en un navegador</span></a></li>
+<li><a href="service.html"><span class="L" lang="en">Your Faradio account</span><span class="L" lang="es-MX">Tu cuenta de Faradio</span></a></li>
+<li><a href="recording.html"><span class="L" lang="en">Recording with your Mac off</span><span class="L" lang="es-MX">Grabar con la Mac apagada</span></a></li>
+</ul>
+<p><span class="L" lang="en">Your data</span><span class="L" lang="es-MX">Tus datos</span></p>
+<ul>
+<li><a href="privacy-security.html"><span class="L" lang="en">Privacy and security</span><span class="L" lang="es-MX">Privacidad y seguridad</span></a></li>
+<li><a href="export-backup.html"><span class="L" lang="en">Export and back up</span><span class="L" lang="es-MX">Exporta y respalda</span></a></li>
+<li><a href="delete-data.html"><span class="L" lang="en">Delete your data</span><span class="L" lang="es-MX">Borra tus datos</span></a></li>
+</ul>
+<p><span class="L" lang="en">Help and suggestions</span><span class="L" lang="es-MX">Ayuda y sugerencias</span></p>
+<ul>
+<li><a href="troubleshooting.html"><span class="L" lang="en">Troubleshooting</span><span class="L" lang="es-MX">Solución de problemas</span></a></li>
+<li><a href="suggestions.html"><span class="L" lang="en">Suggestions</span><span class="L" lang="es-MX">Sugerencias</span></a></li>
+</ul>
+<p><span class="L" lang="en">Versions</span><span class="L" lang="es-MX">Versiones</span></p>
+<ul>
+<li><a href="roadmap.html"><span class="L" lang="en">Roadmap</span><span class="L" lang="es-MX">Lo que viene</span></a></li>
+<li><a href="release-notes.html"><span class="L" lang="en">First versions</span><span class="L" lang="es-MX">Primeras versiones</span></a></li>
+</ul>
+</nav>
+</details>
+</div>
+<main id="main" tabindex="-1">
+<article class="L" lang="en">
+<h1>Control Center and the Action button</h1>
+<p class="lede"><strong class="testing">In testing</strong> With iOS 18 or later, put Faradio in Control Center, at the bottom of the Lock Screen or on the Action button. On every plan; each control keeps its own plan. Not confirmed on a real device.</p>
+<!--frame--><p class="applies">Applies to version 0.81.0. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#add">Add one</a></li><li><a href="#which">What each one does</a></li></ul></div></details></nav><!--/frame-->
+<h2 id="add">Add one</h2>
+<ul>
+<li><b>Control Center:</b> open it, touch and hold an empty spot, <b>Add a Control</b>, and search for Faradio.</li>
+<li><b>Lock Screen:</b> touch and hold it, <b>Customize</b>, and replace one of the two buttons at the bottom.</li>
+<li><b>Action button</b> (on iPhones that have it): <b>Settings &gt; Action Button &gt; Controls</b>.</li>
+</ul>
+<h2 id="which">What each one does</h2>
+<div class="scroll" role="region" tabindex="0" aria-label="Control">
+<table>
+<thead><tr><th scope="col">Control</th><th scope="col">What it does</th></tr></thead>
+<tbody>
+<tr><th scope="row">Climate</th><td>Sent to the car, with the device unlocked</td></tr>
+<tr><th scope="row">Lock</th><td>Sent to the car, with the device unlocked</td></tr>
+<tr><th scope="row">Flash lights</th><td>Sent to the car, with the device unlocked</td></tr>
+<tr><th scope="row">Charge port</th><td>Opens Faradio at that control</td></tr>
+<tr><th scope="row">Open Faradio at…</th><td>Opens Faradio at the control you chose</td></tr>
+</tbody>
+</table>
+</div>
+<p>Controls don’t say how the car is, because it could have changed since the last reading. If one can’t be sent, Control Center says so; with iOS 26 or later, Faradio also comes to the front. Orders sent this way are in the <a href="orders.html">command log</a>.</p>
+<!--frame--><aside class="ask" aria-label="Help"><div><h2>Quick answers</h2><ul><li><a href="../faq.html#ios-controls">Can I use Faradio from Control Center or the Action button?</a></li><li><a href="../faq.html#widget-button">Why does a button open the app instead of unlocking?</a></li></ul></div><div><h2>Still have a question?</h2><p>Write to <a href="mailto:support@faradio.app">support@faradio.app</a>. If you have an account, add its code.</p><p>About security: <a href="mailto:security@faradio.app">security@faradio.app</a>. About privacy: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
+<!--frame--><nav class="pn" aria-label="Previous and next guide"><a href="widgets.html"><small>Previous</small>Widgets and the Lock Screen</a><a href="siri.html"><small>Next</small>Siri and Shortcuts</a></nav><!--/frame-->
+</article>
+
+<article class="L" lang="es-MX">
+<h1>Centro de control y botón de acción</h1>
+<p class="lede"><strong class="testing">En pruebas</strong> Con iOS 18 o posterior, pon Faradio en el Centro de control, abajo en la pantalla de bloqueo o en el botón de acción. En todos los planes; cada control conserva su plan. Sin confirmar en un dispositivo real.</p>
+<!--frame--><p class="applies">Vale para la versión 0.81.0. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#add">Agrega uno</a></li><li><a href="#which">Qué hace cada uno</a></li></ul></div></details></nav><!--/frame-->
+<h2 id="es-add">Agrega uno</h2>
+<ul>
+<li><b>Centro de control:</b> ábrelo, mantén presionado un lugar vacío, <b>Agregar un control</b>, y busca Faradio.</li>
+<li><b>Pantalla de bloqueo:</b> mantenla presionada, <b>Personalizar</b>, y cambia uno de los dos botones de abajo.</li>
+<li><b>Botón de acción</b> (en los iPhone que lo tienen): <b>Ajustes &gt; Botón de acción &gt; Controles</b>.</li>
+</ul>
+<h2 id="es-which">Qué hace cada uno</h2>
+<div class="scroll" role="region" tabindex="0" aria-label="Control">
+<table>
+<thead><tr><th scope="col">Control</th><th scope="col">Qué hace</th></tr></thead>
+<tbody>
+<tr><th scope="row">Clima</th><td>Se envía al auto, con el dispositivo desbloqueado</td></tr>
+<tr><th scope="row">Cerrar</th><td>Se envía al auto, con el dispositivo desbloqueado</td></tr>
+<tr><th scope="row">Destellar luces</th><td>Se envía al auto, con el dispositivo desbloqueado</td></tr>
+<tr><th scope="row">Puerto de carga</th><td>Abre Faradio en ese control</td></tr>
+<tr><th scope="row">Abrir Faradio en…</th><td>Abre Faradio en el control que elegiste</td></tr>
+</tbody>
+</table>
+</div>
+<p>Los controles no dicen cómo está el auto, porque pudo cambiar desde la última lectura. Si uno no se puede enviar, el Centro de control lo dice; con iOS 26 o posterior, Faradio además pasa al frente. Las órdenes enviadas así quedan en la <a href="orders.html">bitácora de comandos</a>.</p>
+<!--frame--><aside class="ask" aria-label="Ayuda"><div><h2>Respuestas rápidas</h2><ul><li><a href="../faq.html#ios-controls">¿Puedo usar Faradio desde el Centro de control o el botón de acción?</a></li><li><a href="../faq.html#widget-button">¿Por qué un botón abre la app en vez de quitar los seguros?</a></li></ul></div><div><h2>¿Todavía tienes una pregunta?</h2><p>Escribe a <a href="mailto:support@faradio.app">support@faradio.app</a>. Si tienes una cuenta, agrega su código.</p><p>Sobre seguridad: <a href="mailto:security@faradio.app">security@faradio.app</a>. Sobre privacidad: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
+<!--frame--><nav class="pn" aria-label="Guía anterior y siguiente"><a href="widgets.html"><small>Anterior</small>Widgets y pantalla de bloqueo</a><a href="siri.html"><small>Siguiente</small>Siri y Atajos</a></nav><!--/frame-->
+</article>
+</main>
+</div>
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-nav"><a href="../"><span class="L" lang="en">Home</span><span class="L" lang="es-MX">Inicio</span></a> <a href="../whats-new.html"><span class="L" lang="en">What’s new</span><span class="L" lang="es-MX">Novedades</span></a> <a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a> <a href="./"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a> <a class="support" href="../support-faradio.html" hidden><span class="L" lang="en">Support Faradio</span><span class="L" lang="es-MX">Apoya a Faradio</span></a> <span><span class="L" lang="en">Privacy notice and terms: coming</span><span class="L" lang="es-MX">Aviso de privacidad y términos: próximamente</span></span></p>
+    <p><span class="L" lang="en">Faradio works with Tesla vehicles through Tesla’s official Fleet API. Faradio is an independent product of Soluciones en Redes Digitales S de RL de CV (SOREDI). It is not affiliated with, authorised, endorsed or sponsored by Tesla, Inc., and no part of it is a Tesla product. “Tesla”, “Model S”, “Model 3”, “Model X”, “Model Y” and “Cybertruck” are trademarks of Tesla, Inc., used here only to identify the vehicles Faradio works with. All trademarks belong to their respective owners.</span><span class="L" lang="es-MX">Faradio funciona con vehículos Tesla a través de la Fleet API oficial de Tesla. Faradio es un producto independiente de Soluciones en Redes Digitales S de RL de CV (SOREDI). No está afiliada a Tesla, Inc., ni cuenta con su autorización, respaldo o patrocinio, y ninguna parte de ella es un producto de Tesla. «Tesla», «Model S», «Model 3», «Model X», «Model Y» y «Cybertruck» son marcas de Tesla, Inc., usadas aquí solo para identificar los vehículos con los que Faradio funciona. Todas las marcas pertenecen a sus respectivos dueños.</span></p>
+    <p><span class="L" lang="en">This site uses no cookies and no trackers. It only remembers your language, in your own browser.</span><span class="L" lang="es-MX">Este sitio no usa cookies ni rastreadores. Solo recuerda tu idioma, en tu propio navegador.</span></p>
+    <p>© 2026 Soluciones en Redes Digitales S de RL de CV (SOREDI)</p>
+  </div>
+</footer>
+</body>
+</html>

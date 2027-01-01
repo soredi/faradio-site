@@ -14,16 +14,19 @@
 <meta property="og:title" content="Reading the screens · Faradio">
 <meta property="og:description" content="Every section of Faradio, on Mac, iPhone and iPad, with its real labels: Overview, Controls, Logbook, Charging, Costs, Battery, Maintenance and Settings.">
 <meta property="og:url" content="https://faradio.app/docs/screens">
-<meta property="og:image" content="https://faradio.app/og-4.png">
+<meta property="og:image" content="https://faradio.app/og-5.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="A sample car on Faradio’s Overview, on a Mac and on an iPhone: 75%, 369 km, and the last 24 hours of battery drawn as a road.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://faradio.app/og-4.png">
+<meta name="twitter:image" content="https://faradio.app/og-5.png">
 <meta name="twitter:image:alt" content="A sample car on Faradio’s Overview, on a Mac and on an iPhone: 75%, 369 km, and the last 24 hours of battery drawn as a road.">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="mask-icon" href="../mask-icon.svg" color="#161E2B">
+<link rel="manifest" href="../site.webmanifest">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../docs.css">
 <script src="../site.js"></script>
@@ -57,6 +60,7 @@
 <li><a href="orders.html"><span class="L" lang="en">Orders from this device</span><span class="L" lang="es-MX">Órdenes desde este dispositivo</span></a></li>
 <li><a href="garage.html"><span class="L" lang="en">Open your garage</span><span class="L" lang="es-MX">Abre tu cochera</span></a></li>
 <li><a href="widgets.html"><span class="L" lang="en">Widgets and the Lock Screen</span><span class="L" lang="es-MX">Widgets y pantalla de bloqueo</span></a></li>
+<li><a href="ios-controls.html"><span class="L" lang="en">Control Center and Action button</span><span class="L" lang="es-MX">Centro de control y botón de acción</span></a></li>
 <li><a href="siri.html"><span class="L" lang="en">Siri and Shortcuts</span><span class="L" lang="es-MX">Siri y Atajos</span></a></li>
 <li><a href="alerts-maintenance.html"><span class="L" lang="en">Alerts and maintenance</span><span class="L" lang="es-MX">Avisos y mantenimiento</span></a></li>
 <li><a href="usage.html"><span class="L" lang="en">Usage counter</span><span class="L" lang="es-MX">Contador de uso</span></a></li>
@@ -106,7 +110,7 @@
 <article class="L" lang="en">
 <h1>Reading the screens</h1>
 <p class="lede">The window has eight sections in the sidebar, and Plans at the end. Press ⌘1 to ⌘9 to jump to them, ⌘R to refresh and ⌘, for Settings.</p>
-<!--frame--><p class="applies">Applies to version 0.77.0. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#menu-bar">Menu bar</a></li><li><a href="#overview">Overview</a></li><li><a href="#controls">Controls</a></li><li><a href="#logbook">Logbook</a></li><li><a href="#charging">Charging</a></li><li><a href="#costs">Costs</a></li><li><a href="#battery">Battery</a></li><li><a href="#maintenance">Maintenance</a></li><li><a href="#dashcam">Dashcam</a></li><li><a href="#settings">Settings</a></li><li><a href="#appearance">How your car looks</a></li><li><a href="#mobile">On iPhone and iPad</a></li><li><a href="#watch">On Apple Watch</a></li><li><a href="#updates">How often the data updates</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Applies to version 0.81.0. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#menu-bar">Menu bar</a></li><li><a href="#overview">Overview</a></li><li><a href="#controls">Controls</a></li><li><a href="#logbook">Logbook</a></li><li><a href="#charging">Charging</a></li><li><a href="#costs">Costs</a></li><li><a href="#battery">Battery</a></li><li><a href="#maintenance">Maintenance</a></li><li><a href="#dashcam">Dashcam</a></li><li><a href="#settings">Settings</a></li><li><a href="#appearance">How your car looks</a></li><li><a href="#mobile">On iPhone and iPad</a></li><li><a href="#watch">On Apple Watch</a></li><li><a href="#updates">How often the data updates</a></li></ul></div></details></nav><!--/frame-->
 <p>With a bigger window, <b>Overview</b>, <b>Controls</b>, <b>Charging</b>, <b>Costs</b> and <b>Maintenance</b> show more. Each addition appears only when it fits whole. Leave the pointer on a bar to read its figure.</p>
 <h2 id="menu-bar">Menu bar</h2>
 <p>The icon is a small car that fills with its charge, with the shape of your model: Model 3, Model Y, Model S, Model X or Cybertruck. It is orange at 20% or less and red at 10% or less, with an exclamation mark, and carries a bolt while charging. If the car is asleep, it is fainter and shows the last known level. You choose whether the percentage and the range appear beside it and, with more than one car, which one it shows.</p>
@@ -172,7 +176,7 @@
 <p>Each month by where you charged, with the <b>Driving cost per 100 km</b>. In Mexico, with your tariff and your bills, also <b>This bill so far</b> and the <b>DAC guard</b>. See <a href="costs.html">Costs and tariffs</a>.</p>
 
 <h2 id="battery">Battery</h2>
-<p>Usable capacity and range at 100%, each with its margin of error, month by month. Then what the car lost while parked in the last 30 days, by cause, and, from Meter, consumption by <a href="by-hand.html#tires">tires, temperature and speed</a>. With too little data there is no figure.</p>
+<p>Usable capacity and range at 100%, each with its margin of error, month by month. Then what the car lost while parked in the last 30 days, by cause, then consumption <a href="by-hand.html#tires">by temperature and speed</a> and, from Meter, by tire set. With too little data there is no figure.</p>
 <p><strong class="untested">Not confirmed on a real car</strong> A real car hasn’t been followed for a year yet. Everything here is an estimate and not a diagnosis.</p>
 <h2 id="maintenance">Maintenance</h2>
 <p>What is next by distance or by time, a service log with its cost, and sets of tires that each keep their own distance. <a href="alerts-maintenance.html#maintenance">How it works</a>. Tesla’s service history can be added; it is off until you turn it on. <strong class="untested">Not confirmed on a real car</strong></p>
@@ -190,6 +194,8 @@
 <p>The color you chose shows also with an old reading or signed out: the car only fades a little, and dims a little when it is asleep. In <b>Settings &gt; Appearance</b> the row of colors fades at the edge when there are more; on the Mac, arrows move it. If your car is shown as another model, <b>Back to My Car</b> returns to your own.</p>
 
 <p><strong class="testing">In testing</strong> Also in <b>Settings &gt; Appearance</b>, you choose the icon of the app by model: Model 3, Model Y, Model S, Model X or Cybertruck. On iPhone and iPad it changes on the Home Screen; on the Mac, in the Dock while Faradio is open. It is chosen on each device.</p>
+<h3 id="app-icon">The app’s icon <strong class="testing">In testing</strong></h3>
+<p>The Faradio icon can match your car: <b>Settings &gt; Appearance &gt; App icon</b>, with five to choose from (Model 3, Y, S, X and Cybertruck) and <b>Match my car</b>, off until you turn it on. On iPhone and iPad iOS shows its own notice when it changes. On the Mac it changes in the Dock while Faradio is open. The Apple Watch keeps the default one.</p>
 <h2 id="mobile">On iPhone and iPad <strong class="testing">In testing</strong></h2>
 <p>The sections are the same. An iPad keeps the sidebar. An iPhone has four tabs: Car, Logbook, Energy and Plans. Controls opens from the top of Car, Maintenance from the menu with the car’s name, Energy holds Charging, Costs and Battery, and Dashcam is at the foot of Car. There is no menu bar item, and the keyboard shortcuts above are the Mac’s.</p>
 <p>On iPhone, quick actions have a screen of their own, and <a href="controls.html#quick-actions">their editor</a> shows the same two columns. The map opens large inside Faradio, with a way back to the car and a button to open it in Maps. Outside the app there are <a href="widgets.html">widgets and the charge on the Lock Screen</a>.</p>
@@ -230,7 +236,7 @@
 <article class="L" lang="es-MX">
 <h1>Cómo leer las pantallas</h1>
 <p class="lede">La ventana tiene ocho secciones en la barra lateral, y Planes al final. Presiona de ⌘1 a ⌘9 para ir a ellas, ⌘R para actualizar y ⌘, para los Ajustes.</p>
-<!--frame--><p class="applies">Vale para la versión 0.77.0. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#menu-bar">Barra de menús</a></li><li><a href="#overview">Resumen</a></li><li><a href="#controls">Controles</a></li><li><a href="#logbook">Bitácora</a></li><li><a href="#charging">Carga</a></li><li><a href="#costs">Costos</a></li><li><a href="#battery">Batería</a></li><li><a href="#maintenance">Mantenimiento</a></li><li><a href="#dashcam">Dashcam</a></li><li><a href="#settings">Ajustes</a></li><li><a href="#appearance">Cómo se ve tu auto</a></li><li><a href="#mobile">En iPhone y iPad</a></li><li><a href="#watch">En el Apple Watch</a></li><li><a href="#updates">Cada cuánto se actualizan los datos</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Vale para la versión 0.81.0. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#menu-bar">Barra de menús</a></li><li><a href="#overview">Resumen</a></li><li><a href="#controls">Controles</a></li><li><a href="#logbook">Bitácora</a></li><li><a href="#charging">Carga</a></li><li><a href="#costs">Costos</a></li><li><a href="#battery">Batería</a></li><li><a href="#maintenance">Mantenimiento</a></li><li><a href="#dashcam">Dashcam</a></li><li><a href="#settings">Ajustes</a></li><li><a href="#appearance">Cómo se ve tu auto</a></li><li><a href="#mobile">En iPhone y iPad</a></li><li><a href="#watch">En el Apple Watch</a></li><li><a href="#updates">Cada cuánto se actualizan los datos</a></li></ul></div></details></nav><!--/frame-->
 <p>Con una ventana más grande, <b>Resumen</b>, <b>Controles</b>, <b>Carga</b>, <b>Costos</b> y <b>Mantenimiento</b> muestran más. Cada agregado aparece solo cuando cabe entero. Deja el puntero sobre una barra para leer su cifra.</p>
 <h2 id="es-menu-bar">Barra de menús</h2>
 <p>El ícono es un auto pequeño que se llena con su carga, con la forma de tu modelo: Model 3, Model Y, Model S, Model X o Cybertruck. Es naranja con 20% o menos y rojo con 10% o menos, con un signo de exclamación, y lleva un rayo mientras carga. Si el auto duerme, se ve más tenue y muestra el último nivel conocido. Tú eliges si el porcentaje y la autonomía aparecen al lado y, si tienes más de un auto, cuál se muestra.</p>
@@ -296,7 +302,7 @@
 <p>Cada mes según dónde cargaste, con el <b>Costo de manejar 100 km</b>. En México, con tu tarifa y tus recibos, también <b>Este recibo hasta ahora</b> y el <b>Guardián de DAC</b>. Consulta <a href="costs.html">Costos y tarifas</a>.</p>
 
 <h2 id="es-battery">Batería</h2>
-<p>Capacidad útil y autonomía al 100%, cada una con su margen de error, mes a mes. Después, lo que el auto perdió estacionado en los últimos 30 días, por causa, y el consumo por temperatura y velocidad. Con muy pocos datos no hay cifra. Desde Meter, el consumo por <a href="by-hand.html#tires">llantas, temperatura y velocidad</a>.</p>
+<p>Capacidad útil y autonomía al 100%, cada una con su margen de error, mes a mes. Después, lo que el auto perdió estacionado en los últimos 30 días, por causa, y el consumo <a href="by-hand.html#tires">por temperatura y velocidad</a> y, desde Meter, por juego de llantas. Con muy pocos datos no hay cifra.</p>
 <p><strong class="untested">Sin confirmar en un auto real</strong> Todavía no se ha seguido un auto real durante un año. Todo aquí es una estimación, no un diagnóstico.</p>
 <h2 id="es-maintenance">Mantenimiento</h2>
 <p>Lo que sigue por distancia o por tiempo, una bitácora de servicio con su costo, y juegos de llantas que guardan cada uno su distancia. <a href="alerts-maintenance.html#maintenance">Cómo funciona</a>. Se puede agregar el historial de servicio de Tesla; está apagado hasta que lo enciendas. <strong class="untested">Sin confirmar en un auto real</strong></p>
@@ -314,6 +320,8 @@
 <p>El color que elegiste se ve también con una lectura vieja o sin sesión: el auto solo se desvanece un poco, y se atenúa un poco cuando duerme. En <b>Ajustes &gt; Apariencia</b> la fila de colores se desvanece en la orilla cuando hay más; en la Mac se mueve con flechas. Si tu auto se muestra como otro modelo, <b>Volver a mi auto</b> regresa al tuyo.</p>
 
 <p><strong class="testing">En pruebas</strong> También en <b>Ajustes &gt; Apariencia</b> eliges el ícono de la app por modelo: Model 3, Model Y, Model S, Model X o Cybertruck. En iPhone y iPad cambia en la pantalla de inicio; en la Mac, en el Dock mientras Faradio está abierto. Se elige en cada dispositivo.</p>
+<h3 id="es-app-icon">El icono de la app <strong class="testing">En pruebas</strong></h3>
+<p>El icono de Faradio puede ser como tu auto: <b>Ajustes &gt; Apariencia &gt; Icono de la app</b>, con cinco para elegir (Model 3, Y, S, X y Cybertruck) e <b>Igual que mi auto</b>, apagado hasta que lo actives. En iPhone y iPad iOS muestra su propio aviso al cambiarlo. En la Mac cambia en el Dock con Faradio abierto. El Apple Watch conserva el normal.</p>
 <h2 id="es-mobile">En iPhone y iPad <strong class="testing">En pruebas</strong></h2>
 <p>Las secciones son las mismas. El iPad conserva la barra lateral. El iPhone tiene cuatro pestañas: Auto, Bitácora, Energía y Planes. Controles se abre desde arriba en Auto, Mantenimiento desde el menú con el nombre del auto, Energía reúne Carga, Costos y Batería, y Dashcam está al final de Auto. No hay ícono en la barra de menús, y los atajos de teclado de arriba son de la Mac.</p>
 <p>En iPhone, las acciones rápidas tienen su propia pantalla, y <a href="controls.html#quick-actions">su editor</a> muestra las mismas dos columnas. El mapa se abre en grande dentro de Faradio, con un regreso al auto y un botón para abrirlo en Mapas. Fuera de la app hay <a href="widgets.html">widgets y la carga en la pantalla de bloqueo</a>.</p>

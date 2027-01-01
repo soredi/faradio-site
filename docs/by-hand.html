@@ -14,16 +14,19 @@
 <meta property="og:title" content="By hand, drivers and tires · Faradio">
 <meta property="og:description" content="Add trips and charges by hand, label who drove, and compare consumption by tires, temperature and speed.">
 <meta property="og:url" content="https://faradio.app/docs/by-hand">
-<meta property="og:image" content="https://faradio.app/og-4.png">
+<meta property="og:image" content="https://faradio.app/og-5.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="A sample car on Faradio’s Overview, on a Mac and on an iPhone: 75%, 369 km, and the last 24 hours of battery drawn as a road.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://faradio.app/og-4.png">
+<meta name="twitter:image" content="https://faradio.app/og-5.png">
 <meta name="twitter:image:alt" content="A sample car on Faradio’s Overview, on a Mac and on an iPhone: 75%, 369 km, and the last 24 hours of battery drawn as a road.">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="mask-icon" href="../mask-icon.svg" color="#161E2B">
+<link rel="manifest" href="../site.webmanifest">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../docs.css">
 <script src="../site.js"></script>
@@ -57,6 +60,7 @@
 <li><a href="orders.html"><span class="L" lang="en">Orders from this device</span><span class="L" lang="es-MX">Órdenes desde este dispositivo</span></a></li>
 <li><a href="garage.html"><span class="L" lang="en">Open your garage</span><span class="L" lang="es-MX">Abre tu cochera</span></a></li>
 <li><a href="widgets.html"><span class="L" lang="en">Widgets and the Lock Screen</span><span class="L" lang="es-MX">Widgets y pantalla de bloqueo</span></a></li>
+<li><a href="ios-controls.html"><span class="L" lang="en">Control Center and Action button</span><span class="L" lang="es-MX">Centro de control y botón de acción</span></a></li>
 <li><a href="siri.html"><span class="L" lang="en">Siri and Shortcuts</span><span class="L" lang="es-MX">Siri y Atajos</span></a></li>
 <li><a href="alerts-maintenance.html"><span class="L" lang="en">Alerts and maintenance</span><span class="L" lang="es-MX">Avisos y mantenimiento</span></a></li>
 <li><a href="usage.html"><span class="L" lang="en">Usage counter</span><span class="L" lang="es-MX">Contador de uso</span></a></li>
@@ -106,7 +110,7 @@
 <article class="L" lang="en">
 <h1>By hand, drivers and tires</h1>
 <p class="lede"><strong class="testing">In testing</strong> Add a trip or a charge that Faradio didn’t see, say who drove, and compare consumption. Since version 0.77.0.</p>
-<!--frame--><p class="applies">Applies to version 0.77.0. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#add">Add a trip or a charge</a></li><li><a href="#drivers">Who drove</a></li><li><a href="#tires">Consumption by tires, temperature and speed</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Applies to version 0.81.0. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#add">Add a trip or a charge</a></li><li><a href="#drivers">Who drove</a></li><li><a href="#tires">Consumption by tires, temperature and speed</a></li></ul></div></details></nav><!--/frame-->
 <h2 id="add">Add a trip or a charge</h2>
 <p>On every plan. In the <a href="screens.html#logbook">Logbook</a>, press <b>+</b>, or <b>Add trip or charge</b> on a stretch without data, which fills in the times. Give the date and time, the distance or the odometer readings, and if you like the energy, the cost and a saved place.</p>
 <figure class="shot"><div class="win"><img src="../img/by-hand-en.webp" width="694" height="660" loading="lazy" decoding="async" alt="A trip in the Logbook marked Entered by you, with its distance, duration, work details, Edit and Delete, and Who drove."></div><figcaption>Sample data.</figcaption></figure>
@@ -116,7 +120,7 @@
 <p>On <a href="plans.html">Station</a>. Make labels such as “Me” or “Partner” and put them on one trip or many. The Logbook and Work Mileage filter and total by driver, and the report carries it.</p>
 <div class="call tip"><svg class="ic" aria-hidden="true"><use href="../icons.svg#info"/></svg><div><p>They are labels on your device, not accounts: they give nobody access to the car, and Faradio doesn’t detect who drove. Deleting a label keeps the trips. If your plan goes down, the ones you put stay and are exported, but you can’t add new ones.</p></div></div>
 <h2 id="tires">Consumption by tires, temperature and speed</h2>
-<p>From <a href="plans.html">Meter</a>. In <a href="screens.html#battery">Battery</a>, Faradio compares the tire sets you noted in <a href="alerts-maintenance.html">Maintenance</a>, using the dates you put them on, and shows consumption by temperature and speed. With too few trips it says so.</p>
+<p>In <a href="screens.html#battery">Battery</a>, Faradio shows consumption by temperature and speed on every plan, Free included. From <a href="plans.html">Meter</a>, it also compares the tire sets you noted in <a href="alerts-maintenance.html">Maintenance</a>, using the dates you put them on. With too few trips it says so.</p>
 <p>They are estimates. The season changes them too, and slopes aren’t taken into account.</p>
 <!--frame--><aside class="ask" aria-label="Help"><div><h2>Quick answers</h2><ul><li><a href="../faq.html#add-by-hand">Can I add a trip Faradio missed?</a></li><li><a href="../faq.html#who-drove">How do I say who drove?</a></li><li><a href="../faq.html#tire-use">Do my tires change how much I use?</a></li></ul></div><div><h2>Still have a question?</h2><p>Write to <a href="mailto:support@faradio.app">support@faradio.app</a>. If you have an account, add its code.</p><p>About security: <a href="mailto:security@faradio.app">security@faradio.app</a>. About privacy: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
 <!--frame--><nav class="pn" aria-label="Previous and next guide"><a href="charging-history.html"><small>Previous</small>Charging history</a><a href="costs.html"><small>Next</small>Costs, CFE and DAC</a></nav><!--/frame-->
@@ -125,7 +129,7 @@
 <article class="L" lang="es-MX">
 <h1>A mano, conductores y llantas</h1>
 <p class="lede"><strong class="testing">En pruebas</strong> Agrega un viaje o una carga que Faradio no vio, di quién manejó y compara el consumo. Desde la versión 0.77.0.</p>
-<!--frame--><p class="applies">Vale para la versión 0.77.0. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#add">Agrega un viaje o una carga</a></li><li><a href="#drivers">Quién manejó</a></li><li><a href="#tires">Consumo por llantas, temperatura y velocidad</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Vale para la versión 0.81.0. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#add">Agrega un viaje o una carga</a></li><li><a href="#drivers">Quién manejó</a></li><li><a href="#tires">Consumo por llantas, temperatura y velocidad</a></li></ul></div></details></nav><!--/frame-->
 <h2 id="es-add">Agrega un viaje o una carga</h2>
 <p>En todos los planes. En la <a href="screens.html#logbook">Bitácora</a>, presiona <b>+</b>, o <b>Agregar viaje o carga</b> en un tramo sin datos, que llena las horas. Pon la fecha y la hora, la distancia o las lecturas del odómetro, y si quieres la energía, el costo y un lugar guardado.</p>
 <figure class="shot"><div class="win"><img src="../img/by-hand-es.webp" width="640" height="918" loading="lazy" decoding="async" alt="La forma para agregar un viaje a mano, con un aviso de que Faradio ya tiene un viaje a esa hora."></div><figcaption>Autos de ejemplo.</figcaption></figure>
@@ -135,7 +139,7 @@
 <p>En <a href="plans.html">Station</a>. Crea etiquetas como “Yo” o “Mi pareja” y ponlas en uno o varios viajes. La Bitácora y Kilometraje de trabajo filtran y suman por conductor, y el reporte lo incluye.</p>
 <div class="call tip"><svg class="ic" aria-hidden="true"><use href="../icons.svg#info"/></svg><div><p>Son etiquetas en tu dispositivo, no cuentas: no le dan a nadie acceso al auto, y Faradio no detecta quién manejó. Borrar una etiqueta conserva los viajes. Si tu plan baja, las que pusiste se quedan y se exportan, pero no puedes poner nuevas.</p></div></div>
 <h2 id="es-tires">Consumo por llantas, temperatura y velocidad</h2>
-<p>Desde <a href="plans.html">Meter</a>. En <a href="screens.html#battery">Batería</a>, Faradio compara los juegos de llantas que anotaste en <a href="alerts-maintenance.html">Mantenimiento</a>, con las fechas en que los pusiste, y muestra el consumo por temperatura y velocidad. Con muy pocos viajes lo dice.</p>
+<p>En <a href="screens.html#battery">Batería</a>, Faradio muestra el consumo por temperatura y velocidad en todos los planes, Free incluido. Desde <a href="plans.html">Meter</a>, además compara los juegos de llantas que anotaste en <a href="alerts-maintenance.html">Mantenimiento</a>, con las fechas en que los pusiste. Con muy pocos viajes lo dice.</p>
 <p>Son estimaciones. La temporada también las cambia, y las pendientes no se toman en cuenta.</p>
 <!--frame--><aside class="ask" aria-label="Ayuda"><div><h2>Respuestas rápidas</h2><ul><li><a href="../faq.html#add-by-hand">¿Puedo agregar un viaje que Faradio no vio?</a></li><li><a href="../faq.html#who-drove">¿Cómo digo quién manejó?</a></li><li><a href="../faq.html#tire-use">¿Mis llantas cambian cuánto gasto?</a></li></ul></div><div><h2>¿Todavía tienes una pregunta?</h2><p>Escribe a <a href="mailto:support@faradio.app">support@faradio.app</a>. Si tienes una cuenta, agrega su código.</p><p>Sobre seguridad: <a href="mailto:security@faradio.app">security@faradio.app</a>. Sobre privacidad: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
 <!--frame--><nav class="pn" aria-label="Guía anterior y siguiente"><a href="charging-history.html"><small>Anterior</small>Historial de carga</a><a href="costs.html"><small>Siguiente</small>Costos, CFE y DAC</a></nav><!--/frame-->

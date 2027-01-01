@@ -23,10 +23,11 @@ JavaScript: no build step, no dependencies, no external requests.
 - `style.css`: the app's colours and measures, copied from its `ColorTokens.swift` and `ThemeMetrics.swift`:
   dark by default, light with the system, and a set for increased contrast. Text on amber is always navy.
   `docs.css` adds what the FAQ, the guides and What's new need.
-- `mark.svg`: the logo in the header of every page. Replace this file to change it everywhere; its size is
-  in `.mark i` in `style.css`. The favicons, `apple-touch-icon.png` and `og-2.png` are separate files.
-- `og-4.png`: the picture of a shared link, drawn by `scripts/make-og.py <app repo> og-4.png`. It says no version. Chat apps keep it by its address, so a
-  change needs a new name, in `og:image` and `twitter:image` of every page. `og.png` and `og-2.png` are the ones before: it stays for links already shared.
+- The logo: `scripts/make-brand.py <app repo>` writes `mark.svg`, `wordmark-light.svg`, `wordmark-dark.svg`, `favicon.ico`, `favicon.svg`, `favicon-32.png`,
+  `apple-touch-icon.png`, `mask-icon.svg` and the icons of `site.webmanifest` from the approved masters (`docs/marca/` of the app). Never edit them by hand.
+  Header sizes: `.mark` in `style.css`.
+- `og-5.png`: the picture of a shared link, drawn by `scripts/make-og.py <app repo> og-5.png`. It says no version. Chat apps keep it by its address, so a
+  change needs a new name, in `og:image` and `twitter:image` of every page. `og.png` to `og-4.png` are the ones before: they stay for links already shared.
 - `icons.svg`: the app's icons. `img/`: captures of the app with sample data, `name-language-scheme.webp`;
   `-s` are crops for tablets (up to 60rem) and `-xs` for phones (up to 30rem), small enough to be read there.
   `scripts/make-images.sh <app repo>` cuts most of them again; it says where each comes from.

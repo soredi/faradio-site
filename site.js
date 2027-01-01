@@ -45,7 +45,7 @@ addEventListener('DOMContentLoaded', () => {
     'docs/troubleshooting': ['The app’s messages, and what to do', 'Los mensajes de la app y qué hacer'], 'docs/release-notes': ['The first four versions', 'Las primeras cuatro versiones'],
     'docs/suggestions': ['How to write to us, and where we answer', 'Cómo escribirnos, y dónde respondemos'],
     'docs/dashcam': ['See the car’s videos and save the originals', 'Ve los videos del auto y guarda los originales'], 'docs/siri': ['What you can ask Siri, and what asks first', 'Lo que le puedes pedir a Siri, y lo que pregunta antes'], 'docs/apple-watch': ['What the watch shows and can do', 'Lo que el reloj muestra y puede hacer'],
-    'docs/widgets': ['Widgets and the charge on your Lock Screen', 'Widgets y la carga en la pantalla de bloqueo'], 'docs/orders': ['Read-only mode and the command log', 'Solo lectura y bitácora de comandos'],
+    'docs/widgets': ['Widgets and the charge on your Lock Screen', 'Widgets y la carga en la pantalla de bloqueo'], 'docs/ios-controls': ['Faradio in Control Center and on the Action button', 'Faradio en el Centro de control y el botón de acción'], 'docs/orders': ['Read-only mode and the command log', 'Solo lectura y bitácora de comandos'],
     'docs/garage': ['Open a HomeLink garage', 'Abre una cochera con HomeLink'], 'docs/by-hand': ['Entries by hand, drivers and tires', 'Registros a mano, conductores y llantas'],
     'docs/roadmap': ['What we plan to build', 'Lo que planeamos construir'],
   };

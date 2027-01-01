@@ -14,16 +14,19 @@
 <meta property="og:title" content="Widgets and the charge on your Lock Screen · Faradio">
 <meta property="og:description" content="How to add Faradio’s widgets on iPhone and iPad, what “Last seen” means, and how the charge on your Lock Screen updates.">
 <meta property="og:url" content="https://faradio.app/docs/widgets">
-<meta property="og:image" content="https://faradio.app/og-4.png">
+<meta property="og:image" content="https://faradio.app/og-5.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="A sample car on Faradio’s Overview, on a Mac and on an iPhone: 75%, 369 km, and the last 24 hours of battery drawn as a road.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://faradio.app/og-4.png">
+<meta name="twitter:image" content="https://faradio.app/og-5.png">
 <meta name="twitter:image:alt" content="A sample car on Faradio’s Overview, on a Mac and on an iPhone: 75%, 369 km, and the last 24 hours of battery drawn as a road.">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="mask-icon" href="../mask-icon.svg" color="#161E2B">
+<link rel="manifest" href="../site.webmanifest">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../docs.css">
 <script src="../site.js"></script>
@@ -57,6 +60,7 @@
 <li><a href="orders.html"><span class="L" lang="en">Orders from this device</span><span class="L" lang="es-MX">Órdenes desde este dispositivo</span></a></li>
 <li><a href="garage.html"><span class="L" lang="en">Open your garage</span><span class="L" lang="es-MX">Abre tu cochera</span></a></li>
 <li><a href="widgets.html" aria-current="page"><span class="L" lang="en">Widgets and the Lock Screen</span><span class="L" lang="es-MX">Widgets y pantalla de bloqueo</span></a></li>
+<li><a href="ios-controls.html"><span class="L" lang="en">Control Center and Action button</span><span class="L" lang="es-MX">Centro de control y botón de acción</span></a></li>
 <li><a href="siri.html"><span class="L" lang="en">Siri and Shortcuts</span><span class="L" lang="es-MX">Siri y Atajos</span></a></li>
 <li><a href="alerts-maintenance.html"><span class="L" lang="en">Alerts and maintenance</span><span class="L" lang="es-MX">Avisos y mantenimiento</span></a></li>
 <li><a href="usage.html"><span class="L" lang="en">Usage counter</span><span class="L" lang="es-MX">Contador de uso</span></a></li>
@@ -104,49 +108,111 @@
 </div>
 <main id="main" tabindex="-1">
 <article class="L" lang="en">
-<h1>Widgets and the charge on your Lock Screen</h1>
-<p class="lede"><strong class="testing">In testing</strong> Your car on the Home Screen and the Lock Screen of iPhone and iPad, and a Live Activity while it charges. They come in the TestFlight copy since version 0.74.0, on every plan. We haven’t seen them on a real device yet.</p>
-<!--frame--><p class="applies">Applies to version 0.77.0. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#add">Add a widget</a></li><li><a href="#age">Why it says “Last seen”</a></li><li><a href="#charge">The charge, on the Lock Screen</a></li></ul></div></details></nav><!--/frame-->
+<h1>Widgets and the Lock Screen</h1>
+<p class="lede"><strong class="testing">In testing</strong> Widgets for iPhone and iPad that you set up: the car, what each one shows, and the car’s model and color. Also buttons, Lock Screen widgets and the charge live. On every plan, Free included. We haven’t confirmed the new options and buttons on a real device.</p>
+<!--frame--><p class="applies">Applies to version 0.81.0. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#add">Add a widget</a></li><li><a href="#setup">Set it up</a></li><li><a href="#color">The car’s look</a></li><li><a href="#buttons">Buttons</a></li><li><a href="#lock">On the Lock Screen</a></li><li><a href="#age">Why the data has a time</a></li><li><a href="#charge">The charge, on the Lock Screen</a></li><li class="dashed"><a href="#mac">On the Mac</a></li></ul></div></details></nav><!--/frame-->
 <h2 id="add">Add a widget</h2>
 <ol class="steps">
 <li>Open Faradio once and sign in. The widget shows what the app leaves written.</li>
 <li><b>Home Screen:</b> touch and hold an empty spot, then <b>Edit &gt; Add Widget</b> and choose Faradio.</li>
-<li><b>Lock Screen:</b> touch and hold it, then <b>Customize</b>, and add Faradio.</li>
+<li><b>Lock Screen:</b> touch and hold it, then <b>Customize</b>, and tap the space above or below the clock.</li>
 </ol>
-<p>There are six sizes: small, medium and large on the Home Screen, and circle, rectangle and line on the Lock Screen.</p>
-<p>With several cars, touch and hold the widget, choose <b>Edit Widget</b> and pick the car. With none chosen, it is the one open in Faradio. Tapping a widget opens that car.</p>
-<h2 id="age">Why it says “Last seen”</h2>
-<p>A widget doesn’t contact your car, wake it or use up readings. It shows the last reading the app saw. When that reading is more than 15 minutes old, or 5 if the car was moving, it says <b>Last seen</b> and tells it in the past. Open Faradio to bring it up to date.</p>
-<p>It shows no location and sends no orders. If it asks you to sign in or to open Faradio, do that once on that device.</p>
+<p>The gallery shows a sample car. Yours appears once the widget is placed. Widgets you already had stay as they were until you edit them.</p>
+<h2 id="setup">Set it up</h2>
+<p>Touch and hold the widget and choose <b>Edit Widget</b>.</p>
+<ul>
+<li><b>Car.</b> With none chosen, it is the one open in Faradio.</li>
+<li><b>Show.</b> Battery, range, charging (time left and power while it charges, the limit the rest of the time), locks and doors, cabin, Sentry or tire pressure. <b>The usual</b> is the look with a bit of everything.</li>
+<li><b>Lines.</b> Up to two more things in a medium widget, up to four in a large one.</li>
+</ul>
+<h2 id="color">The car’s look</h2>
+<p><b>As my car</b> uses the picture that Faradio has of your car. You can also choose Model 3, Y, S, X or Cybertruck and any of nineteen colors: then it is Faradio’s own drawing, not a photo. It changes only that widget, so you can have two colors side by side.</p>
+<figure class="shot"><div class="win"><picture><img src="../img/widget-colors-en.webp" width="1400" height="344" loading="lazy" decoding="async" alt="Two medium widgets of the same sample car, each with its own color: a red car on a light widget and a blue car on a dark one. Both say 68%, 335 km, charging, about 1 h 4 min to 80%, reading from 7:13 a.m., car locked."></picture></div><figcaption>The same sample car, drawn in two colors.</figcaption></figure>
+<h2 id="buttons">Buttons</h2>
+<p>The <b>Shortcuts</b> widget has four buttons of your choice.</p>
+<div class="scroll" role="region" tabindex="0" aria-label="Button">
+<table>
+<thead><tr><th scope="col">Button</th><th scope="col">What one tap does on iPhone and iPad</th></tr></thead>
+<tbody>
+<tr><th scope="row">Climate on or off, lock, flash lights</th><td>Sent from the widget, with the device unlocked</td></tr>
+<tr><th scope="row">Unlock, trunk, frunk, charge port</th><td>Opens Faradio at that control, where it asks as always</td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>A button with an arrow opens Faradio. Nothing that opens your car is sent with one tap.</li>
+<li>With read-only mode on, without the plan for that control or signed out, the button opens Faradio and it says why.</li>
+<li>“Accepted” means the car took the order. “No answer” means it may have been done: check in Faradio before you repeat it.</li>
+<li>Every order sent this way is in the <a href="orders.html">command log</a>.</li>
+</ul>
+<figure class="shot"><div class="win"><picture><img src="../img/widget-buttons-en.webp" width="640" height="670" loading="lazy" decoding="async" alt="A large Shortcuts widget with a red sample car, 68% and 335 km, and four buttons: Climate on, Lock, Flash lights and Trunk. Trunk has an arrow because it opens Faradio."></picture></div><figcaption>Four buttons of your choice, with a sample car.</figcaption></figure>
+<h2 id="lock">On the Lock Screen</h2>
+<p>Five to choose from: <b>Your car</b>, <b>Battery and range</b>, <b>Charging</b>, <b>Car state</b> and <b>Shortcut</b>. A Shortcut there only opens Faradio; it never sends anything. While your phone is locked, iOS can hide the locks and Sentry, as you have set it.</p>
+<figure class="shot"><div class="win"><picture><img src="../img/widget-lock-en.webp" width="1100" height="363" loading="lazy" decoding="async" alt="Lock Screen widgets with a sample car, as circles and rectangles: battery and range, charging with the time left, locks and cabin, and a shortcut to turn the climate on that says Open Faradio."></picture></div><figcaption>Lock Screen widgets with a sample car.</figcaption></figure>
+<p>Buttons for Control Center and the Action button are in <a href="ios-controls.html">their own guide</a>.</p>
+<h2 id="age">Why the data has a time</h2>
+<p>A widget doesn’t contact your car, wake it or use up readings. It shows the last thing the app read, with its time, and iOS decides when to draw it again, so it can take a while to change. A reading more than 15 minutes old, or 5 if the car was moving, is told in the past. Open Faradio for a new one. Widgets never show the car’s location.</p>
 <h2 id="charge">The charge, on the Lock Screen</h2>
 <p>Open Faradio while the car is charging. A Live Activity appears on the Lock Screen and, on iPhones that have it, in the Dynamic Island, with the battery and the limit, when it should end, the power, the energy added and, if you saved a rate, an estimated cost. It ends with the charge.</p>
-<div class="call warn"><svg class="ic" aria-hidden="true"><use href="../icons.svg#warn"/></svg><div><p>It updates only while Faradio can run. After 15 minutes without a reading it says so and stops counting. If you close it, it comes back with the next charge.</p></div></div>
-<p>On the watch face there is also a <a href="apple-watch.html#complication">complication</a>.</p>
-<!--frame--><aside class="ask" aria-label="Help"><div><h2>Quick answers</h2><ul><li><a href="../faq.html#widgets">How do I add the widget?</a></li><li><a href="../faq.html#widget-last-seen">Why does my widget say “Last seen”?</a></li><li><a href="../faq.html#activity-stops">Why does the charge on my Lock Screen stop updating?</a></li></ul></div><div><h2>Still have a question?</h2><p>Write to <a href="mailto:support@faradio.app">support@faradio.app</a>. If you have an account, add its code.</p><p>About security: <a href="mailto:security@faradio.app">security@faradio.app</a>. About privacy: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
-<!--frame--><nav class="pn" aria-label="Previous and next guide"><a href="garage.html"><small>Previous</small>Open your garage</a><a href="siri.html"><small>Next</small>Siri and Shortcuts</a></nav><!--/frame-->
+<div class="call warn"><svg class="ic" aria-hidden="true"><use href="../icons.svg#warn"/></svg><div><p>It updates only while Faradio can run. After 15 minutes without a reading it says so and stops counting. <strong class="planned">Planned</strong> Updating it with Faradio closed, from Meter.</p></div></div>
+<h2 id="mac">On the Mac <strong class="planned">Planned</strong></h2>
+<p>Widgets for the Mac desktop and Notification Center are coming. You can’t add them yet. On the watch face there are <a href="apple-watch.html#complication">complications</a>.</p>
+<!--frame--><aside class="ask" aria-label="Help"><div><h2>Quick answers</h2><ul><li><a href="../faq.html#widgets">How do I add the widget?</a></li><li><a href="../faq.html#widget-show">How do I choose what my widget shows?</a></li><li><a href="../faq.html#widget-color">Can I change the car’s color in the widget?</a></li><li><a href="../faq.html#widget-button">Why does a button open the app instead of unlocking?</a></li><li><a href="../faq.html#widget-last-seen">Why is the widget’s data a few minutes old?</a></li><li><a href="../faq.html#mac-widgets">Where are the Mac widgets?</a></li><li><a href="../faq.html#activity-stops">Why does the charge on my Lock Screen stop updating?</a></li></ul></div><div><h2>Still have a question?</h2><p>Write to <a href="mailto:support@faradio.app">support@faradio.app</a>. If you have an account, add its code.</p><p>About security: <a href="mailto:security@faradio.app">security@faradio.app</a>. About privacy: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
+<!--frame--><nav class="pn" aria-label="Previous and next guide"><a href="garage.html"><small>Previous</small>Open your garage</a><a href="ios-controls.html"><small>Next</small>Control Center and Action button</a></nav><!--/frame-->
 </article>
 
 <article class="L" lang="es-MX">
-<h1>Widgets y la carga en la pantalla de bloqueo</h1>
-<p class="lede"><strong class="testing">En pruebas</strong> Tu auto en la pantalla de inicio y la de bloqueo del iPhone y el iPad, y una actividad en vivo mientras carga. Vienen en la copia de TestFlight desde la versión 0.74.0, en todos los planes. Todavía no las hemos visto en un dispositivo real.</p>
-<!--frame--><p class="applies">Vale para la versión 0.77.0. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#add">Agrega un widget</a></li><li><a href="#age">Por qué dice “Lo último”</a></li><li><a href="#charge">La carga, en la pantalla de bloqueo</a></li></ul></div></details></nav><!--/frame-->
+<h1>Widgets y pantalla de bloqueo</h1>
+<p class="lede"><strong class="testing">En pruebas</strong> Widgets para iPhone y iPad que tú configuras: el auto, qué muestra cada uno, y el modelo y color del auto. También botones, widgets de pantalla de bloqueo y la carga en vivo. En todos los planes, Free incluido. Todavía no hemos confirmado las opciones nuevas y los botones en un dispositivo real.</p>
+<!--frame--><p class="applies">Vale para la versión 0.81.0. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#add">Agrega un widget</a></li><li><a href="#setup">Configúralo</a></li><li><a href="#color">Cómo se ve el auto</a></li><li><a href="#buttons">Botones</a></li><li><a href="#lock">En la pantalla de bloqueo</a></li><li><a href="#age">Por qué el dato tiene hora</a></li><li><a href="#charge">La carga, en la pantalla de bloqueo</a></li><li class="dashed"><a href="#mac">En la Mac</a></li></ul></div></details></nav><!--/frame-->
 <h2 id="es-add">Agrega un widget</h2>
 <ol class="steps">
 <li>Abre Faradio una vez e inicia sesión. El widget muestra lo que la app deja escrito.</li>
 <li><b>Pantalla de inicio:</b> mantén presionado un lugar vacío, luego <b>Editar &gt; Agregar widget</b> y elige Faradio.</li>
-<li><b>Pantalla de bloqueo:</b> mantenla presionada, luego <b>Personalizar</b>, y agrega Faradio.</li>
+<li><b>Pantalla de bloqueo:</b> mantenla presionada, luego <b>Personalizar</b>, y toca el espacio arriba o abajo del reloj.</li>
 </ol>
-<p>Hay seis tamaños: chico, mediano y grande en la pantalla de inicio, y círculo, rectángulo y línea en la de bloqueo.</p>
-<p>Con varios autos, mantén presionado el widget, elige <b>Editar widget</b> y escoge el auto. Si no eliges, es el que está abierto en Faradio. Al tocar un widget se abre ese auto.</p>
-<h2 id="es-age">Por qué dice “Lo último”</h2>
-<p>Un widget no contacta a tu auto, no lo despierta ni gasta lecturas. Muestra la última lectura que vio la app. Cuando esa lectura tiene más de 15 minutos, o 5 si el auto se movía, dice <b>Lo último</b> y lo cuenta en pasado. Abre Faradio para ponerlo al día.</p>
-<p>No muestra ubicación ni manda órdenes. Si te pide iniciar sesión o abrir Faradio, hazlo una vez en ese dispositivo.</p>
+<p>La galería muestra un auto de ejemplo. El tuyo aparece al colocar el widget. Los widgets que ya tenías siguen igual hasta que los edites.</p>
+<h2 id="es-setup">Configúralo</h2>
+<p>Mantén presionado el widget y elige <b>Editar widget</b>.</p>
+<ul>
+<li><b>Auto.</b> Si no eliges, es el que está abierto en Faradio.</li>
+<li><b>Mostrar.</b> Batería, autonomía, carga (tiempo restante y potencia mientras carga, el límite el resto del tiempo), seguros y puertas, cabina, Centinela o presión de llantas. <b>Lo de siempre</b> es el aspecto con un poco de todo.</li>
+<li><b>Líneas.</b> Hasta dos cosas más en un widget mediano, hasta cuatro en uno grande.</li>
+</ul>
+<h2 id="es-color">Cómo se ve el auto</h2>
+<p><b>Como mi auto</b> usa la imagen que Faradio tiene de tu auto. También puedes elegir Model 3, Y, S, X o Cybertruck y cualquiera de diecinueve colores: entonces es un dibujo propio de Faradio, no una foto. Solo cambia ese widget, así que puedes tener dos colores lado a lado.</p>
+<figure class="shot"><div class="win"><picture><img src="../img/widget-colors-es.webp" width="1400" height="344" loading="lazy" decoding="async" alt="Dos widgets medianos del mismo auto de ejemplo, cada uno con su color: un auto rojo en un widget claro y uno azul en uno oscuro. Los dos dicen 68%, 335 km, cargando, cerca de 1 h 4 min para el 80%, la hora de la lectura y que el auto tiene seguros."></picture></div><figcaption>El mismo auto de ejemplo, dibujado en dos colores.</figcaption></figure>
+<h2 id="es-buttons">Botones</h2>
+<p>El widget <b>Atajos</b> tiene cuatro botones que tú eliges.</p>
+<div class="scroll" role="region" tabindex="0" aria-label="Botón">
+<table>
+<thead><tr><th scope="col">Botón</th><th scope="col">Qué hace un toque en iPhone y iPad</th></tr></thead>
+<tbody>
+<tr><th scope="row">Encender o apagar el clima, cerrar, destellar luces</th><td>Se envía desde el widget, con el dispositivo desbloqueado</td></tr>
+<tr><th scope="row">Abrir seguros, cajuela, frunk, puerto de carga</th><td>Abre Faradio en ese control, donde pregunta como siempre</td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>Un botón con flecha abre Faradio. Nada que abra tu auto se envía con un toque.</li>
+<li>Con el modo de solo lectura, sin el plan de ese control o sin sesión, el botón abre Faradio y dice por qué.</li>
+<li>«Aceptado» significa que el auto tomó la orden. «Sin respuesta» significa que quizá se hizo: revisa en Faradio antes de repetirla.</li>
+<li>Cada orden enviada así queda en la <a href="orders.html">bitácora de comandos</a>.</li>
+</ul>
+<figure class="shot"><div class="win"><picture><img src="../img/widget-buttons-es.webp" width="640" height="670" loading="lazy" decoding="async" alt="Un widget grande de Atajos con un auto de ejemplo rojo, 68% y 335 km, y cuatro botones: encender el clima, cerrar, destellar luces y cajuela. La cajuela tiene una flecha porque abre Faradio."></picture></div><figcaption>Cuatro botones que tú eliges, con un auto de ejemplo.</figcaption></figure>
+<h2 id="es-lock">En la pantalla de bloqueo</h2>
+<p>Cinco para elegir: <b>Tu auto</b>, <b>Batería y autonomía</b>, <b>Carga</b>, <b>Estado del auto</b> y <b>Atajo</b>. Un atajo ahí solo abre Faradio; nunca envía nada. Con el teléfono bloqueado, iOS puede ocultar los seguros y el Centinela, como lo tengas configurado.</p>
+<figure class="shot"><div class="win"><picture><img src="../img/widget-lock-es.webp" width="1100" height="363" loading="lazy" decoding="async" alt="Widgets de pantalla de bloqueo con un auto de ejemplo, en círculos y rectángulos: batería y autonomía, carga con el tiempo restante, seguros y cabina, y un atajo para encender el clima que dice Abre Faradio."></picture></div><figcaption>Widgets de pantalla de bloqueo con un auto de ejemplo.</figcaption></figure>
+<p>Los botones del Centro de control y del botón de acción están en <a href="ios-controls.html">su propia guía</a>.</p>
+<h2 id="es-age">Por qué el dato tiene hora</h2>
+<p>Un widget no contacta a tu auto, no lo despierta ni gasta lecturas. Muestra lo último que leyó la app, con su hora, e iOS decide cuándo volver a dibujarlo, así que puede tardar en cambiar. Una lectura de más de 15 minutos, o 5 si el auto se movía, se cuenta en pasado. Abre Faradio para una nueva. Los widgets nunca muestran la ubicación del auto.</p>
 <h2 id="es-charge">La carga, en la pantalla de bloqueo</h2>
 <p>Abre Faradio mientras el auto carga. Aparece una actividad en vivo en la pantalla de bloqueo y, en los iPhone que la tienen, en la Dynamic Island, con la batería y el límite, a qué hora debería terminar, la potencia, la energía agregada y, si guardaste una tarifa, un costo estimado. Termina con la carga.</p>
-<div class="call warn"><svg class="ic" aria-hidden="true"><use href="../icons.svg#warn"/></svg><div><p>Se actualiza solo mientras Faradio puede correr. Tras 15 minutos sin lectura lo dice y deja de contar. Si la cierras, vuelve con la siguiente carga.</p></div></div>
-<p>En la carátula del reloj también hay una <a href="apple-watch.html#complication">complicación</a>.</p>
-<!--frame--><aside class="ask" aria-label="Ayuda"><div><h2>Respuestas rápidas</h2><ul><li><a href="../faq.html#widgets">¿Cómo agrego el widget?</a></li><li><a href="../faq.html#widget-last-seen">¿Por qué mi widget dice “Lo último”?</a></li><li><a href="../faq.html#activity-stops">¿Por qué deja de actualizarse la carga en mi pantalla de bloqueo?</a></li></ul></div><div><h2>¿Todavía tienes una pregunta?</h2><p>Escribe a <a href="mailto:support@faradio.app">support@faradio.app</a>. Si tienes una cuenta, agrega su código.</p><p>Sobre seguridad: <a href="mailto:security@faradio.app">security@faradio.app</a>. Sobre privacidad: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
-<!--frame--><nav class="pn" aria-label="Guía anterior y siguiente"><a href="garage.html"><small>Anterior</small>Abre tu cochera</a><a href="siri.html"><small>Siguiente</small>Siri y Atajos</a></nav><!--/frame-->
+<div class="call warn"><svg class="ic" aria-hidden="true"><use href="../icons.svg#warn"/></svg><div><p>Se actualiza solo mientras Faradio puede correr. Tras 15 minutos sin lectura lo dice y deja de contar. <strong class="planned">Planeado</strong> Actualizarla con Faradio cerrado, desde Meter.</p></div></div>
+<h2 id="es-mac">En la Mac <strong class="planned">Planeado</strong></h2>
+<p>Los widgets para el escritorio y el Centro de notificaciones de la Mac vienen después. Todavía no puedes agregarlos. En la carátula del reloj hay <a href="apple-watch.html#complication">complicaciones</a>.</p>
+<!--frame--><aside class="ask" aria-label="Ayuda"><div><h2>Respuestas rápidas</h2><ul><li><a href="../faq.html#widgets">¿Cómo agrego el widget?</a></li><li><a href="../faq.html#widget-show">¿Cómo elijo qué muestra mi widget?</a></li><li><a href="../faq.html#widget-color">¿Puedo cambiar el color del auto en el widget?</a></li><li><a href="../faq.html#widget-button">¿Por qué un botón abre la app en vez de quitar los seguros?</a></li><li><a href="../faq.html#widget-last-seen">¿Por qué el dato del widget es de hace unos minutos?</a></li><li><a href="../faq.html#mac-widgets">¿Dónde están los widgets de la Mac?</a></li><li><a href="../faq.html#activity-stops">¿Por qué deja de actualizarse la carga en mi pantalla de bloqueo?</a></li></ul></div><div><h2>¿Todavía tienes una pregunta?</h2><p>Escribe a <a href="mailto:support@faradio.app">support@faradio.app</a>. Si tienes una cuenta, agrega su código.</p><p>Sobre seguridad: <a href="mailto:security@faradio.app">security@faradio.app</a>. Sobre privacidad: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
+<!--frame--><nav class="pn" aria-label="Guía anterior y siguiente"><a href="garage.html"><small>Anterior</small>Abre tu cochera</a><a href="ios-controls.html"><small>Siguiente</small>Centro de control y botón de acción</a></nav><!--/frame-->
 </article>
 </main>
 </div>
