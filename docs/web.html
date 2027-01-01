@@ -54,6 +54,7 @@
 <li><a href="overview.html"><span class="L" lang="en">Overview, last drive, month</span><span class="L" lang="es-MX">Resumen, último viaje y mes</span></a></li>
 <li><a href="screens.html"><span class="L" lang="en">Every screen</span><span class="L" lang="es-MX">Todas las pantallas</span></a></li>
 <li><a href="controls.html"><span class="L" lang="en">Controls and remote start</span><span class="L" lang="es-MX">Controles y arranque remoto</span></a></li>
+<li><a href="siri.html"><span class="L" lang="en">Siri and Shortcuts</span><span class="L" lang="es-MX">Siri y Atajos</span></a></li>
 <li><a href="alerts-maintenance.html"><span class="L" lang="en">Alerts and maintenance</span><span class="L" lang="es-MX">Avisos y mantenimiento</span></a></li>
 <li><a href="usage.html"><span class="L" lang="en">Usage counter</span><span class="L" lang="es-MX">Contador de uso</span></a></li>
 <li><a href="dashcam.html"><span class="L" lang="en">Dashcam: the car’s videos</span><span class="L" lang="es-MX">Dashcam: los videos del auto</span></a></li>
@@ -101,7 +102,7 @@
 <article class="L" lang="en">
 <h1>Your car in a browser</h1>
 <p class="lede"><strong class="testing">In testing</strong> See your car at app.faradio.app and, if you allow it, send it commands. It works today for the people testing Faradio by invitation.</p>
-<!--frame--><p class="applies">Applies to version 0.61.2. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#demo">Try the demo</a></li><li><a href="#need">What each plan gives you</a></li><li><a href="#sign-in">Turn it on and sign in</a></li><li><a href="#see">What you see</a></li><li><a href="#approve">Approve a browser for commands</a></li><li><a href="#commands">What an approved browser can do</a></li><li><a href="#delicate">Allow delicate commands</a></li><li><a href="#map">The map</a></li><li><a href="#close">Close a browser</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Applies to version 0.72.0. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#demo">Try the demo</a></li><li><a href="#need">What each plan gives you</a></li><li><a href="#sign-in">Turn it on and sign in</a></li><li><a href="#see">What you see</a></li><li><a href="#approve">Approve a browser for commands</a></li><li><a href="#commands">What an approved browser can do</a></li><li><a href="#delicate">Allow delicate commands</a></li><li><a href="#map">The map</a></li><li><a href="#close">Close a browser</a></li></ul></div></details></nav><!--/frame-->
 <h2 id="demo">Try the demo</h2>
 <p>Open <a href="https://app.faradio.app/#/demo">app.faradio.app/#/demo</a>. It has four invented cars with an invented year of trips and charges. There is no account and no real car, and nothing you press leaves the page. The yellow bar always says that it is sample data.</p>
 <h2 id="need">What each plan gives you</h2>
@@ -112,7 +113,7 @@
 <tr><th scope="row">See the car</th><td><span aria-hidden="true" class="yes">✓</span><span class="vh">Yes</span></td><td><span aria-hidden="true" class="yes">✓</span><span class="vh">Yes</span></td></tr>
 <tr><th scope="row">Readings</th><td>Two a day, up to 30 a month</td><td>Live</td></tr>
 <tr><th scope="row">Where it is</th><td><span aria-hidden="true" class="no">–</span><span class="vh">No</span></td><td>If you allow it</td></tr>
-<tr><th scope="row">Commands</th><td><span aria-hidden="true" class="no">–</span><span class="vh">No</span></td><td>From a browser you approve</td></tr>
+<tr><th scope="row">Commands, from a browser you approve</th><td>The ones of Free: locks, climate, temperature, charging and its limit, and waking the car</td><td>All the ones below</td></tr>
 </tbody>
 </table>
 </div>
@@ -131,7 +132,7 @@
 <div class="call plan"><svg class="ic" aria-hidden="true"><use href="../icons.svg#clock"/></svg><div><p><strong class="planned">Planned</strong> Your trips, costs and battery in the browser. Today they are only in the app; the demo shows them with invented data.</p></div></div>
 <p>The car’s videos aren’t here either: the page can’t read the car’s USB drive. Use <a href="dashcam.html">Dashcam</a> on a Mac, iPhone or iPad.</p>
 <h2 id="approve">Approve a browser for commands</h2>
-<p>From Trace up. A browser only looks until you approve it in the Mac app.</p>
+<p>On every plan. A browser only looks until you approve it in the Mac app.</p>
 <ol class="steps">
 <li>On the web page, ask for permission to send commands. It shows a code of 12 characters.</li>
 <li>Open the page’s link on your Mac, or open <b>Settings &gt; Security &gt; Commands from a browser</b> and type the code.</li>
@@ -152,6 +153,7 @@
 </tbody>
 </table>
 </div>
+<p>On Free, an approved browser sends locking, climate and its temperature, starting and stopping a charge, its limit and waking the car. It can also unlock, if you allow delicate commands. The others show a lock and the plan that has them.</p>
 <p>Flashing the lights and the climate are confirmed on a real car. <strong class="untested">Not confirmed on a real car</strong> The other commands from a browser.</p>
 <p>The horn, stopping a charge and waking the car ask you to confirm. A command doesn’t wake a sleeping car by itself: wake it first. There is a limit of commands per minute and per day. For now, Model S and Model X made before 2021 can’t receive commands from a browser. Remote start, defrost, the climate modes and media aren’t in the browser: use <a href="controls.html">the app</a>.</p>
 <div class="call plan"><svg class="ic" aria-hidden="true"><use href="../icons.svg#clock"/></svg><div><p><strong class="planned">Planned</strong> Every control of the app, in the browser too. The ones that open the car or let it be driven would ask for a passkey each time.</p></div></div>
@@ -175,14 +177,14 @@
 <li><b>All of them</b>: turn off Web access.</li>
 </ul>
 <div class="call warn"><svg class="ic" aria-hidden="true"><use href="../icons.svg#warn"/></svg><div><p>If you lose a phone or a computer, close its browser and remove its passkey in the app.</p></div></div>
-<!--frame--><aside class="ask" aria-label="Help"><div><h2>Quick answers</h2><ul><li><a href="../faq.html#web">Can I see my car in a browser?</a></li><li><a href="../faq.html#web-free">What does the browser do on Free?</a></li><li><a href="../faq.html#web-delicate">Can a browser unlock or open the car?</a></li></ul></div><div><h2>Still have a question?</h2><p>Write to <a href="mailto:support@faradio.app">support@faradio.app</a>. If you have an account, add its code.</p><p>About security: <a href="mailto:security@faradio.app">security@faradio.app</a>. About privacy: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
+<!--frame--><aside class="ask" aria-label="Help"><div><h2>Quick answers</h2><ul><li><a href="../faq.html#web">Can I see my car in a browser?</a></li><li><a href="../faq.html#web-free">Can I use Faradio from a browser on the Free plan?</a></li><li><a href="../faq.html#web-delicate">Can a browser unlock or open the car?</a></li></ul></div><div><h2>Still have a question?</h2><p>Write to <a href="mailto:support@faradio.app">support@faradio.app</a>. If you have an account, add its code.</p><p>About security: <a href="mailto:security@faradio.app">security@faradio.app</a>. About privacy: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
 <!--frame--><nav class="pn" aria-label="Previous and next guide"><a href="account.html"><small>Previous</small>Account code and nickname</a><a href="service.html"><small>Next</small>Your Faradio account</a></nav><!--/frame-->
 </article>
 
 <article class="L" lang="es-MX">
 <h1>Tu auto en un navegador</h1>
 <p class="lede"><strong class="testing">En pruebas</strong> Ve tu auto en app.faradio.app y, si lo permites, mándale comandos. Hoy funciona para quienes prueban Faradio por invitación.</p>
-<!--frame--><p class="applies">Vale para la versión 0.61.2. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#demo">Prueba la demostración</a></li><li><a href="#need">Lo que te da cada plan</a></li><li><a href="#sign-in">Actívalo y entra</a></li><li><a href="#see">Lo que ves</a></li><li><a href="#approve">Aprueba un navegador para enviar comandos</a></li><li><a href="#commands">Lo que puede un navegador aprobado</a></li><li><a href="#delicate">Permite los comandos delicados</a></li><li><a href="#map">El mapa</a></li><li><a href="#close">Cierra un navegador</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Vale para la versión 0.72.0. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#demo">Prueba la demostración</a></li><li><a href="#need">Lo que te da cada plan</a></li><li><a href="#sign-in">Actívalo y entra</a></li><li><a href="#see">Lo que ves</a></li><li><a href="#approve">Aprueba un navegador para enviar comandos</a></li><li><a href="#commands">Lo que puede un navegador aprobado</a></li><li><a href="#delicate">Permite los comandos delicados</a></li><li><a href="#map">El mapa</a></li><li><a href="#close">Cierra un navegador</a></li></ul></div></details></nav><!--/frame-->
 <h2 id="es-demo">Prueba la demostración</h2>
 <p>Abre <a href="https://app.faradio.app/#/demo">app.faradio.app/#/demo</a>. Tiene cuatro autos inventados con un año inventado de viajes y cargas. No hay cuenta ni auto real, y nada de lo que oprimas sale de la página. La barra amarilla siempre dice que los datos son de ejemplo.</p>
 <h2 id="es-need">Lo que te da cada plan</h2>
@@ -193,7 +195,7 @@
 <tr><th scope="row">Ver el auto</th><td><span aria-hidden="true" class="yes">✓</span><span class="vh">Sí</span></td><td><span aria-hidden="true" class="yes">✓</span><span class="vh">Sí</span></td></tr>
 <tr><th scope="row">Lecturas</th><td>Dos al día, hasta 30 al mes</td><td>En vivo</td></tr>
 <tr><th scope="row">Dónde está</th><td><span aria-hidden="true" class="no">–</span><span class="vh">No</span></td><td>Si lo permites</td></tr>
-<tr><th scope="row">Comandos</th><td><span aria-hidden="true" class="no">–</span><span class="vh">No</span></td><td>Desde un navegador que apruebes</td></tr>
+<tr><th scope="row">Comandos, desde un navegador que apruebes</th><td>Los de Free: seguros, clima, temperatura, la carga y su límite, y despertar el auto</td><td>Todos los de abajo</td></tr>
 </tbody>
 </table>
 </div>
@@ -212,7 +214,7 @@
 <div class="call plan"><svg class="ic" aria-hidden="true"><use href="../icons.svg#clock"/></svg><div><p><strong class="planned">Planeado</strong> Tus viajes, costos y batería en el navegador. Hoy están solo en la app; la demostración los enseña con datos inventados.</p></div></div>
 <p>Los videos del auto tampoco están aquí: la página no puede leer la memoria USB del auto. Usa <a href="dashcam.html">Dashcam</a> en una Mac, un iPhone o un iPad.</p>
 <h2 id="es-approve">Aprueba un navegador para enviar comandos</h2>
-<p>Desde Trace. Un navegador solo mira hasta que lo apruebas en la app para Mac.</p>
+<p>Con cualquier plan. Un navegador solo mira hasta que lo apruebas en la app para Mac.</p>
 <ol class="steps">
 <li>En la página web, pide permiso para enviar comandos. Te muestra un código de 12 caracteres.</li>
 <li>Abre el enlace de la página en tu Mac, o abre <b>Ajustes &gt; Seguridad &gt; Comandos desde un navegador</b> y escribe el código.</li>
@@ -233,6 +235,7 @@
 </tbody>
 </table>
 </div>
+<p>Con Free, un navegador aprobado puede poner los seguros, usar el clima y su temperatura, iniciar y detener una carga, cambiar su límite y despertar el auto. También puede quitar los seguros, si permites los comandos delicados. Los demás muestran un candado y el plan que los tiene.</p>
 <p>Destellar las luces y el clima están confirmados en un auto real. <strong class="untested">Sin confirmar en un auto real</strong> Los demás comandos desde un navegador.</p>
 <p>El claxon, detener una carga y despertar el auto piden confirmación. Un comando no despierta por sí solo a un auto dormido: despiértalo primero. Hay un límite de comandos por minuto y por día. Los Model S y Model X anteriores a 2021 por ahora no pueden recibir comandos desde un navegador. El arranque remoto, descongelar, los modos de clima y multimedia no están en el navegador: usa <a href="controls.html">la app</a>.</p>
 <div class="call plan"><svg class="ic" aria-hidden="true"><use href="../icons.svg#clock"/></svg><div><p><strong class="planned">Planeado</strong> Todos los controles de la app, también en el navegador. Los que abren el auto o dejan manejarlo pedirían una llave de acceso cada vez.</p></div></div>
@@ -256,7 +259,7 @@
 <li><b>Todos</b>: apaga Acceso web.</li>
 </ul>
 <div class="call warn"><svg class="ic" aria-hidden="true"><use href="../icons.svg#warn"/></svg><div><p>Si pierdes un teléfono o una computadora, cierra su navegador y quita su llave de acceso en la app.</p></div></div>
-<!--frame--><aside class="ask" aria-label="Ayuda"><div><h2>Respuestas rápidas</h2><ul><li><a href="../faq.html#web">¿Puedo ver mi auto en un navegador?</a></li><li><a href="../faq.html#web-free">¿Qué hace el navegador con Free?</a></li><li><a href="../faq.html#web-delicate">¿Un navegador puede abrir el auto?</a></li></ul></div><div><h2>¿Todavía tienes una pregunta?</h2><p>Escribe a <a href="mailto:support@faradio.app">support@faradio.app</a>. Si tienes una cuenta, agrega su código.</p><p>Sobre seguridad: <a href="mailto:security@faradio.app">security@faradio.app</a>. Sobre privacidad: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
+<!--frame--><aside class="ask" aria-label="Ayuda"><div><h2>Respuestas rápidas</h2><ul><li><a href="../faq.html#web">¿Puedo ver mi auto en un navegador?</a></li><li><a href="../faq.html#web-free">¿Puedo usar Faradio en un navegador con el plan Free?</a></li><li><a href="../faq.html#web-delicate">¿Un navegador puede abrir el auto?</a></li></ul></div><div><h2>¿Todavía tienes una pregunta?</h2><p>Escribe a <a href="mailto:support@faradio.app">support@faradio.app</a>. Si tienes una cuenta, agrega su código.</p><p>Sobre seguridad: <a href="mailto:security@faradio.app">security@faradio.app</a>. Sobre privacidad: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
 <!--frame--><nav class="pn" aria-label="Guía anterior y siguiente"><a href="account.html"><small>Anterior</small>Código de cuenta y apodo</a><a href="service.html"><small>Siguiente</small>Tu cuenta de Faradio</a></nav><!--/frame-->
 </article>
 </main>

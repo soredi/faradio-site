@@ -54,6 +54,7 @@
 <li><a href="overview.html"><span class="L" lang="en">Overview, last drive, month</span><span class="L" lang="es-MX">Resumen, último viaje y mes</span></a></li>
 <li><a href="screens.html"><span class="L" lang="en">Every screen</span><span class="L" lang="es-MX">Todas las pantallas</span></a></li>
 <li><a href="controls.html"><span class="L" lang="en">Controls and remote start</span><span class="L" lang="es-MX">Controles y arranque remoto</span></a></li>
+<li><a href="siri.html"><span class="L" lang="en">Siri and Shortcuts</span><span class="L" lang="es-MX">Siri y Atajos</span></a></li>
 <li><a href="alerts-maintenance.html"><span class="L" lang="en">Alerts and maintenance</span><span class="L" lang="es-MX">Avisos y mantenimiento</span></a></li>
 <li><a href="usage.html"><span class="L" lang="en">Usage counter</span><span class="L" lang="es-MX">Contador de uso</span></a></li>
 <li><a href="dashcam.html"><span class="L" lang="en">Dashcam: the car’s videos</span><span class="L" lang="es-MX">Dashcam: los videos del auto</span></a></li>
@@ -101,7 +102,7 @@
 <article class="L" lang="en">
 <h1>Charging history and its labels</h1>
 <p class="lede">A charge can be seen from start to finish, seen halfway or not seen at all. The label tells you which, so you know how far to trust each number.</p>
-<!--frame--><p class="applies">Applies to version 0.61.2. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#labels">The same charge, four ways</a></li><li><a href="#seen">Seen from start to finish</a></li><li><a href="#already-in-progress">Start not seen</a></li><li><a href="#inferred">Estimated</a></li><li><a href="#in-progress">In progress</a></li><li><a href="#energy">What the energy figure means</a></li><li><a href="#retention">Readings and history</a></li><li><a href="#change">What you can change</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Applies to version 0.72.0. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#labels">The same charge, four ways</a></li><li><a href="#seen">Seen from start to finish</a></li><li><a href="#already-in-progress">Start not seen</a></li><li><a href="#inferred">Estimated</a></li><li><a href="#in-progress">In progress</a></li><li><a href="#energy">What the energy figure means</a></li><li><a href="#retention">Readings and history</a></li><li><a href="#change">What you can change</a></li></ul></div></details></nav><!--/frame-->
 <h2 id="labels">The same charge, four ways</h2>
 <figure class="log">
 <ul>
@@ -129,7 +130,7 @@
 <p>This one is confirmed on a real car.</p>
 
 <h2 id="inferred">Estimated</h2>
-<p><strong class="untested">Not confirmed on a real car</strong> Nobody saw the charge. Faradio had one reading before and one after, and the battery had gone up by at least three points without driving. The app says <b>Estimated</b> and shows a window of time instead of exact hours. The energy is the car’s own counter when it is available. If not, it is worked out from the percentage.</p>
+<p><strong class="untested">Not confirmed on a real car</strong> Nobody saw the charge. Faradio had one reading before and one after, and the battery had gone up by at least three points without driving. The app says <b>Estimated</b> and shows a window of time instead of exact hours. The energy is the car’s own counter when it is available. If not, it is worked out from the percentage. <a href="screens.html#inferred">What ≈ means, also in trips</a>.</p>
 <p>A top-up of one or two points can go unnoticed.</p>
 
 <h2 id="in-progress">In progress</h2>
@@ -154,7 +155,7 @@
 <article class="L" lang="es-MX">
 <h1>Historial de carga y sus etiquetas</h1>
 <p class="lede">Una carga se puede ver de principio a fin, a medias o no verse. La etiqueta te dice cuál fue, para que sepas cuánto confiar en cada número.</p>
-<!--frame--><p class="applies">Vale para la versión 0.61.2. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#labels">La misma carga, de cuatro formas</a></li><li><a href="#seen">Vista de principio a fin</a></li><li><a href="#already-in-progress">Inicio no visto</a></li><li><a href="#inferred">Estimado</a></li><li><a href="#in-progress">En curso</a></li><li><a href="#energy">Qué significa la energía</a></li><li><a href="#retention">Lecturas e historial</a></li><li><a href="#change">Lo que puedes cambiar</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Vale para la versión 0.72.0. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#labels">La misma carga, de cuatro formas</a></li><li><a href="#seen">Vista de principio a fin</a></li><li><a href="#already-in-progress">Inicio no visto</a></li><li><a href="#inferred">Estimado</a></li><li><a href="#in-progress">En curso</a></li><li><a href="#energy">Qué significa la energía</a></li><li><a href="#retention">Lecturas e historial</a></li><li><a href="#change">Lo que puedes cambiar</a></li></ul></div></details></nav><!--/frame-->
 <h2 id="es-labels">La misma carga, de cuatro formas</h2>
 <figure class="log">
 <ul>
@@ -182,7 +183,7 @@
 <p>Este caso está confirmado en un auto real.</p>
 
 <h2 id="es-inferred">Estimado</h2>
-<p><strong class="untested">Sin confirmar en un auto real</strong> Nadie vio la carga. Faradio tenía una lectura de antes y otra de después, y la batería había subido al menos tres puntos sin que el auto se moviera. La app dice <b>Estimado</b> y muestra un intervalo en vez de horas exactas. La energía es la del contador del auto cuando está disponible. Si no, se calcula con el porcentaje.</p>
+<p><strong class="untested">Sin confirmar en un auto real</strong> Nadie vio la carga. Faradio tenía una lectura de antes y otra de después, y la batería había subido al menos tres puntos sin que el auto se moviera. La app dice <b>Estimado</b> y muestra un intervalo en vez de horas exactas. La energía es la del contador del auto cuando está disponible. Si no, se calcula con el porcentaje. <a href="screens.html#inferred">Qué significa ≈, también en los viajes</a>.</p>
 <p>Una carga de uno o dos puntos puede pasar inadvertida.</p>
 
 <h2 id="es-in-progress">En curso</h2>

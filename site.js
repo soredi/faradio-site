@@ -44,7 +44,7 @@ addEventListener('DOMContentLoaded', () => {
     'docs/export-backup': ['Take your history with you', 'Llévate tu historial'], 'docs/delete-data': ['Delete the history, the account or everything', 'Borra el historial, la cuenta o todo'],
     'docs/troubleshooting': ['The app’s messages, and what to do', 'Los mensajes de la app y qué hacer'], 'docs/release-notes': ['The first four versions', 'Las primeras cuatro versiones'],
     'docs/suggestions': ['How to write to us, and where we answer', 'Cómo escribirnos, y dónde respondemos'],
-    'docs/dashcam': ['See the car’s videos and save the originals', 'Ve los videos del auto y guarda los originales'], 'docs/apple-watch': ['What the watch shows and can do', 'Lo que el reloj muestra y puede hacer'],
+    'docs/dashcam': ['See the car’s videos and save the originals', 'Ve los videos del auto y guarda los originales'], 'docs/siri': ['What you can ask Siri, and what asks first', 'Lo que le puedes pedir a Siri, y lo que pregunta antes'], 'docs/apple-watch': ['What the watch shows and can do', 'Lo que el reloj muestra y puede hacer'],
     'docs/roadmap': ['What we plan to build', 'Lo que planeamos construir'],
   };
   const home = new URL(document.querySelector('.mark').href).pathname;

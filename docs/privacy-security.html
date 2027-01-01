@@ -54,6 +54,7 @@
 <li><a href="overview.html"><span class="L" lang="en">Overview, last drive, month</span><span class="L" lang="es-MX">Resumen, último viaje y mes</span></a></li>
 <li><a href="screens.html"><span class="L" lang="en">Every screen</span><span class="L" lang="es-MX">Todas las pantallas</span></a></li>
 <li><a href="controls.html"><span class="L" lang="en">Controls and remote start</span><span class="L" lang="es-MX">Controles y arranque remoto</span></a></li>
+<li><a href="siri.html"><span class="L" lang="en">Siri and Shortcuts</span><span class="L" lang="es-MX">Siri y Atajos</span></a></li>
 <li><a href="alerts-maintenance.html"><span class="L" lang="en">Alerts and maintenance</span><span class="L" lang="es-MX">Avisos y mantenimiento</span></a></li>
 <li><a href="usage.html"><span class="L" lang="en">Usage counter</span><span class="L" lang="es-MX">Contador de uso</span></a></li>
 <li><a href="dashcam.html"><span class="L" lang="en">Dashcam: the car’s videos</span><span class="L" lang="es-MX">Dashcam: los videos del auto</span></a></li>
@@ -101,7 +102,7 @@
 <article class="L" lang="en">
 <h1>Privacy and security</h1>
 <p class="lede">What Faradio does today, including what it doesn’t protect, and what goes through Faradio’s servers.</p>
-<!--frame--><p class="applies">Applies to version 0.61.2. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#where">Where each thing lives</a></li><li><a href="#limits">What isn’t protected</a></li><li><a href="#leaves">What leaves your Mac</a></li><li><a href="#soredi">What Faradio’s staff can see</a></li><li><a href="#commands">How commands are protected</a></li><li><a href="#web">Your car in a browser</a></li><li><a href="#account-changes">Changes to your account</a></li><li><a href="#hosted">Recording with your Mac off</a></li><li><a href="#delete">Delete your data</a></li><li><a href="#report">Found a security problem?</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Applies to version 0.72.0. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#where">Where each thing lives</a></li><li><a href="#limits">What isn’t protected</a></li><li><a href="#leaves">What leaves your Mac</a></li><li><a href="#soredi">What Faradio’s staff can see</a></li><li><a href="#commands">How commands are protected</a></li><li><a href="#web">Your car in a browser</a></li><li><a href="#account-changes">Changes to your account</a></li><li><a href="#hosted">Recording with your Mac off</a></li><li><a href="#delete">Delete your data</a></li><li><a href="#report">Found a security problem?</a></li></ul></div></details></nav><!--/frame-->
 <div class="call tip"><svg class="ic" aria-hidden="true"><use href="../icons.svg#info"/></svg><div><p>This is not the privacy notice. A lawyer is preparing the notice and the terms, which will be on this site before Faradio is offered to the public.</p></div></div>
 <h2 id="where">Where each thing lives</h2>
 <div class="scroll" role="region" tabindex="0" aria-label="Data">
@@ -150,11 +151,15 @@
 <h3 id="hosted-reads">What our servers do with the data</h3>
 <p>Our servers read live data in memory for a moment to encrypt it. The recorded history is stored encrypted.</p>
 <p>While it is connected, the service has a permission from Tesla to read your cars’ data. It also signs the commands you send from the app, from the watch through the iPhone, and from a browser you approved, and only the ones on a closed list.</p>
+<h3 id="live-owner">Live data, and a driver the owner allowed <strong class="testing">In testing</strong></h3>
+<p>Live data is off for a car until it is turned on, and only its owner can authorize it. It isn’t a recording. On Free it has no speed or location.</p>
+<p>An owner can also let a driver record the car. Before deciding, they see that it can include places, and that what is recorded belongs to the driver. They can take it back at any time. <a href="recording.html#owner">How it works</a>.</p>
 <h2 id="commands">How commands are protected</h2>
 <ul>
 <li>Each command is signed with a P-256 key, and the car checks the signature.</li>
 <li>A command leaves only after somebody presses a control. There are no automatic commands.</li>
 <li>Unlocking, opening the trunk, frunk or charge port, moving the windows, remote start, turning off Sentry or a climate mode, stopping a charge and finding the car ask you to confirm. The horn needs a long press.</li>
+<li>With <a href="siri.html">Siri and Shortcuts</a>, whatever opens the car and stopping a charge ask every time, also in an automation of yours. The answers never say where the car is.</li>
 <li>The trunk, frunk and windows are blocked while the car is moving. Faradio asks the car again just before it sends them.</li>
 <li>Remote start asks every time, works only from the apps for Mac, iPhone and iPad, and has a limit of twice a minute and 10 times a day. <a href="controls.html#remote-start">How it works</a>.</li>
 </ul>
@@ -189,7 +194,7 @@
 <article class="L" lang="es-MX">
 <h1>Privacidad y seguridad</h1>
 <p class="lede">Lo que hace Faradio hoy, incluido lo que no protege, y qué pasa por los servidores de Faradio.</p>
-<!--frame--><p class="applies">Vale para la versión 0.61.2. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#where">Dónde vive cada cosa</a></li><li><a href="#limits">Lo que no está protegido</a></li><li><a href="#leaves">Lo que sale de tu Mac</a></li><li><a href="#soredi">Lo que el personal de Faradio puede ver</a></li><li><a href="#commands">Cómo se protegen los comandos</a></li><li><a href="#web">Tu auto en un navegador</a></li><li><a href="#account-changes">Cambios en tu cuenta</a></li><li><a href="#hosted">Grabar con la Mac apagada</a></li><li><a href="#delete">Borra tus datos</a></li><li><a href="#report">¿Encontraste un problema de seguridad?</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Vale para la versión 0.72.0. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#where">Dónde vive cada cosa</a></li><li><a href="#limits">Lo que no está protegido</a></li><li><a href="#leaves">Lo que sale de tu Mac</a></li><li><a href="#soredi">Lo que el personal de Faradio puede ver</a></li><li><a href="#commands">Cómo se protegen los comandos</a></li><li><a href="#web">Tu auto en un navegador</a></li><li><a href="#account-changes">Cambios en tu cuenta</a></li><li><a href="#hosted">Grabar con la Mac apagada</a></li><li><a href="#delete">Borra tus datos</a></li><li><a href="#report">¿Encontraste un problema de seguridad?</a></li></ul></div></details></nav><!--/frame-->
 <div class="call tip"><svg class="ic" aria-hidden="true"><use href="../icons.svg#info"/></svg><div><p>Este no es el aviso de privacidad. Un abogado prepara el aviso y los términos, que estarán en este sitio antes de ofrecer Faradio al público.</p></div></div>
 <h2 id="es-where">Dónde vive cada cosa</h2>
 <div class="scroll" role="region" tabindex="0" aria-label="Dato">
@@ -238,11 +243,15 @@
 <h3 id="es-hosted-reads">Qué hacen nuestros servidores con los datos</h3>
 <p>Nuestros servidores leen los datos en vivo un instante en memoria para cifrarlos. El historial grabado se guarda cifrado.</p>
 <p>Mientras está conectado, el servicio tiene un permiso de Tesla para leer los datos de tus autos. También firma los comandos que envías desde la app, desde el reloj a través del iPhone y desde un navegador que aprobaste, y solo los de una lista cerrada.</p>
+<h3 id="es-live-owner">Los datos en vivo, y un conductor que el dueño autorizó <strong class="testing">En pruebas</strong></h3>
+<p>Los datos en vivo están apagados en un auto hasta que se encienden, y solo su dueño puede autorizarlos. No son una grabación. En Free no traen velocidad ni ubicación.</p>
+<p>Un dueño también puede permitir que un conductor grabe el auto. Antes de decidir ve que puede incluir lugares, y que lo grabado es del conductor. Puede quitar el permiso cuando quiera. <a href="recording.html#owner">Cómo funciona</a>.</p>
 <h2 id="es-commands">Cómo se protegen los comandos</h2>
 <ul>
 <li>Cada comando se firma con una llave P-256 y el auto revisa la firma.</li>
 <li>Un comando solo sale después de que alguien oprime un control. No hay comandos automáticos.</li>
 <li>Abrir los seguros, la cajuela, el frunk o el puerto de carga, mover las ventanas, el arranque remoto, apagar el Centinela o un modo de clima, detener una carga y encontrar el auto piden confirmación. El claxon necesita que lo mantengas presionado.</li>
+<li>Con <a href="siri.html">Siri y Atajos</a>, lo que abre el auto y detener una carga preguntan cada vez, también en una automatización tuya. Las respuestas nunca dicen dónde está el auto.</li>
 <li>La cajuela, el frunk y las ventanas se bloquean con el auto en movimiento. Faradio vuelve a preguntarle al auto justo antes de enviarlos.</li>
 <li>El arranque remoto pregunta cada vez, funciona solo desde las apps para Mac, iPhone y iPad, y tiene un límite de dos veces por minuto y 10 al día. <a href="controls.html#remote-start">Cómo funciona</a>.</li>
 </ul>

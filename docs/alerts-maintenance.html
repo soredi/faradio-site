@@ -54,6 +54,7 @@
 <li><a href="overview.html"><span class="L" lang="en">Overview, last drive, month</span><span class="L" lang="es-MX">Resumen, último viaje y mes</span></a></li>
 <li><a href="screens.html"><span class="L" lang="en">Every screen</span><span class="L" lang="es-MX">Todas las pantallas</span></a></li>
 <li><a href="controls.html"><span class="L" lang="en">Controls and remote start</span><span class="L" lang="es-MX">Controles y arranque remoto</span></a></li>
+<li><a href="siri.html"><span class="L" lang="en">Siri and Shortcuts</span><span class="L" lang="es-MX">Siri y Atajos</span></a></li>
 <li><a href="alerts-maintenance.html" aria-current="page"><span class="L" lang="en">Alerts and maintenance</span><span class="L" lang="es-MX">Avisos y mantenimiento</span></a></li>
 <li><a href="usage.html"><span class="L" lang="en">Usage counter</span><span class="L" lang="es-MX">Contador de uso</span></a></li>
 <li><a href="dashcam.html"><span class="L" lang="en">Dashcam: the car’s videos</span><span class="L" lang="es-MX">Dashcam: los videos del auto</span></a></li>
@@ -101,7 +102,7 @@
 <article class="L" lang="en">
 <h1>Alerts and maintenance</h1>
 <p class="lede">What Faradio can tell you about, when it stays quiet, and how it keeps your car’s service.</p>
-<!--frame--><p class="applies">Applies to version 0.61.2. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#on">Turn them on</a></li><li><a href="#list">What it can tell you</a></li><li><a href="#plug-in">Remind me to plug in</a></li><li><a href="#quiet">Quiet hours</a></li><li><a href="#maintenance">Maintenance</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Applies to version 0.72.0. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#on">Turn them on</a></li><li><a href="#list">What it can tell you</a></li><li><a href="#plug-in">Remind me to plug in</a></li><li><a href="#quiet">Quiet hours</a></li><li><a href="#maintenance">Maintenance</a></li></ul></div></details></nav><!--/frame-->
 <h2 id="on">Turn them on</h2>
 <ol class="steps">
 <li>Open <b>Settings &gt; Notifications</b> and press Allow notices…</li>
@@ -116,7 +117,7 @@
 <tbody>
 <tr><th scope="row">Charge reached its limit</th><td>At 100% or at the limit you set, once the car confirms it</td></tr>
 <tr><th scope="row">Charge stopped early, or unplugged</th><td>Before the limit, or the charger lost power</td></tr>
-<tr><th scope="row">Missing data</th><td>Readings stop arriving, and why. A sleeping car doesn’t count</td></tr>
+<tr><th scope="row">Missing data</th><td>Readings stop arriving, and why. A sleeping car doesn’t count. On Free there is no such alert, because its readings are far apart</td></tr>
 <tr><th scope="row">Low battery while parked</th><td>At the level you choose and not plugged in, except at the places you choose</td></tr>
 <tr><th scope="row">Something left open</th><td>A door, trunk, frunk or window, with nobody in the car</td></tr>
 <tr><th scope="row">Left unlocked</th><td>With nobody in the car</td></tr>
@@ -126,6 +127,8 @@
 </div>
 <p><strong class="untested">Not confirmed on a real car</strong> The charging alerts haven’t been seen with a real charge yet.</p>
 <p>An alert can offer a button, such as Lock. Faradio never sends a command on its own: you press it.</p>
+<h3 id="closed">With Faradio closed <strong class="planned">Planned</strong></h3>
+<p>Not available yet. Faradio’s servers would tell you that a charge finished, that the battery is low, or that the car was left open or unlocked. You would turn it on yourself, and a notice would never say where the car is. Today, alerts arrive only while Faradio is open.</p>
 <h2 id="plug-in">Remind me to plug in</h2>
 <p>For when the car is parked at a place and not plugged in. Name the place first, such as home; then add a reminder with the place, the hours, the battery level and how long to wait after you arrive.</p>
 <h2 id="quiet">Quiet hours</h2>
@@ -137,14 +140,14 @@
 <li><b>Tires</b>: each set keeps its own distance, so you know when to rotate or change them.</li>
 </ul>
 <div class="call test"><svg class="ic" aria-hidden="true"><use href="../icons.svg#key"/></svg><div><p><strong class="untested">Not confirmed on a real car</strong> Get from Tesla asks for the car’s service history when you press it. It may not work.</p></div></div>
-<!--frame--><aside class="ask" aria-label="Help"><div><h2>Quick answers</h2><ul><li><a href="../faq.html#notifications">What can it tell me about?</a></li><li><a href="../faq.html#automatic">Does Faradio ever act on its own?</a></li></ul></div><div><h2>Still have a question?</h2><p>Write to <a href="mailto:support@faradio.app">support@faradio.app</a>. If you have an account, add its code.</p><p>About security: <a href="mailto:security@faradio.app">security@faradio.app</a>. About privacy: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
-<!--frame--><nav class="pn" aria-label="Previous and next guide"><a href="controls.html"><small>Previous</small>Controls and remote start</a><a href="usage.html"><small>Next</small>Usage counter</a></nav><!--/frame-->
+<!--frame--><aside class="ask" aria-label="Help"><div><h2>Quick answers</h2><ul><li><a href="../faq.html#notifications">What can it tell me about?</a></li><li><a href="../faq.html#notify-closed">Can Faradio notify me when it is closed?</a></li><li><a href="../faq.html#automatic">Does Faradio ever act on its own?</a></li></ul></div><div><h2>Still have a question?</h2><p>Write to <a href="mailto:support@faradio.app">support@faradio.app</a>. If you have an account, add its code.</p><p>About security: <a href="mailto:security@faradio.app">security@faradio.app</a>. About privacy: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
+<!--frame--><nav class="pn" aria-label="Previous and next guide"><a href="siri.html"><small>Previous</small>Siri and Shortcuts</a><a href="usage.html"><small>Next</small>Usage counter</a></nav><!--/frame-->
 </article>
 
 <article class="L" lang="es-MX">
 <h1>Avisos y mantenimiento</h1>
 <p class="lede">De qué te puede avisar Faradio, cuándo guarda silencio y cómo lleva el servicio de tu auto.</p>
-<!--frame--><p class="applies">Vale para la versión 0.61.2. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#on">Actívalos</a></li><li><a href="#list">De qué te avisa</a></li><li><a href="#plug-in">Recordarme conectarlo</a></li><li><a href="#quiet">Horas de silencio</a></li><li><a href="#maintenance">Mantenimiento</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Vale para la versión 0.72.0. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#on">Actívalos</a></li><li><a href="#list">De qué te avisa</a></li><li><a href="#plug-in">Recordarme conectarlo</a></li><li><a href="#quiet">Horas de silencio</a></li><li><a href="#maintenance">Mantenimiento</a></li></ul></div></details></nav><!--/frame-->
 <h2 id="es-on">Actívalos</h2>
 <ol class="steps">
 <li>Abre <b>Ajustes &gt; Notificaciones</b> y presiona Permitir avisos…</li>
@@ -159,7 +162,7 @@
 <tbody>
 <tr><th scope="row">La carga llegó a su límite</th><td>Al 100% o al límite que pusiste, cuando el auto lo confirma</td></tr>
 <tr><th scope="row">La carga se detuvo antes, o se desconectó</th><td>Antes del límite, o el cargador se quedó sin corriente</td></tr>
-<tr><th scope="row">Faltan datos</th><td>Dejan de llegar lecturas, y por qué. Un auto dormido no cuenta</td></tr>
+<tr><th scope="row">Faltan datos</th><td>Dejan de llegar lecturas, y por qué. Un auto dormido no cuenta. Con Free no existe este aviso, porque sus lecturas van muy espaciadas</td></tr>
 <tr><th scope="row">Batería baja estacionado</th><td>Con el nivel que elijas y sin conectar, excepto en los lugares que elijas</td></tr>
 <tr><th scope="row">Algo quedó abierto</th><td>Una puerta, cajuela, frunk o ventana, sin nadie en el auto</td></tr>
 <tr><th scope="row">Quedó sin seguro</th><td>Sin nadie en el auto</td></tr>
@@ -169,6 +172,8 @@
 </div>
 <p><strong class="untested">Sin confirmar en un auto real</strong> Los avisos de carga todavía no se han visto con una carga real.</p>
 <p>Un aviso puede ofrecer un botón, como poner los seguros. Faradio nunca envía un comando por su cuenta: lo presionas tú.</p>
+<h3 id="es-closed">Con Faradio cerrado <strong class="planned">Planeado</strong></h3>
+<p>Todavía no está disponible. Los servidores de Faradio te avisarían que terminó una carga, que la batería está baja, o que el auto quedó abierto o sin seguro. Lo activarías tú, y un aviso nunca diría dónde está el auto. Hoy, los avisos llegan solo mientras Faradio está abierto.</p>
 <h2 id="es-plug-in">Recordarme conectarlo</h2>
 <p>Para cuando el auto está estacionado en un lugar y sin conectar. Primero ponle nombre al lugar, como tu casa; después agrega un recordatorio con el lugar, las horas, el nivel de batería y cuánto esperar después de que llegas.</p>
 <h2 id="es-quiet">Horas de silencio</h2>
@@ -180,8 +185,8 @@
 <li><b>Llantas</b>: cada juego guarda su propia distancia, para saber cuándo rotarlas o cambiarlas.</li>
 </ul>
 <div class="call test"><svg class="ic" aria-hidden="true"><use href="../icons.svg#key"/></svg><div><p><strong class="untested">Sin confirmar en un auto real</strong> Traer de Tesla pide el historial de servicio del auto cuando lo presionas. Puede no funcionar.</p></div></div>
-<!--frame--><aside class="ask" aria-label="Ayuda"><div><h2>Respuestas rápidas</h2><ul><li><a href="../faq.html#notifications">¿De qué me puede avisar?</a></li><li><a href="../faq.html#automatic">¿Faradio hace algo por su cuenta?</a></li></ul></div><div><h2>¿Todavía tienes una pregunta?</h2><p>Escribe a <a href="mailto:support@faradio.app">support@faradio.app</a>. Si tienes una cuenta, agrega su código.</p><p>Sobre seguridad: <a href="mailto:security@faradio.app">security@faradio.app</a>. Sobre privacidad: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
-<!--frame--><nav class="pn" aria-label="Guía anterior y siguiente"><a href="controls.html"><small>Anterior</small>Controles y arranque remoto</a><a href="usage.html"><small>Siguiente</small>Contador de uso</a></nav><!--/frame-->
+<!--frame--><aside class="ask" aria-label="Ayuda"><div><h2>Respuestas rápidas</h2><ul><li><a href="../faq.html#notifications">¿De qué me puede avisar?</a></li><li><a href="../faq.html#notify-closed">¿Faradio me puede avisar cuando está cerrado?</a></li><li><a href="../faq.html#automatic">¿Faradio hace algo por su cuenta?</a></li></ul></div><div><h2>¿Todavía tienes una pregunta?</h2><p>Escribe a <a href="mailto:support@faradio.app">support@faradio.app</a>. Si tienes una cuenta, agrega su código.</p><p>Sobre seguridad: <a href="mailto:security@faradio.app">security@faradio.app</a>. Sobre privacidad: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
+<!--frame--><nav class="pn" aria-label="Guía anterior y siguiente"><a href="siri.html"><small>Anterior</small>Siri y Atajos</a><a href="usage.html"><small>Siguiente</small>Contador de uso</a></nav><!--/frame-->
 </article>
 </main>
 </div>

@@ -54,6 +54,7 @@
 <li><a href="overview.html"><span class="L" lang="en">Overview, last drive, month</span><span class="L" lang="es-MX">Resumen, último viaje y mes</span></a></li>
 <li><a href="screens.html"><span class="L" lang="en">Every screen</span><span class="L" lang="es-MX">Todas las pantallas</span></a></li>
 <li><a href="controls.html"><span class="L" lang="en">Controls and remote start</span><span class="L" lang="es-MX">Controles y arranque remoto</span></a></li>
+<li><a href="siri.html"><span class="L" lang="en">Siri and Shortcuts</span><span class="L" lang="es-MX">Siri y Atajos</span></a></li>
 <li><a href="alerts-maintenance.html"><span class="L" lang="en">Alerts and maintenance</span><span class="L" lang="es-MX">Avisos y mantenimiento</span></a></li>
 <li><a href="usage.html"><span class="L" lang="en">Usage counter</span><span class="L" lang="es-MX">Contador de uso</span></a></li>
 <li><a href="dashcam.html"><span class="L" lang="en">Dashcam: the car’s videos</span><span class="L" lang="es-MX">Dashcam: los videos del auto</span></a></li>
@@ -101,13 +102,13 @@
 <article class="L" lang="en">
 <h1>Recording with your Mac off</h1>
 <p class="lede"><strong class="testing">In testing</strong> Faradio’s servers record your cars’ trips and charges while your Mac is asleep or off, and your Mac adds them to your history later. From Trace up. It works today for the people testing Faradio by invitation, and it may fail or change.</p>
-<!--frame--><p class="applies">Applies to version 0.61.2. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#before">Before you turn it on</a></li><li><a href="#turn-on">Turn it on</a></li><li><a href="#stops">If it stops</a></li><li><a href="#recovery-key">The recovery key</a></li><li><a href="#another-mac">Open it on another device</a></li><li><a href="#devices">Your devices</a></li><li><a href="#browsers">In a browser</a></li><li><a href="#stop">Stop it, or delete it</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Applies to version 0.72.0. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#before">Before you turn it on</a></li><li><a href="#turn-on">Turn it on</a></li><li><a href="#owner">If the car isn’t yours</a></li><li><a href="#stops">If it stops</a></li><li><a href="#recovery-key">The recovery key</a></li><li><a href="#another-mac">Open it on another device</a></li><li><a href="#devices">Your devices</a></li><li><a href="#browsers">In a browser</a></li><li><a href="#stop">Stop it, or delete it</a></li></ul></div></details></nav><!--/frame-->
 <h2 id="before">Before you turn it on</h2>
 <ul>
 <li>It is off until you turn it on, and you can stop it whenever you like.</li>
 <li>Trace, Meter, Station and the trial include it. On Free it shows with a lock.</li>
-<li>Only the owner of the car can record it: Faradio asks Tesla, and a car you drive as an added driver isn’t recorded. If you have just become the owner, it may take about a day. <strong class="planned">Planned</strong> The owner can authorize a driver to record. <a href="../faq.html#owner-permission">How it would work</a>.</li>
-<li>Some cars can’t send their data live. The service reads those now and then, with much less detail.</li>
+<li>Only the owner of the car can record it, or somebody its owner has allowed. If you have just become the owner, it may take about a day. <a href="#owner">If the car isn’t yours</a>.</li>
+<li>Some cars can’t send their data live. <strong class="planned">Planned</strong> The service would read those now and then, with much less detail.</li>
 </ul>
 <p>Our servers read live data in memory for a moment to encrypt it. The recorded history is stored encrypted. How it is encrypted isn’t published yet, and an outside review is still pending.</p>
 <p><strong class="untested">Not confirmed on a real car</strong> We have tried it with sample cars and a simulated service.</p>
@@ -119,7 +120,21 @@
 <li>Save the recovery key: print it or keep it in a file, away from this Mac.</li>
 </ol>
 <figure class="shot"><div class="win"><img src="../img/recording-en.webp" width="1400" height="615" loading="lazy" decoding="async" alt="Record while this Mac is off, in Settings: on, up to date, 45 minutes recovered today, three sample cars being recorded with the time of the last save, and the recovery key."></div></figure>
-<p>When your Mac wakes it downloads what is missing and fills only the gaps. <b>Download Now</b> does it at once.</p>
+<p>When your Mac wakes it downloads what is missing and fills only the gaps. <b>Download Now</b> does it at once. <a href="#download">What it says meanwhile</a>.</p>
+<h2 id="owner">If the car isn’t yours <strong class="testing">In testing</strong></h2>
+<p>Its owner can let you record it all the time and see it live. They need a Faradio account, not a paid plan.</p>
+<ol class="steps">
+<li><b>You ask.</b> In <b>Settings &gt; Security</b>, choose <b>Ask the Owner…</b> You get a code to show or send to the owner. It works once, for 15 minutes.</li>
+<li><b>The owner decides.</b> In their own Faradio, they open <b>Settings &gt; Security &gt; Authorize a Driver</b>, enter the code and see who asks, for which car, what it allows and what it doesn’t.</li>
+<li><b>You see the answer.</b> If it is yes, you turn recording on as with any car. Recording comes from Trace.</li>
+</ol>
+<figure class="shot"><div class="win"><img src="../img/owner-review-en.webp" width="960" height="1104" loading="lazy" decoding="async" alt="What the owner sees before deciding, with a sample car: who asks, what it allows, what it does not allow, and the buttons Not Now and Authorize."></div></figure>
+<ul>
+<li>It can include the places where the car goes, also when somebody else drives it.</li>
+<li>What you record is yours. The owner can’t see it, only which day was the last one.</li>
+<li>The owner can take the permission back at any time, in the same place. Recording stops, and what you had recorded stays with you.</li>
+<li>Up to five drivers for each car. Faradio reminds the owner every 90 days.</li>
+</ul>
 <h2 id="stops">If it stops</h2>
 <p><b>Recording now</b>, at the top of <b>Settings &gt; Security</b>, says how each car goes and when it was last saved, also on a device that can’t open the history yet.</p>
 <p>The same page says which car stopped and why: the plan no longer includes it, you aren’t the owner, the car has no live place, or its space is full. What was recorded stays. If your plan ends, recording stops, and you can still download, read and export what was recorded, on any plan.</p>
@@ -139,6 +154,10 @@
 <figure class="shot"><div class="win"><img src="../img/mac-code-en.webp" width="960" height="1052" loading="lazy" decoding="async" alt="Open your recorded history on this Mac: three choices, a sample code of 36 characters in nine groups, and the time until which it is valid."></div></figure>
 <div class="call warn"><svg class="ic" aria-hidden="true"><use href="../icons.svg#warn"/></svg><div><p>Only enter a code from a device that is in front of you, and don’t send yours to anyone, not even support. The code isn’t a backup.</p></div></div>
 <p>Since version 0.61.2, Settings no longer closes on iPhone and iPad when you do this. We haven’t confirmed it on a real iPhone yet.</p>
+<h3 id="download">While it downloads <strong class="testing">In testing</strong></h3>
+<p>It says how many readings have come, up to which day and, with several cars, which one. There is no percentage, because the service doesn’t say how much is left. You can close the sheet: it goes on by itself while Faradio is open.</p>
+<figure class="shot"><div class="win"><img src="../img/history-download-en.webp" width="960" height="646" loading="lazy" decoding="async" alt="Downloading your recorded history: car 1 of 2, 63 readings so far, up to 1 January 2027, and a note that the sheet can be closed. Sample data."></div></figure>
+<p>At the end it says how many readings were added and at what time, or that your history was already up to date. If it stops midway it says why, and what had come stays. Trying again goes on from there.</p>
 <h2 id="devices">Your devices</h2>
 <p><b>Settings &gt; Security &gt; Your devices</b> lists the devices signed in to your account, when each was added and when it was last used: this one first, then the one used last. It also says whose key the recording uses. <b>Remove…</b> asks first, and warns you if only that device opens what is being recorded. It signs that device out and changes the key of your recordings. It can no longer download; what it already had stays on it. The passkeys added from it and the browsers it allowed stop too. Tesla asks for your password.</p>
 <p>If it was lost or stolen, say so when you remove it. Faradio then also changes what opens your whole history: you get a new recovery key, and your other devices have to be added again.</p>
@@ -149,20 +168,20 @@
 <p>Turned on, the past charges of the charger appear, and browsers signed in to your account can download the recorded history encrypted. The web page can’t open it yet. <strong class="planned">Planned</strong> Seeing it there.</p>
 <h2 id="stop">Stop it, or delete it</h2>
 <p><b>Stop…</b> ends the recording, and you choose whether to keep or delete what the service has. Deleting asks for your Tesla password and can’t be undone. <a href="delete-data.html#account">Deleting your account</a> deletes it too. The history on your Mac stays.</p>
-<!--frame--><aside class="ask" aria-label="Help"><div><h2>Quick answers</h2><ul><li><a href="../faq.html#mac-asleep">Does it record while my Mac is asleep or off?</a></li><li><a href="../faq.html#owner-permission">Can I record a car that I drive but don’t own?</a></li><li><a href="../faq.html#recovery-key">What is the recovery key?</a></li><li><a href="../faq.html#another-mac">How do I open my recorded history on another Mac, iPhone or iPad?</a></li><li><a href="../faq.html#key-missing">My new device can’t open my recorded history. Is my car still being recorded?</a></li></ul></div><div><h2>Still have a question?</h2><p>Write to <a href="mailto:support@faradio.app">support@faradio.app</a>. If you have an account, add its code.</p><p>About security: <a href="mailto:security@faradio.app">security@faradio.app</a>. About privacy: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
+<!--frame--><aside class="ask" aria-label="Help"><div><h2>Quick answers</h2><ul><li><a href="../faq.html#mac-asleep">Does it record while my Mac is asleep or off?</a></li><li><a href="../faq.html#owner-permission">I’m a driver, not the owner. What can I do?</a></li><li><a href="../faq.html#recovery-key">What is the recovery key?</a></li><li><a href="../faq.html#another-mac">How do I open my recorded history on another Mac, iPhone or iPad?</a></li><li><a href="../faq.html#key-missing">My new device can’t open my recorded history. Is my car still being recorded?</a></li></ul></div><div><h2>Still have a question?</h2><p>Write to <a href="mailto:support@faradio.app">support@faradio.app</a>. If you have an account, add its code.</p><p>About security: <a href="mailto:security@faradio.app">security@faradio.app</a>. About privacy: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
 <!--frame--><nav class="pn" aria-label="Previous and next guide"><a href="service.html"><small>Previous</small>Your Faradio account</a><a href="privacy-security.html"><small>Next</small>Privacy and security</a></nav><!--/frame-->
 </article>
 
 <article class="L" lang="es-MX">
 <h1>Grabar con la Mac apagada</h1>
 <p class="lede"><strong class="testing">En pruebas</strong> Los servidores de Faradio graban los viajes y las cargas de tus autos mientras tu Mac duerme o está apagada, y tu Mac los agrega después a tu historial. Desde Trace. Hoy funciona para quienes prueban Faradio por invitación, y puede fallar o cambiar.</p>
-<!--frame--><p class="applies">Vale para la versión 0.61.2. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#before">Antes de activarla</a></li><li><a href="#turn-on">Actívala</a></li><li><a href="#stops">Si se detiene</a></li><li><a href="#recovery-key">La llave de recuperación</a></li><li><a href="#another-mac">Ábrelo en otro dispositivo</a></li><li><a href="#devices">Tus dispositivos</a></li><li><a href="#browsers">En un navegador</a></li><li><a href="#stop">Detenla, o borra lo grabado</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Vale para la versión 0.72.0. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#before">Antes de activarla</a></li><li><a href="#turn-on">Actívala</a></li><li><a href="#owner">Si el auto no es tuyo</a></li><li><a href="#stops">Si se detiene</a></li><li><a href="#recovery-key">La llave de recuperación</a></li><li><a href="#another-mac">Ábrelo en otro dispositivo</a></li><li><a href="#devices">Tus dispositivos</a></li><li><a href="#browsers">En un navegador</a></li><li><a href="#stop">Detenla, o borra lo grabado</a></li></ul></div></details></nav><!--/frame-->
 <h2 id="es-before">Antes de activarla</h2>
 <ul>
 <li>Está apagada hasta que la activas, y puedes detenerla cuando quieras.</li>
 <li>La incluyen Trace, Meter, Station y la prueba. En Free se ve con un candado.</li>
-<li>Solo el dueño del auto puede grabarlo: Faradio le pregunta a Tesla, y un auto que manejas como conductor agregado no se graba. Si acabas de quedar como dueño, puede tardar cerca de un día. <strong class="planned">Planeado</strong> Que el dueño autorice a un conductor para grabar. <a href="../faq.html#owner-permission">Cómo funcionaría</a>.</li>
-<li>Algunos autos no pueden enviar sus datos en vivo. El servicio los lee de vez en cuando, con mucho menos detalle.</li>
+<li>Solo el dueño del auto puede grabarlo, o alguien a quien su dueño se lo permitió. Si acabas de quedar como dueño, puede tardar cerca de un día. <a href="#owner">Si el auto no es tuyo</a>.</li>
+<li>Algunos autos no pueden enviar sus datos en vivo. <strong class="planned">Planeado</strong> El servicio los leería de vez en cuando, con mucho menos detalle.</li>
 </ul>
 <p>Nuestros servidores leen los datos en vivo un instante en memoria para cifrarlos. El historial grabado se guarda cifrado. Todavía no se publica cómo se cifra, y falta una revisión externa.</p>
 <p><strong class="untested">Sin confirmar en un auto real</strong> La hemos probado con autos de ejemplo y un servicio simulado.</p>
@@ -174,7 +193,21 @@
 <li>Guarda la llave de recuperación: imprímela o ponla en un archivo, lejos de esta Mac.</li>
 </ol>
 <figure class="shot"><div class="win"><img src="../img/recording-es.webp" width="1400" height="611" loading="lazy" decoding="async" alt="Grabar con esta Mac apagada, en Ajustes: activado, al día, 45 minutos recuperados hoy, tres autos de ejemplo que se están grabando con la hora del último guardado, y la llave de recuperación."></div></figure>
-<p>Cuando tu Mac despierta, descarga lo que falta y llena solo los huecos. <b>Descargar ahora</b> lo hace al momento.</p>
+<p>Cuando tu Mac despierta, descarga lo que falta y llena solo los huecos. <b>Descargar ahora</b> lo hace al momento. <a href="#download">Qué dice mientras tanto</a>.</p>
+<h2 id="es-owner">Si el auto no es tuyo <strong class="testing">En pruebas</strong></h2>
+<p>Su dueño puede permitirte grabarlo todo el tiempo y verlo en vivo. Necesita una cuenta de Faradio, no un plan de pago.</p>
+<ol class="steps">
+<li><b>Tú lo pides.</b> En <b>Ajustes &gt; Seguridad</b>, elige <b>Pedir al dueño…</b> Recibes un código para mostrárselo o mandárselo al dueño. Sirve una vez, durante 15 minutos.</li>
+<li><b>El dueño decide.</b> En su propio Faradio abre <b>Ajustes &gt; Seguridad &gt; Autorizar a un conductor</b>, escribe el código y ve quién lo pide, para qué auto, qué permite y qué no.</li>
+<li><b>Ves la respuesta.</b> Si es sí, activas la grabación como con cualquier auto. La grabación viene desde Trace.</li>
+</ol>
+<figure class="shot"><div class="win"><img src="../img/owner-review-es.webp" width="960" height="1136" loading="lazy" decoding="async" alt="Lo que ve el dueño antes de decidir, con un auto de ejemplo: quién lo pide, qué permite, qué no permite, y los botones Ahora no y Autorizar."></div></figure>
+<ul>
+<li>Puede incluir los lugares a los que va el auto, también cuando lo maneja otra persona.</li>
+<li>Lo que grabas es tuyo. El dueño no puede verlo, solo cuál fue el último día.</li>
+<li>El dueño puede quitar el permiso cuando quiera, en el mismo lugar. La grabación se detiene, y lo que ya habías grabado se queda contigo.</li>
+<li>Hasta cinco conductores por auto. Faradio se lo recuerda al dueño cada 90 días.</li>
+</ul>
 <h2 id="es-stops">Si se detiene</h2>
 <p><b>Grabación ahora</b>, arriba en <b>Ajustes &gt; Seguridad</b>, dice cómo va cada auto y cuándo se guardó por última vez, también en un dispositivo que todavía no puede abrir el historial.</p>
 <p>La misma página dice qué auto se detuvo y por qué: el plan ya no la incluye, no eres el dueño, el auto no tiene lugar en vivo, o se llenó su espacio. Lo grabado se queda. Si termina tu plan, la grabación se detiene, y puedes seguir descargando, leyendo y exportando lo grabado, con cualquier plan.</p>
@@ -194,6 +227,10 @@
 <figure class="shot"><div class="win"><img src="../img/mac-code-es.webp" width="960" height="1052" loading="lazy" decoding="async" alt="Abre tu historial grabado en esta Mac: tres opciones, un código de ejemplo de 36 caracteres en nueve grupos, y la hora hasta la que vale."></div></figure>
 <div class="call warn"><svg class="ic" aria-hidden="true"><use href="../icons.svg#warn"/></svg><div><p>Escribe solo un código de un dispositivo que tengas enfrente, y no envíes el tuyo a nadie, ni a soporte. El código no es un respaldo.</p></div></div>
 <p>Desde la versión 0.61.2, Ajustes ya no se cierra en iPhone y iPad al hacer esto. Todavía no lo confirmamos en un iPhone real.</p>
+<h3 id="es-download">Mientras se descarga <strong class="testing">En pruebas</strong></h3>
+<p>Dice cuántas lecturas han llegado, hasta qué día y, con varios autos, de cuál. No hay porcentaje, porque el servicio no dice cuánto falta. Puedes cerrar la hoja: sigue sola mientras Faradio está abierto.</p>
+<figure class="shot"><div class="win"><img src="../img/history-download-es.webp" width="960" height="676" loading="lazy" decoding="async" alt="Descargando tu historial grabado: auto 1 de 2, 63 lecturas hasta ahora, hasta el 1 de enero de 2027, y una nota de que la hoja se puede cerrar. Datos de ejemplo."></div></figure>
+<p>Al final dice cuántas lecturas se agregaron y a qué hora, o que tu historial ya estaba al día. Si se detiene a la mitad dice por qué, y lo que había llegado se queda. Al intentarlo otra vez, sigue desde ahí.</p>
 <h2 id="es-devices">Tus dispositivos</h2>
 <p><b>Ajustes &gt; Seguridad &gt; Tus dispositivos</b> enlista los dispositivos que entraron a tu cuenta, cuándo se agregó cada uno y cuándo se usó por última vez: primero este, luego el que se usó más recientemente. También dice de cuál es la llave que usa la grabación. <b>Quitar…</b> pregunta primero, y te avisa si solo ese dispositivo abre lo que se está grabando. Cierra la sesión de ese dispositivo y cambia la llave de tus grabaciones. Ya no puede descargar; lo que ya tenía se queda en él. También dejan de servir las llaves de acceso que agregó y los navegadores que permitió. Tesla pide tu contraseña.</p>
 <p>Si lo perdiste o te lo robaron, dilo al quitarlo. Entonces Faradio también cambia lo que abre todo tu historial: recibes una llave de recuperación nueva, y tus otros dispositivos se tienen que agregar otra vez.</p>
@@ -204,7 +241,7 @@
 <p>Encendido, aparecen las cargas anteriores del cargador, y los navegadores con sesión en tu cuenta pueden descargar cifrado el historial grabado. La página web todavía no lo puede abrir. <strong class="planned">Planeado</strong> Verlo ahí.</p>
 <h2 id="es-stop">Detenla, o borra lo grabado</h2>
 <p><b>Detener…</b> termina la grabación, y eliges si conservas o borras lo que tiene el servicio. Borrar pide tu contraseña de Tesla y no se puede deshacer. <a href="delete-data.html#account">Borrar tu cuenta</a> también lo borra. El historial de tu Mac se queda.</p>
-<!--frame--><aside class="ask" aria-label="Ayuda"><div><h2>Respuestas rápidas</h2><ul><li><a href="../faq.html#mac-asleep">¿Registra con la Mac dormida o apagada?</a></li><li><a href="../faq.html#owner-permission">¿Puedo grabar un auto que manejo pero no es mío?</a></li><li><a href="../faq.html#recovery-key">¿Qué es la llave de recuperación?</a></li><li><a href="../faq.html#another-mac">¿Cómo abro mi historial grabado en otra Mac, iPhone o iPad?</a></li><li><a href="../faq.html#key-missing">Mi dispositivo nuevo no puede abrir mi historial grabado. ¿Se sigue grabando mi auto?</a></li></ul></div><div><h2>¿Todavía tienes una pregunta?</h2><p>Escribe a <a href="mailto:support@faradio.app">support@faradio.app</a>. Si tienes una cuenta, agrega su código.</p><p>Sobre seguridad: <a href="mailto:security@faradio.app">security@faradio.app</a>. Sobre privacidad: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
+<!--frame--><aside class="ask" aria-label="Ayuda"><div><h2>Respuestas rápidas</h2><ul><li><a href="../faq.html#mac-asleep">¿Registra con la Mac dormida o apagada?</a></li><li><a href="../faq.html#owner-permission">Soy conductor, no el dueño. ¿Qué puedo hacer?</a></li><li><a href="../faq.html#recovery-key">¿Qué es la llave de recuperación?</a></li><li><a href="../faq.html#another-mac">¿Cómo abro mi historial grabado en otra Mac, iPhone o iPad?</a></li><li><a href="../faq.html#key-missing">Mi dispositivo nuevo no puede abrir mi historial grabado. ¿Se sigue grabando mi auto?</a></li></ul></div><div><h2>¿Todavía tienes una pregunta?</h2><p>Escribe a <a href="mailto:support@faradio.app">support@faradio.app</a>. Si tienes una cuenta, agrega su código.</p><p>Sobre seguridad: <a href="mailto:security@faradio.app">security@faradio.app</a>. Sobre privacidad: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
 <!--frame--><nav class="pn" aria-label="Guía anterior y siguiente"><a href="service.html"><small>Anterior</small>Tu cuenta de Faradio</a><a href="privacy-security.html"><small>Siguiente</small>Privacidad y seguridad</a></nav><!--/frame-->
 </article>
 </main>

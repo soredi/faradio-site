@@ -54,6 +54,7 @@
 <li><a href="overview.html" aria-current="page"><span class="L" lang="en">Overview, last drive, month</span><span class="L" lang="es-MX">Resumen, último viaje y mes</span></a></li>
 <li><a href="screens.html"><span class="L" lang="en">Every screen</span><span class="L" lang="es-MX">Todas las pantallas</span></a></li>
 <li><a href="controls.html"><span class="L" lang="en">Controls and remote start</span><span class="L" lang="es-MX">Controles y arranque remoto</span></a></li>
+<li><a href="siri.html"><span class="L" lang="en">Siri and Shortcuts</span><span class="L" lang="es-MX">Siri y Atajos</span></a></li>
 <li><a href="alerts-maintenance.html"><span class="L" lang="en">Alerts and maintenance</span><span class="L" lang="es-MX">Avisos y mantenimiento</span></a></li>
 <li><a href="usage.html"><span class="L" lang="en">Usage counter</span><span class="L" lang="es-MX">Contador de uso</span></a></li>
 <li><a href="dashcam.html"><span class="L" lang="en">Dashcam: the car’s videos</span><span class="L" lang="es-MX">Dashcam: los videos del auto</span></a></li>
@@ -101,7 +102,7 @@
 <article class="L" lang="en">
 <h1>Overview, your last drive and the month</h1>
 <p class="lede">The first screen answers three questions: how is the car now, how was the last drive, and how is the month going.</p>
-<!--frame--><p class="applies">Applies to version 0.61.2. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#road">The road</a></li><li><a href="#day">The day, under the battery</a></li><li><a href="#last-drive">Your last drive</a></li><li><a href="#month">The month</a></li><li><a href="#size">Make room</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Applies to version 0.72.0. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#road">The road</a></li><li><a href="#day">The day, under the battery</a></li><li><a href="#last-drive">Your last drive</a></li><li><a href="#month">The month</a></li><li><a href="#size">Make room</a></li></ul></div></details></nav><!--/frame-->
 <h2 id="road">The road</h2>
 <p>The last 24 hours of battery. Blue is driving, green is charging, and a dashed line is what nobody saw. The upright mark separates the record from now. While the car charges, the dashed line ahead goes up to its limit.</p>
 <figure class="shot"><div class="win"><picture><source media="(prefers-color-scheme:light)" srcset="../img/hero-en-light.webp" width="2200" height="880"><img src="../img/hero-en-dark.webp" width="2200" height="880" loading="lazy" decoding="async" alt="The road of the last 24 hours, with a sample car charging at 23% and a dashed line up to the charge limit."></picture></div><figcaption>Sample car. The land under the line is the battery that was left.</figcaption></figure>
@@ -123,7 +124,7 @@
 </tbody>
 </table>
 </div>
-<p>A figure with ≈ is estimated because part of the drive wasn’t seen. With location turned off, the card says when and how much, without the places.</p>
+<p>A figure with ≈ is estimated because part of the drive wasn’t seen. <a href="screens.html#inferred">What ≈ means</a>. With location turned off, the card says when and how much, without the places.</p>
 <h2 id="month">The month</h2>
 <p>It appears when the window is large enough for it. It opens with the trips, the charges and what 100 km cost, and goes on with:</p>
 <ul>
@@ -142,7 +143,7 @@
 <article class="L" lang="es-MX">
 <h1>Resumen, tu último viaje y el mes</h1>
 <p class="lede">La primera pantalla responde tres preguntas: cómo está el auto ahora, cómo fue el último viaje y cómo va el mes.</p>
-<!--frame--><p class="applies">Vale para la versión 0.61.2. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#road">El camino</a></li><li><a href="#day">El día, bajo la batería</a></li><li><a href="#last-drive">Tu último viaje</a></li><li><a href="#month">El mes</a></li><li><a href="#size">Haz espacio</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Vale para la versión 0.72.0. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#road">El camino</a></li><li><a href="#day">El día, bajo la batería</a></li><li><a href="#last-drive">Tu último viaje</a></li><li><a href="#month">El mes</a></li><li><a href="#size">Haz espacio</a></li></ul></div></details></nav><!--/frame-->
 <h2 id="es-road">El camino</h2>
 <p>Las últimas 24 horas de batería. Azul es manejar, verde es cargar, y una línea punteada es lo que nadie vio. La marca vertical separa lo registrado de ahora. Mientras el auto carga, la línea punteada de adelante sube hasta su límite.</p>
 <figure class="shot"><div class="win"><picture><source media="(prefers-color-scheme:light)" srcset="../img/hero-es-light.webp" width="1080" height="400"><img src="../img/hero-es-dark.webp" width="1920" height="660" loading="lazy" decoding="async" alt="El camino de las últimas 24 horas, con un auto de ejemplo cargando al 23% y una línea punteada hasta el límite de carga."></picture></div><figcaption>Auto de ejemplo. El terreno bajo la línea es la batería que quedaba.</figcaption></figure>
@@ -164,7 +165,7 @@
 </tbody>
 </table>
 </div>
-<p>Una cifra con ≈ es estimada porque una parte del viaje no se vio. Con la ubicación apagada, la tarjeta dice cuándo y cuánto, sin los lugares.</p>
+<p>Una cifra con ≈ es estimada porque una parte del viaje no se vio. <a href="screens.html#inferred">Qué significa ≈</a>. Con la ubicación apagada, la tarjeta dice cuándo y cuánto, sin los lugares.</p>
 <h2 id="es-month">El mes</h2>
 <p>Aparece cuando la ventana es lo bastante grande. Empieza con los viajes, las cargas y lo que costaron 100 km, y sigue con:</p>
 <ul>
