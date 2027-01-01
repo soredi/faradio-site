@@ -7,7 +7,7 @@ adding a guide (put it in GROUPS), renaming a heading, or changing VERSION. Runn
 import html, json, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-VERSION, CHECKED = "0.54.0", ("31 December 2026", "31 de diciembre de 2026")
+VERSION, CHECKED = "0.57.0", ("31 December 2026", "31 de diciembre de 2026")
 
 # Task, icon, and its guides: file, short name, what it answers, and the questions of the FAQ that go with it.
 GROUPS = [
@@ -20,6 +20,8 @@ GROUPS = [
         ("screens", "Every screen", "Todas las pantallas", "What each section shows, and how often it updates.", "Qué muestra cada sección y cada cuánto se actualiza.", ["data-age", "gaps"]),
         ("alerts-maintenance", "Alerts and maintenance", "Avisos y mantenimiento", "What it warns you about, quiet hours, service and tires.", "De qué te avisa, horas de silencio, servicio y llantas.", ["notifications", "automatic"]),
         ("usage", "Usage counter", "Contador de uso", "How often it woke your car, and why.", "Cuántas veces despertó a tu auto, y por qué.", ["usage", "sleeping-cars"]),
+        ("dashcam", "Dashcam: the car’s videos", "Dashcam: los videos del auto", "After an accident: see every camera and save the originals.", "Después de un accidente: ve las cámaras y guarda los originales.", ["accident-videos", "videos-upload", "encrypted-videos"]),
+        ("apple-watch", "Apple Watch", "Apple Watch", "What it shows, its controls and what it doesn’t do yet.", "Lo que muestra, sus controles y lo que todavía no hace.", ["watch-iphone", "watch-unlock", "iphone"]),
     ]),
     ("charging", "charging", "Charging and costs", "Carga y costos", [
         ("charging-history", "Charging history", "Historial de carga", "What each label says about how much was seen.", "Qué dice cada etiqueta sobre lo que se alcanzó a ver.", ["gaps", "manual-cost"]),
@@ -34,7 +36,7 @@ GROUPS = [
     ]),
     ("web", "web", "In a browser", "En el navegador", [
         ("web", "Your car in a browser", "Tu auto en un navegador", "Sign in, approve commands, allow delicate ones.", "Entra, aprueba comandos y permite los delicados.", ["web", "web-free", "web-delicate"]),
-        ("service", "Your Faradio account", "Tu cuenta de Faradio", "What it is for, how to connect it and turn it off.", "Para qué sirve, cómo conectarla y apagarla.", ["soredi-sees", "mac-asleep"]),
+        ("service", "Your Faradio account", "Tu cuenta de Faradio", "What goes through it, what it is for and how to turn it off.", "Qué pasa por ella, para qué sirve y cómo apagarla.", ["soredi-sees", "mac-asleep"]),
         ("recording", "Recording with your Mac off", "Grabar con la Mac apagada", "Turn it on, the recovery key, and your other Macs.", "Enciéndela, la llave de recuperación y tus otras Macs.", ["mac-asleep", "recovery-key", "another-mac"]),
     ]),
     ("data", "lock", "Your data", "Tus datos", [

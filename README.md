@@ -25,13 +25,13 @@ JavaScript: no build step, no dependencies, no external requests.
   `docs.css` adds what the FAQ, the guides and What's new need.
 - `mark.svg`: the logo in the header of every page. Replace this file to change it everywhere; its size is
   in `.mark i` in `style.css`. The favicons, `apple-touch-icon.png` and `og-2.png` are separate files.
-- `og-3.png`: the picture of a shared link, drawn by `scripts/make-og.py <app repo> og-3.png`. It says no version. Chat apps keep it by its address, so a
+- `og-4.png`: the picture of a shared link, drawn by `scripts/make-og.py <app repo> og-4.png`. It says no version. Chat apps keep it by its address, so a
   change needs a new name, in `og:image` and `twitter:image` of every page. `og.png` and `og-2.png` are the ones before: it stays for links already shared.
 - `icons.svg`: the app's icons. `img/`: captures of the app with sample data, `name-language-scheme.webp`;
   `-s` are crops for tablets (up to 60rem) and `-xs` for phones (up to 30rem), small enough to be read there.
   `scripts/make-images.sh <app repo>` cuts most of them again; it says where each comes from.
   `scripts/make-images-047.py <app repo> <web app repo>` cuts those of 0.35 to 0.47, and `scripts/make-images-050.py <app repo>` those of 0.48 to 0.50, and
-  `scripts/make-images-054.py <app repo>` those of iPhone and iPad. `road.svg` is the drawn road at the top of the FAQ and the guides.
+  `scripts/make-images-054.py <app repo>` those of iPhone and iPad, and `scripts/make-images-057.py <app repo>` Dashcam, Apple Watch, the sign-in and the gift. `road.svg` is the drawn road at the top of the FAQ and the guides.
 - `_headers`: a strict Content-Security-Policy (only this site's own scripts, styles and images) and the other
   security headers. No inline scripts or styles, or the browser blocks them. Anything a third party injects
   (Cloudflare Web Analytics, for one) is blocked too. `Strict-Transport-Security` covers only faradio.app, not its
@@ -55,7 +55,7 @@ update `whats-new.html`, the version in `index.html`, `docs/index.html` and `faq
 Captures: only from the app's demo or its tests with sample cars. Never one with a real car, place or account.
 The app's captures since 0.26 have maps with streets: cut around them, as `make-images.sh` does.
 
-### The optional Faradio account (web access, plans, trial, home charger)
+### The Faradio account (web access, plans, trial, home charger)
 
 Call it "your Faradio account", and "Faradio's servers" when they have to be told apart from the app; never "SOREDI's service". SOREDI is named only as the
 company: who makes Faradio, who charges, the footer and the legal texts. `scripts/check-text.py` fails otherwise.
@@ -97,6 +97,8 @@ so never deploy the repo folder itself.
 
 ## Changes
 
+- **0.57.0 (December 2026).** Up to date with 0.55 to 0.57: sign-in with the Tesla account only, Dashcam and Apple Watch, each with a section in the home page, a guide (`docs/dashcam.html`, `docs/apple-watch.html`) and questions.
+  Apple Watch goes from `Planned` to `In testing`. The Faradio account is no longer described as optional, except with one's own developer credentials. New picture for shared links, `og-4.png`. What was stale: `docs/capturas/al-dia-057/INVENTARIO.md`.
 - **0.54.0 (December 2026).** Up to date with 0.51 to 0.54: iPhone and iPad go from `Planned` to `In testing`, with a section in the home page; Apple Watch stays `Planned`.
   New guide `docs/suggestions.html`. The email that says a suggestion was answered is `Planned` until the service sends it. New picture for shared links, `og-2.png`.
 - **0.50.0 (December 2026).** Up to date with 0.48 to 0.50. New guide `docs/recording.html`; recording with the Mac off goes from `Planned` to `In testing`.

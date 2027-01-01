@@ -40,10 +40,11 @@ addEventListener('DOMContentLoaded', () => {
     'docs/buy': ['How to buy and how to pay', 'Cómo comprar y cómo pagar'], 'docs/change-plan': ['When a change starts and what you pay', 'Cuándo empieza un cambio y cuánto pagas'],
     'docs/account': ['Your account code and your nickname', 'Tu código de cuenta y tu apodo'], 'docs/web': ['Passkeys, commands and the map in a browser', 'Llaves de acceso, comandos y el mapa en un navegador'],
     'docs/recording': ['Recording, the recovery key and your other Macs', 'La grabación, la llave de recuperación y tus otras Macs'],
-    'docs/service': ['What your optional Faradio account is for', 'Para qué sirve tu cuenta opcional de Faradio'], 'docs/privacy-security': ['Where your data lives and what Faradio’s staff can see', 'Dónde viven tus datos y qué puede ver el personal de Faradio'],
+    'docs/service': ['What goes through your Faradio account', 'Qué pasa por tu cuenta de Faradio'], 'docs/privacy-security': ['Where your data lives and what Faradio’s staff can see', 'Dónde viven tus datos y qué puede ver el personal de Faradio'],
     'docs/export-backup': ['Take your history with you', 'Llévate tu historial'], 'docs/delete-data': ['Delete the history, the account or everything', 'Borra el historial, la cuenta o todo'],
     'docs/troubleshooting': ['The app’s messages, and what to do', 'Los mensajes de la app y qué hacer'], 'docs/release-notes': ['The first four versions', 'Las primeras cuatro versiones'],
     'docs/suggestions': ['How to write to us, and where we answer', 'Cómo escribirnos, y dónde respondemos'],
+    'docs/dashcam': ['See the car’s videos and save the originals', 'Ve los videos del auto y guarda los originales'], 'docs/apple-watch': ['What the watch shows and can do', 'Lo que el reloj muestra y puede hacer'],
     'docs/roadmap': ['What we plan to build', 'Lo que planeamos construir'],
   };
   const home = new URL(document.querySelector('.mark').href).pathname;

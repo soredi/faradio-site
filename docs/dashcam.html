@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-es="Dashcam: los videos del auto · Faradio">Dashcam: the car’s videos · Faradio</title>
+<meta name="description" content="How to see the car’s videos after an accident, save a copy of the original files and what Faradio can’t do with encrypted ones.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#F3F4F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0C1017" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://faradio.app/docs/dashcam">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Faradio">
+<meta property="og:title" content="Dashcam: the car’s videos · Faradio">
+<meta property="og:description" content="How to see the car’s videos after an accident, save a copy of the original files and what Faradio can’t do with encrypted ones.">
+<meta property="og:url" content="https://faradio.app/docs/dashcam">
+<meta property="og:image" content="https://faradio.app/og-4.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A sample car on Faradio’s Overview, on a Mac and on an iPhone: 75%, 369 km, and the last 24 hours of battery drawn as a road.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://faradio.app/og-4.png">
+<meta name="twitter:image:alt" content="A sample car on Faradio’s Overview, on a Mac and on an iPhone: 75%, 369 km, and the last 24 hours of battery drawn as a road.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../docs.css">
+<script src="../site.js"></script>
+</head>
+<body class="doc guide">
+<a class="skip" href="#main"><span class="L" lang="en">Skip to content</span><span class="L" lang="es-MX">Saltar al contenido</span></a>
+<header class="bar">
+  <a class="mark" href="../" aria-label="Faradio"><i></i><span>Faradio</span></a>
+  <div class="bar-right">
+    <nav class="site" aria-label="Site" data-es-label="Sitio"><a href="../whats-new.html"><span class="L" lang="en">What’s new</span><span class="L" lang="es-MX">Novedades</span></a><a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a><a href="./" aria-current="page"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a></nav>
+    <div class="lang" role="group" aria-label="Language" data-es-label="Idioma"><button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button><button type="button" data-lang="es" lang="es" aria-label="Español" aria-pressed="false">ES</button></div>
+  </div>
+</header>
+<div class="shell">
+<div class="aside docs">
+<div class="find js-only small"><label class="vh" for="s"><span class="L" lang="en">Search the guides and the questions</span><span class="L" lang="es-MX">Busca en las guías y las preguntas</span></label><div class="field"><svg class="ic" aria-hidden="true"><use href="../icons.svg#search"/></svg><input type="search" id="s" autocomplete="off" spellcheck="false"><kbd aria-hidden="true">/</kbd></div><p role="status"></p><div class="hits" hidden></div></div>
+<details class="guides" open>
+<summary><span class="L" lang="en">All the guides</span><span class="L" lang="es-MX">Todas las guías</span></summary>
+<nav aria-label="Guides" data-es-label="Guías">
+<a class="home" href="index.html"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a>
+<p><span class="L" lang="en">Start</span><span class="L" lang="es-MX">Empieza</span></p>
+<ul>
+<li><a href="getting-started.html"><span class="L" lang="en">Set up and sign in</span><span class="L" lang="es-MX">Configura e inicia sesión</span></a></li>
+<li><a href="connect-your-car.html"><span class="L" lang="en">The virtual key</span><span class="L" lang="es-MX">La llave virtual</span></a></li>
+</ul>
+<p><span class="L" lang="en">Every day</span><span class="L" lang="es-MX">Todos los días</span></p>
+<ul>
+<li><a href="overview.html"><span class="L" lang="en">Overview, last drive, month</span><span class="L" lang="es-MX">Resumen, último viaje y mes</span></a></li>
+<li><a href="screens.html"><span class="L" lang="en">Every screen</span><span class="L" lang="es-MX">Todas las pantallas</span></a></li>
+<li><a href="alerts-maintenance.html"><span class="L" lang="en">Alerts and maintenance</span><span class="L" lang="es-MX">Avisos y mantenimiento</span></a></li>
+<li><a href="usage.html"><span class="L" lang="en">Usage counter</span><span class="L" lang="es-MX">Contador de uso</span></a></li>
+<li><a href="dashcam.html" aria-current="page"><span class="L" lang="en">Dashcam: the car’s videos</span><span class="L" lang="es-MX">Dashcam: los videos del auto</span></a></li>
+<li><a href="apple-watch.html"><span class="L" lang="en">Apple Watch</span><span class="L" lang="es-MX">Apple Watch</span></a></li>
+</ul>
+<p><span class="L" lang="en">Charging and costs</span><span class="L" lang="es-MX">Carga y costos</span></p>
+<ul>
+<li><a href="charging-history.html"><span class="L" lang="en">Charging history</span><span class="L" lang="es-MX">Historial de carga</span></a></li>
+<li><a href="costs.html"><span class="L" lang="en">Costs, CFE and DAC</span><span class="L" lang="es-MX">Costos, CFE y DAC</span></a></li>
+<li><a href="home-charger.html"><span class="L" lang="en">Home charger</span><span class="L" lang="es-MX">Cargador de casa</span></a></li>
+</ul>
+<p><span class="L" lang="en">Plans and account</span><span class="L" lang="es-MX">Planes y cuenta</span></p>
+<ul>
+<li><a href="plans.html"><span class="L" lang="en">Plans, trial and gifts</span><span class="L" lang="es-MX">Planes, prueba y regalos</span></a></li>
+<li><a href="buy.html"><span class="L" lang="en">Buy a plan</span><span class="L" lang="es-MX">Compra un plan</span></a></li>
+<li><a href="change-plan.html"><span class="L" lang="en">Change plan</span><span class="L" lang="es-MX">Cambia de plan</span></a></li>
+<li><a href="account.html"><span class="L" lang="en">Account code and nickname</span><span class="L" lang="es-MX">Código de cuenta y apodo</span></a></li>
+</ul>
+<p><span class="L" lang="en">In a browser</span><span class="L" lang="es-MX">En el navegador</span></p>
+<ul>
+<li><a href="web.html"><span class="L" lang="en">Your car in a browser</span><span class="L" lang="es-MX">Tu auto en un navegador</span></a></li>
+<li><a href="service.html"><span class="L" lang="en">Your Faradio account</span><span class="L" lang="es-MX">Tu cuenta de Faradio</span></a></li>
+<li><a href="recording.html"><span class="L" lang="en">Recording with your Mac off</span><span class="L" lang="es-MX">Grabar con la Mac apagada</span></a></li>
+</ul>
+<p><span class="L" lang="en">Your data</span><span class="L" lang="es-MX">Tus datos</span></p>
+<ul>
+<li><a href="privacy-security.html"><span class="L" lang="en">Privacy and security</span><span class="L" lang="es-MX">Privacidad y seguridad</span></a></li>
+<li><a href="export-backup.html"><span class="L" lang="en">Export and back up</span><span class="L" lang="es-MX">Exporta y respalda</span></a></li>
+<li><a href="delete-data.html"><span class="L" lang="en">Delete your data</span><span class="L" lang="es-MX">Borra tus datos</span></a></li>
+</ul>
+<p><span class="L" lang="en">Help and suggestions</span><span class="L" lang="es-MX">Ayuda y sugerencias</span></p>
+<ul>
+<li><a href="troubleshooting.html"><span class="L" lang="en">Troubleshooting</span><span class="L" lang="es-MX">Solución de problemas</span></a></li>
+<li><a href="suggestions.html"><span class="L" lang="en">Suggestions</span><span class="L" lang="es-MX">Sugerencias</span></a></li>
+</ul>
+<p><span class="L" lang="en">Versions</span><span class="L" lang="es-MX">Versiones</span></p>
+<ul>
+<li><a href="roadmap.html"><span class="L" lang="en">Roadmap</span><span class="L" lang="es-MX">Lo que viene</span></a></li>
+<li><a href="release-notes.html"><span class="L" lang="en">First versions</span><span class="L" lang="es-MX">Primeras versiones</span></a></li>
+</ul>
+</nav>
+</details>
+</div>
+<main id="main" tabindex="-1">
+<article class="L" lang="en">
+<h1>Dashcam: the car’s videos</h1>
+<p class="lede"><strong class="testing">In testing</strong> After an accident: see every camera and save a copy of the original files to hand over. On Mac, iPhone and iPad, free on every plan and without signing in.</p>
+<!--frame--><p class="applies">Applies to version 0.57.0. Checked on 31 December 2026.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#first">What to do first</a></li><li><a href="#see">See the videos</a></li><li><a href="#save">Save the originals</a></li><li><a href="#encrypted">Videos that the car encrypted</a></li><li><a href="#private">Nothing leaves your device</a></li><li class="dashed"><a href="#later">What comes later</a></li><li><a href="#limits">What we haven’t tried</a></li></ul></div></details></nav><!--/frame-->
+
+<h2 id="first">What to do first</h2>
+<ol class="steps">
+<li>If you can, press the camera icon on the car’s screen. That saves the last 10 minutes.</li>
+<li>Take the USB drive out soon: the car records over what nobody saved.</li>
+<li>Connect it to your Mac, iPhone or iPad. An iPhone with a Lightning port needs an adapter for USB drives.</li>
+</ol>
+<h2 id="see">See the videos</h2>
+<ol class="steps">
+<li>Open <b>See accident videos</b> on the first screen, or <b>Dashcam</b>: in the sidebar of the Mac (⌘9), or at the foot of Car on an iPhone or iPad.</li>
+<li>Choose the drive once. Faradio finds what was saved, what Sentry Mode recorded and, if nobody saved anything, the last recordings, newest first. Any folder with videos of the car also opens.</li>
+<li>Press <b>See videos</b>. Every camera plays at the same moment, with one bar for the whole recording and a red mark when it was saved.</li>
+<li>Press a camera to see it large. You can go frame by frame, slower or faster.</li>
+</ol>
+<figure class="shot"><div class="win"><img src="../img/dashcam-en.webp" width="1400" height="1182" loading="lazy" decoding="async" alt="Dashcam on a Mac, with a sample accident made by Faradio: six cameras at the same moment, one bar for the whole recording with a red mark, play, step and speed buttons, and Save evidence."></div></figure>
+<p>Times are the ones on the car’s clock, which doesn’t say its time zone. To try it without a drive, open the sample accident in the demo.</p>
+<h2 id="save">Save the originals</h2>
+<p><b>Save evidence</b> copies the original files, without changing them, to the folder you choose. Then it reads each copy again and compares it. The folder also has a one-page report and a list with the SHA-256 of every file, a number that shows that the copy equals what was on the drive.</p>
+<ul>
+<li>If the drive is unplugged or you stop it, the folder says that it is incomplete, and Faradio can go on where it was.</li>
+<li>Videos that can’t be played are saved too, and the report says which ones.</li>
+<li>Keep the drive as it is, and don’t put it back in the car: it would record over it.</li>
+</ul>
+<figure class="shot"><div class="win"><img src="../img/dashcam-saved-en.webp" width="920" height="630" loading="lazy" decoding="async" alt="Evidence saved: 20 original files copied and checked, with a report, and the advice to keep the drive and not put it back in the car. Sample data."></div></figure>
+<div class="call tip"><svg class="ic" aria-hidden="true"><use href="../icons.svg#info"/></svg><div><p>It is a copy of the original files to hand over. What it is worth to an insurer or an authority is up to them, and Faradio can’t promise it.</p></div></div>
+<div class="call warn"><svg class="ic" aria-hidden="true"><use href="../icons.svg#warn"/></svg><div><p>The originals show other people, license plates and where you were, and may show how fast you were driving. Think about who gets them.</p></div></div>
+<h2 id="encrypted">Videos that the car encrypted</h2>
+<p>Some cars encrypt what they record. Faradio marks those videos and saves them exactly as they are, but it can’t play them and doesn’t decrypt them. Save a copy first. Then there are two ways that Tesla offers:</p>
+<ol>
+<li>In the car that recorded them: put the drive back, open the car’s video viewer and press the padlock on each recording.</li>
+<li>On Tesla’s site, with the account that the car had when it recorded. The videos are opened in your own browser.</li>
+</ol>
+<p>Afterwards, choose in Faradio the folder with the open videos. For new recordings, you can turn off Encrypt Dashcam Recordings in the car, in Controls &gt; Safety. Anyone who takes the drive could then see them too.</p>
+<h2 id="private">Nothing leaves your device</h2>
+<p>Faradio only reads the drive: it never changes, deletes or adds files on it. It doesn’t upload the videos. Your system may leave small marks of its own when a drive is connected; if yours has a write-protect switch, use it.</p>
+<p>If you ask to see the place on a map, the map comes from Apple, which receives the area shown.</p>
+<h2 id="later">What comes later <strong class="planned">Planned</strong></h2>
+<p>None of this exists yet. Each one would come with the plan shown; seeing and saving the originals stays free.</p>
+<ul>
+<li>From Trace: one video with every camera, cutting the part that matters, driving data over the video, and blurring faces and license plates on a copy.</li>
+<li>From Meter: a library of what you saved, next to the trip it belongs to.</li>
+<li>On Station: recordings of several cars.</li>
+</ul>
+<h2 id="limits">What we haven’t tried</h2>
+<p><strong class="untested">Not confirmed on a real car</strong> We have tried Dashcam only with sample videos made by Faradio, not with the drive of a real car. It isn’t in the browser or on the Apple Watch.</p>
+<!--frame--><aside class="ask" aria-label="Help"><div><h2>Quick answers</h2><ul><li><a href="../faq.html#accident-videos">How do I see the videos after an accident?</a></li><li><a href="../faq.html#videos-upload">Does Faradio upload my videos?</a></li><li><a href="../faq.html#encrypted-videos">Can Faradio open the videos that the car encrypted?</a></li></ul></div><div><h2>Still have a question?</h2><p>Write to <a href="mailto:support@faradio.app">support@faradio.app</a>. If you have an account, add its code.</p><p>About security: <a href="mailto:security@faradio.app">security@faradio.app</a>. About privacy: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
+<!--frame--><nav class="pn" aria-label="Previous and next guide"><a href="usage.html"><small>Previous</small>Usage counter</a><a href="apple-watch.html"><small>Next</small>Apple Watch</a></nav><!--/frame-->
+</article>
+
+<article class="L" lang="es-MX">
+<h1>Dashcam: los videos del auto</h1>
+<p class="lede"><strong class="testing">En pruebas</strong> Después de un accidente: ve todas las cámaras y guarda una copia de los archivos originales para entregarla. En Mac, iPhone y iPad, gratis en todos los planes y sin iniciar sesión.</p>
+<!--frame--><p class="applies">Vale para la versión 0.57.0. Revisado el 31 de diciembre de 2026.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#first">Qué hacer primero</a></li><li><a href="#see">Ve los videos</a></li><li><a href="#save">Guarda los originales</a></li><li><a href="#encrypted">Videos que el auto cifró</a></li><li><a href="#private">Nada sale de tu dispositivo</a></li><li class="dashed"><a href="#later">Lo que viene después</a></li><li><a href="#limits">Lo que no hemos probado</a></li></ul></div></details></nav><!--/frame-->
+
+<h2 id="es-first">Qué hacer primero</h2>
+<ol class="steps">
+<li>Si puedes, toca el ícono de la cámara en la pantalla del auto. Así se guardan los últimos 10 minutos.</li>
+<li>Saca pronto la memoria USB: el auto graba encima de lo que nadie guardó.</li>
+<li>Conéctala a tu Mac, iPhone o iPad. Un iPhone con puerto Lightning necesita un adaptador para memorias USB.</li>
+</ol>
+<h2 id="es-see">Ve los videos</h2>
+<ol class="steps">
+<li>Abre <b>Ver videos de un accidente</b> en la primera pantalla, o <b>Dashcam</b>: en la barra lateral de la Mac (⌘9), o al final de Auto en un iPhone o iPad.</li>
+<li>Elige la memoria una vez. Faradio encuentra lo que se guardó, lo que grabó el Modo Centinela y, si nadie guardó nada, las últimas grabaciones, la más nueva primero. También abre cualquier carpeta con videos del auto.</li>
+<li>Presiona <b>Ver videos</b>. Todas las cámaras se reproducen en el mismo momento, con una barra para toda la grabación y una marca roja cuando se guardó.</li>
+<li>Presiona una cámara para verla en grande. Puedes ir cuadro por cuadro, más lento o más rápido.</li>
+</ol>
+<figure class="shot"><div class="win"><img src="../img/dashcam-es.webp" width="1400" height="1182" loading="lazy" decoding="async" alt="Dashcam en una Mac, con un accidente de muestra hecho por Faradio: seis cámaras en el mismo momento, una barra para toda la grabación con una marca roja, botones para reproducir, avanzar y cambiar la velocidad, y Guardar evidencia."></div></figure>
+<p>Las horas son las del reloj del auto, que no dice su zona horaria. Para probarlo sin una memoria, abre el accidente de muestra en la demostración.</p>
+<h2 id="es-save">Guarda los originales</h2>
+<p><b>Guardar evidencia</b> copia los archivos originales, sin cambiarlos, a la carpeta que elijas. Después vuelve a leer cada copia y la compara. La carpeta también trae un reporte de una página y una lista con el SHA-256 de cada archivo, un número que muestra que la copia es igual a lo que había en la memoria.</p>
+<ul>
+<li>Si la memoria se desconecta o detienes la copia, la carpeta dice que está incompleta, y Faradio puede seguir donde iba.</li>
+<li>Los videos que no se pueden reproducir también se guardan, y el reporte dice cuáles son.</li>
+<li>Conserva la memoria como está y no la regreses al auto: grabaría encima.</li>
+</ul>
+<figure class="shot"><div class="win"><img src="../img/dashcam-saved-es.webp" width="920" height="630" loading="lazy" decoding="async" alt="Evidencia guardada: 20 archivos originales copiados y revisados, con un reporte, y el consejo de conservar la memoria y no regresarla al auto. Datos de ejemplo."></div></figure>
+<div class="call tip"><svg class="ic" aria-hidden="true"><use href="../icons.svg#info"/></svg><div><p>Es una copia de los archivos originales para entregarla. Lo que valga para una aseguradora o una autoridad depende de ellas, y Faradio no puede prometerlo.</p></div></div>
+<div class="call warn"><svg class="ic" aria-hidden="true"><use href="../icons.svg#warn"/></svg><div><p>Los originales muestran a otras personas, placas y dónde estabas, y pueden mostrar a qué velocidad ibas. Piensa a quién se los das.</p></div></div>
+<h2 id="es-encrypted">Videos que el auto cifró</h2>
+<p>Algunos autos cifran lo que graban. Faradio marca esos videos y los guarda tal como están, pero no puede reproducirlos ni los descifra. Primero guarda una copia. Después hay dos formas que ofrece Tesla:</p>
+<ol>
+<li>En el auto que los grabó: vuelve a poner la memoria, abre el visor de videos del auto y toca el candado de cada grabación.</li>
+<li>En el sitio de Tesla, con la cuenta que tenía el auto cuando grabó. Los videos se abren en tu propio navegador.</li>
+</ol>
+<p>Después elige en Faradio la carpeta con los videos ya abiertos. Para las grabaciones nuevas, puedes apagar en el auto Cifrar grabaciones de la cámara (Encrypt Dashcam Recordings), en Controles &gt; Seguridad. Así, quien tome la memoria también podría verlas.</p>
+<h2 id="es-private">Nada sale de tu dispositivo</h2>
+<p>Faradio solo lee la memoria: nunca cambia, borra ni agrega archivos en ella. No sube los videos. Tu sistema puede dejar marcas pequeñas por su cuenta al conectar una memoria; si la tuya tiene seguro contra escritura, úsalo.</p>
+<p>Si pides ver el lugar en un mapa, el mapa viene de Apple, que recibe la zona que se muestra.</p>
+<h2 id="es-later">Lo que viene después <strong class="planned">Planeado</strong></h2>
+<p>Nada de esto existe todavía. Cada cosa vendría con el plan que se indica; ver y guardar los originales sigue siendo gratis.</p>
+<ul>
+<li>Desde Trace: un solo video con todas las cámaras, cortar la parte que importa, datos de manejo sobre el video, y difuminar caras y placas en una copia.</li>
+<li>Desde Meter: una biblioteca de lo que guardaste, junto al viaje al que pertenece.</li>
+<li>En Station: grabaciones de varios autos.</li>
+</ul>
+<h2 id="es-limits">Lo que no hemos probado</h2>
+<p><strong class="untested">Sin confirmar en un auto real</strong> Solo hemos probado Dashcam con videos de muestra hechos por Faradio, no con la memoria de un auto real. No está en el navegador ni en el Apple Watch.</p>
+<!--frame--><aside class="ask" aria-label="Ayuda"><div><h2>Respuestas rápidas</h2><ul><li><a href="../faq.html#accident-videos">¿Cómo veo los videos después de un accidente?</a></li><li><a href="../faq.html#videos-upload">¿Faradio sube mis videos?</a></li><li><a href="../faq.html#encrypted-videos">¿Faradio puede abrir los videos que el auto cifró?</a></li></ul></div><div><h2>¿Todavía tienes una pregunta?</h2><p>Escribe a <a href="mailto:support@faradio.app">support@faradio.app</a>. Si tienes una cuenta, agrega su código.</p><p>Sobre seguridad: <a href="mailto:security@faradio.app">security@faradio.app</a>. Sobre privacidad: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
+<!--frame--><nav class="pn" aria-label="Guía anterior y siguiente"><a href="usage.html"><small>Anterior</small>Contador de uso</a><a href="apple-watch.html"><small>Siguiente</small>Apple Watch</a></nav><!--/frame-->
+</article>
+</main>
+</div>
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-nav"><a href="../"><span class="L" lang="en">Home</span><span class="L" lang="es-MX">Inicio</span></a> <a href="../whats-new.html"><span class="L" lang="en">What’s new</span><span class="L" lang="es-MX">Novedades</span></a> <a href="../faq.html"><span class="L" lang="en">FAQ</span><span class="L" lang="es-MX">Preguntas</span></a> <a href="./"><span class="L" lang="en">Docs</span><span class="L" lang="es-MX">Guías</span></a> <a class="support" href="../support-faradio.html" hidden><span class="L" lang="en">Support Faradio</span><span class="L" lang="es-MX">Apoya a Faradio</span></a> <span><span class="L" lang="en">Privacy notice and terms: coming</span><span class="L" lang="es-MX">Aviso de privacidad y términos: próximamente</span></span></p>
+    <p><span class="L" lang="en">Faradio works with Tesla vehicles through Tesla’s official Fleet API. Faradio is an independent product of Soluciones en Redes Digitales S de RL de CV (SOREDI). It is not affiliated with, authorised, endorsed or sponsored by Tesla, Inc., and no part of it is a Tesla product. “Tesla”, “Model S”, “Model 3”, “Model X”, “Model Y” and “Cybertruck” are trademarks of Tesla, Inc., used here only to identify the vehicles Faradio works with. All trademarks belong to their respective owners.</span><span class="L" lang="es-MX">Faradio funciona con vehículos Tesla a través de la Fleet API oficial de Tesla. Faradio es un producto independiente de Soluciones en Redes Digitales S de RL de CV (SOREDI). No está afiliada a Tesla, Inc., ni cuenta con su autorización, respaldo o patrocinio, y ninguna parte de ella es un producto de Tesla. «Tesla», «Model S», «Model 3», «Model X», «Model Y» y «Cybertruck» son marcas de Tesla, Inc., usadas aquí solo para identificar los vehículos con los que Faradio funciona. Todas las marcas pertenecen a sus respectivos dueños.</span></p>
+    <p><span class="L" lang="en">This site uses no cookies and no trackers. It only remembers your language, in your own browser.</span><span class="L" lang="es-MX">Este sitio no usa cookies ni rastreadores. Solo recuerda tu idioma, en tu propio navegador.</span></p>
+    <p>© 2026 Soluciones en Redes Digitales S de RL de CV (SOREDI)</p>
+  </div>
+</footer>
+</body>
+</html>

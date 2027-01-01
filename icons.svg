@@ -14,6 +14,8 @@
 <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.4 19.2 12 7 19.6Z"/></symbol>
 <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6.8V12L15.6 14.2"/></symbol>
 <symbol id="check" viewBox="0 0 24 24"><path d="M4 12.8 9.4 18.2 20 6.4"/></symbol>
+<symbol id="dashcam" viewBox="0 0 24 24"><rect x="2.8" y="7" width="18.4" height="12.6" rx="2.6"/><path d="M8.4 7V4.4H15.6V7M17.6 10.4H17.7"/><circle cx="12" cy="13.3" r="3.5"/></symbol>
+<symbol id="watch" viewBox="0 0 24 24"><rect x="6" y="6.2" width="12" height="11.6" rx="3"/><path d="M8.6 6.2 9.2 2.6H14.8L15.4 6.2M8.6 17.8 9.2 21.4H14.8L15.4 17.8M12 9.4V12.2L13.8 13.4"/></symbol>
 <symbol id="phone" viewBox="0 0 24 24"><rect x="6.6" y="2.6" width="10.8" height="18.8" rx="2.8"/><path d="M10.6 18.4H13.4"/></symbol>
 <symbol id="web" viewBox="0 0 24 24"><rect x="2.8" y="4" width="18.4" height="16" rx="2.6"/><path d="M2.8 8.8H21.2M5.8 6.4H5.9M8.4 6.4H8.5"/></symbol>
 <symbol id="search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="6.6"/><path d="M15.6 15.6 21 21"/></symbol>
