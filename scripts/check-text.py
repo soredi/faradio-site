@@ -7,13 +7,13 @@ import pathlib, re, sys
 from html.parser import HTMLParser
 
 ROOT = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else pathlib.Path(__file__).parent.parent).resolve()
-SKIP = {"scripts", "revision", ".git", "README.md", "capturas"}
+SKIP = {"scripts", "revision", ".git", "README.md", "capturas", "notas"}
 FORBIDDEN = [
     r"soredi\s+games",
     r"end[\s-]+to[\s-]+end", r"extremo\s+a\s+extremo", r"\be2ee\b",
     r"zero[\s-]+knowledge", r"conocimiento\s+cero",
     r"nobody\s+can\s+(see|read)\s+your\s+data", r"no\s+one\s+can\s+(see|read)\s+your\s+data",
-    r"nadie\s+puede\s+(ver|leer)\s+tus\s+datos",
+    r"nadie\s+puede\s+(ver|leer)\s+tus\s+datos", r"only\s+you\s+(hold|have)\s+the\s+key", r"solo\s+t[uú]\s+tienes\s+la\s+llave",
     # Not until the protocol is published and an outside audit passes.
     r"you\s+hold\s+the\s+key", r"t[uú]\s+tienes\s+la\s+llave", r"la\s+llave\s+la\s+tienes",
     r"(we|soredi|faradio[’']s\s+\w+)\s+(can[’']t|cannot|can\s+not)\s+(read|open|see)", r"no\s+podemos\s+(leer|abrir|ver)", r"by\s+you\s+or\s+by\s+soredi", r"ni\s+t[uú]\s+ni\s+soredi",

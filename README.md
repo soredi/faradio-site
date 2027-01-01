@@ -31,7 +31,7 @@ JavaScript: no build step, no dependencies, no external requests.
   `-s` are crops for tablets (up to 60rem) and `-xs` for phones (up to 30rem), small enough to be read there.
   `scripts/make-images.sh <app repo>` cuts most of them again; it says where each comes from.
   `scripts/make-images-047.py <app repo> <web app repo>` cuts those of 0.35 to 0.47, and `scripts/make-images-050.py <app repo>` those of 0.48 to 0.50, and
-  `scripts/make-images-054.py <app repo>` those of iPhone and iPad, and `scripts/make-images-057.py <app repo>` Dashcam, Apple Watch, the sign-in and the gift. `road.svg` is the drawn road at the top of the FAQ and the guides.
+  `scripts/make-images-054.py <app repo>` those of iPhone and iPad, and `scripts/make-images-057.py <app repo>` Dashcam, the sign-in and the gift, and `scripts/make-images-060.py <app repo>` Apple Watch. `road.svg` is the drawn road at the top of the FAQ and the guides.
 - `_headers`: a strict Content-Security-Policy (only this site's own scripts, styles and images) and the other
   security headers. No inline scripts or styles, or the browser blocks them. Anything a third party injects
   (Cloudflare Web Analytics, for one) is blocked too. `Strict-Transport-Security` covers only faradio.app, not its
@@ -92,11 +92,14 @@ builds `terms.html` and `privacy.html`, in both languages, to look at them. Noth
 To publish them, once approved: `scripts/export.sh <output folder> <legal folder>`. It refuses, and leaves no output, while any text has a
 `[REVISAR: …]` or `[COMPLETAR: …]` note or says that it is a draft. Without the second folder, the pages are never in the output. Add the links in the footer then.
 
-`revision/` and `docs/capturas/` have review screenshots. They aren't part of the site: `scripts/export.sh` leaves them out,
+`revision/` and `docs/capturas/` have review screenshots, and `notas/` has notes for the lawyer. They aren't part of the site: `scripts/export.sh` leaves them out,
 so never deploy the repo folder itself.
 
 ## Changes
 
+- **0.60.0 (December 2026).** The Apple Watch's new look, with captures that have the drawing of the car and not its photo, which the watch doesn't receive yet. Planned, and marked so: live data sent by the car, the owner's
+  permission for a driver, the watch without the iPhone, the garage door, and every control from the browser. Plans says what the servers answer on Free. New questions: `watch-shows`, `watch-drawing`, `garage`, `owner-permission`.
+  What the legal texts lack is in `notas/para-abogado-2026-12-31.md`.
 - **0.59.0 (December 2026).** Up to date with 0.58 and 0.59. New guide `docs/controls.html` (every control, its plan, remote start, why one is greyed out) and questions on controls, live data and trips that never were.
   The comparison in `docs/plans.html` follows the service's catalogue (`PlanCatalog.cs`, `CommandCatalog.cs`), which is what is enforced. CarPlay is not mentioned anywhere until Apple grants its permission.
 - **0.57.0 (December 2026).** Up to date with 0.55 to 0.57: sign-in with the Tesla account only, Dashcam and Apple Watch, each with a section in the home page, a guide (`docs/dashcam.html`, `docs/apple-watch.html`) and questions.
@@ -132,4 +135,4 @@ Cloudflare Pages, by hand:
     scripts/export.sh /tmp/faradio-site-out
     npx wrangler@3 pages deploy /tmp/faradio-site-out --project-name sgd023-webapp-site-pro --branch main
 
-`scripts/export.sh` copies what is public and leaves out `README.md`, `scripts/`, `revision/` and `docs/capturas/`.
+`scripts/export.sh` copies what is public and leaves out `README.md`, `scripts/`, `notas/`, `revision/` and `docs/capturas/`.
