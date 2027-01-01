@@ -7,7 +7,7 @@ adding a guide (put it in GROUPS), renaming a heading, or changing VERSION. Runn
 import html, json, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-VERSION, CHECKED = "0.73.0", ("1 January 2027", "1 de enero de 2027")
+VERSION, CHECKED = "0.77.0", ("1 January 2027", "1 de enero de 2027")
 
 # Task, icon, and its guides: file, short name, what it answers, and the questions of the FAQ that go with it.
 GROUPS = [
@@ -19,6 +19,9 @@ GROUPS = [
         ("overview", "Overview, last drive, month", "Resumen, último viaje y mes", "Read the road, the last drive card and the month.", "Lee el camino, la tarjeta del último viaje y el mes.", ["shows", "last-trip"]),
         ("screens", "Every screen", "Todas las pantallas", "What each section shows, and how often it updates.", "Qué muestra cada sección y cada cuánto se actualiza.", ["live-data", "approx", "data-age", "invented-trips"]),
         ("controls", "Controls and remote start", "Controles y arranque remoto", "What each one does, its plan, and why one is greyed out.", "Qué hace cada uno, su plan y por qué uno se ve apagado.", ["plan-lock", "control-greyed", "remote-start", "fun-sounds", "which-controls", "garage"]),
+        ("orders", "Orders from this device", "Órdenes desde este dispositivo", "Read-only mode, Touch ID and the command log.", "Solo lectura, Touch ID y la bitácora de comandos.", ["stop-orders", "log-location"]),
+        ("garage", "Open your garage", "Abre tu cochera", "With a HomeLink car: what you need and why it asks where you are.", "Con un auto con HomeLink: qué necesitas y por qué pide dónde estás.", ["garage", "garage-location"]),
+        ("widgets", "Widgets and the Lock Screen", "Widgets y pantalla de bloqueo", "Your car on the Home and Lock Screen, and the charge live.", "Tu auto en las pantallas de inicio y bloqueo, y la carga en vivo.", ["widgets", "widget-last-seen", "activity-stops"]),
         ("siri", "Siri and Shortcuts", "Siri y Atajos", "What you can say, and what always asks first.", "Lo que puedes decir, y lo que siempre pregunta antes.", ["siri", "automatic"]),
         ("alerts-maintenance", "Alerts and maintenance", "Avisos y mantenimiento", "What it warns you about, quiet hours, service and tires.", "De qué te avisa, horas de silencio, servicio y llantas.", ["notifications", "notify-closed", "automatic"]),
         ("usage", "Usage counter", "Contador de uso", "How often it woke your car, and why.", "Cuántas veces despertó a tu auto, y por qué.", ["usage", "sleeping-cars"]),
@@ -27,6 +30,7 @@ GROUPS = [
     ]),
     ("charging", "charging", "Charging and costs", "Carga y costos", [
         ("charging-history", "Charging history", "Historial de carga", "What each label says about how much was seen.", "Qué dice cada etiqueta sobre lo que se alcanzó a ver.", ["gaps", "manual-cost"]),
+        ("by-hand", "By hand, drivers and tires", "A mano, conductores y llantas", "Add what Faradio didn’t see, say who drove, compare consumption.", "Agrega lo que Faradio no vio, di quién manejó y compara el consumo.", ["add-by-hand", "who-drove", "tire-use"]),
         ("costs", "Costs, CFE and DAC", "Costos, CFE y DAC", "Where prices come from, and how DAC works.", "De dónde salen los precios y cómo funciona la DAC.", ["cost", "cfe-dac"]),
         ("home-charger", "Home charger", "Cargador de casa", "Your Wall Connector: status, charges and cost.", "Tu Wall Connector: estado, cargas y costo.", ["home-charger"]),
     ]),

@@ -54,6 +54,9 @@
 <li><a href="overview.html"><span class="L" lang="en">Overview, last drive, month</span><span class="L" lang="es-MX">Resumen, último viaje y mes</span></a></li>
 <li><a href="screens.html"><span class="L" lang="en">Every screen</span><span class="L" lang="es-MX">Todas las pantallas</span></a></li>
 <li><a href="controls.html"><span class="L" lang="en">Controls and remote start</span><span class="L" lang="es-MX">Controles y arranque remoto</span></a></li>
+<li><a href="orders.html"><span class="L" lang="en">Orders from this device</span><span class="L" lang="es-MX">Órdenes desde este dispositivo</span></a></li>
+<li><a href="garage.html"><span class="L" lang="en">Open your garage</span><span class="L" lang="es-MX">Abre tu cochera</span></a></li>
+<li><a href="widgets.html"><span class="L" lang="en">Widgets and the Lock Screen</span><span class="L" lang="es-MX">Widgets y pantalla de bloqueo</span></a></li>
 <li><a href="siri.html"><span class="L" lang="en">Siri and Shortcuts</span><span class="L" lang="es-MX">Siri y Atajos</span></a></li>
 <li><a href="alerts-maintenance.html"><span class="L" lang="en">Alerts and maintenance</span><span class="L" lang="es-MX">Avisos y mantenimiento</span></a></li>
 <li><a href="usage.html"><span class="L" lang="en">Usage counter</span><span class="L" lang="es-MX">Contador de uso</span></a></li>
@@ -63,6 +66,7 @@
 <p><span class="L" lang="en">Charging and costs</span><span class="L" lang="es-MX">Carga y costos</span></p>
 <ul>
 <li><a href="charging-history.html"><span class="L" lang="en">Charging history</span><span class="L" lang="es-MX">Historial de carga</span></a></li>
+<li><a href="by-hand.html"><span class="L" lang="en">By hand, drivers and tires</span><span class="L" lang="es-MX">A mano, conductores y llantas</span></a></li>
 <li><a href="costs.html"><span class="L" lang="en">Costs, CFE and DAC</span><span class="L" lang="es-MX">Costos, CFE y DAC</span></a></li>
 <li><a href="home-charger.html"><span class="L" lang="en">Home charger</span><span class="L" lang="es-MX">Cargador de casa</span></a></li>
 </ul>
@@ -102,7 +106,7 @@
 <article class="L" lang="en">
 <h1>Troubleshooting</h1>
 <p class="lede">These are the app’s own messages, word for word. Type a few words of yours in the search, or use your browser’s (⌘F).</p>
-<!--frame--><p class="applies">Applies to version 0.73.0. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#car">The car</a></li><li><a href="#key">The virtual key</a></li><li><a href="#commands">Commands</a></li><li><a href="#account">Tesla account and connection</a></li><li><a href="#mac">Your Mac and your history</a></li><li><a href="#web">The browser and the service</a></li><li><a href="#devices">Apple Watch and Dashcam</a></li><li><a href="#plans">Plans and payment</a></li><li><a href="#data">Something is missing or looks wrong</a></li><li><a href="#help">Still stuck?</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Applies to version 0.77.0. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#car">The car</a></li><li><a href="#key">The virtual key</a></li><li><a href="#commands">Commands</a></li><li><a href="#account">Tesla account and connection</a></li><li><a href="#mac">Your Mac and your history</a></li><li><a href="#web">The browser and the service</a></li><li><a href="#devices">Apple Watch and Dashcam</a></li><li><a href="#plans">Plans and payment</a></li><li><a href="#data">Something is missing or looks wrong</a></li><li><a href="#help">Still stuck?</a></li></ul></div></details></nav><!--/frame-->
 <h2 id="car">The car</h2>
 <h3 id="asleep">The car is asleep or offline.</h3>
 <p>This is normal after the car has been parked for a while. You still see its last reading. Press <b>Wake</b> if you need live data.</p>
@@ -138,6 +142,10 @@
 <p>Remote start needs it. Turn it on in the car and try again. <a href="controls.html#remote-start">How remote start works</a>.</p>
 <h3 id="not-offered">Faradio's servers cannot send this command yet. Nothing was sent to the car. Use it from the Tesla app.</h3>
 <p>The newest controls need the newest version of our servers. Update Faradio and try again later. <a href="controls.html#greyed">Other reasons a control is off</a>.</p>
+<h3 id="read-only">Read-only mode is on: this device doesn't send orders.</h3>
+<p>Turn it off in <b>Settings &gt; Security</b>. <a href="orders.html#read-only">Read-only mode</a>.</p>
+<h3 id="garage-location">The garage asks for your location and nothing is sent</h3>
+<p>Give Faradio permission, with the precise location, in your device’s Settings. <a href="garage.html#location">Why it asks</a>.</p>
 <h3 id="not-in-park">The car isn't in Park.</h3>
 <p>Put the car in Park and send the command again.</p>
 <h3 id="not-plugged">The car isn't plugged in to a charger.</h3>
@@ -243,7 +251,7 @@
 <article class="L" lang="es-MX">
 <h1>Solución de problemas</h1>
 <p class="lede">Estos son los mensajes de la app, palabra por palabra. Escribe unas palabras del tuyo en la búsqueda, o usa la de tu navegador (⌘F).</p>
-<!--frame--><p class="applies">Vale para la versión 0.73.0. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#car">El auto</a></li><li><a href="#key">La llave virtual</a></li><li><a href="#commands">Comandos</a></li><li><a href="#account">Cuenta de Tesla y conexión</a></li><li><a href="#mac">Tu Mac y tu historial</a></li><li><a href="#web">El navegador y el servicio</a></li><li><a href="#devices">Apple Watch y Dashcam</a></li><li><a href="#plans">Planes y pago</a></li><li><a href="#data">Falta algo o se ve mal</a></li><li><a href="#help">¿Sigues con el problema?</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Vale para la versión 0.77.0. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#car">El auto</a></li><li><a href="#key">La llave virtual</a></li><li><a href="#commands">Comandos</a></li><li><a href="#account">Cuenta de Tesla y conexión</a></li><li><a href="#mac">Tu Mac y tu historial</a></li><li><a href="#web">El navegador y el servicio</a></li><li><a href="#devices">Apple Watch y Dashcam</a></li><li><a href="#plans">Planes y pago</a></li><li><a href="#data">Falta algo o se ve mal</a></li><li><a href="#help">¿Sigues con el problema?</a></li></ul></div></details></nav><!--/frame-->
 <h2 id="es-car">El auto</h2>
 <h3 id="es-asleep">El auto está dormido o sin conexión.</h3>
 <p>Es normal cuando el auto lleva un rato estacionado. Sigues viendo su última lectura. Oprime <b>Despertar</b> si necesitas datos en vivo.</p>
@@ -279,6 +287,10 @@
 <p>El arranque remoto la necesita. Enciéndela en el auto e intenta de nuevo. <a href="controls.html#remote-start">Cómo funciona el arranque remoto</a>.</p>
 <h3 id="es-not-offered">Los servidores de Faradio todavía no pueden enviar este comando. No se envió nada al auto. Úsalo desde la app de Tesla.</h3>
 <p>Los controles más nuevos necesitan la versión más nueva de nuestros servidores. Actualiza Faradio e intenta más tarde. <a href="controls.html#greyed">Otros motivos por los que un control se ve apagado</a>.</p>
+<h3 id="es-read-only">El modo de solo lectura está encendido: este dispositivo no manda órdenes.</h3>
+<p>Apágalo en <b>Ajustes &gt; Seguridad</b>. <a href="orders.html#read-only">Modo de solo lectura</a>.</p>
+<h3 id="es-garage-location">La cochera pide tu ubicación y no se manda nada</h3>
+<p>Dale permiso a Faradio, con la ubicación precisa, en los Ajustes de tu dispositivo. <a href="garage.html#location">Por qué la pide</a>.</p>
 <h3 id="es-not-in-park">El auto no está en Park.</h3>
 <p>Pon el auto en Park y envía el comando otra vez.</p>
 <h3 id="es-not-plugged">El auto no está conectado a un cargador.</h3>

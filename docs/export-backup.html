@@ -54,6 +54,9 @@
 <li><a href="overview.html"><span class="L" lang="en">Overview, last drive, month</span><span class="L" lang="es-MX">Resumen, último viaje y mes</span></a></li>
 <li><a href="screens.html"><span class="L" lang="en">Every screen</span><span class="L" lang="es-MX">Todas las pantallas</span></a></li>
 <li><a href="controls.html"><span class="L" lang="en">Controls and remote start</span><span class="L" lang="es-MX">Controles y arranque remoto</span></a></li>
+<li><a href="orders.html"><span class="L" lang="en">Orders from this device</span><span class="L" lang="es-MX">Órdenes desde este dispositivo</span></a></li>
+<li><a href="garage.html"><span class="L" lang="en">Open your garage</span><span class="L" lang="es-MX">Abre tu cochera</span></a></li>
+<li><a href="widgets.html"><span class="L" lang="en">Widgets and the Lock Screen</span><span class="L" lang="es-MX">Widgets y pantalla de bloqueo</span></a></li>
 <li><a href="siri.html"><span class="L" lang="en">Siri and Shortcuts</span><span class="L" lang="es-MX">Siri y Atajos</span></a></li>
 <li><a href="alerts-maintenance.html"><span class="L" lang="en">Alerts and maintenance</span><span class="L" lang="es-MX">Avisos y mantenimiento</span></a></li>
 <li><a href="usage.html"><span class="L" lang="en">Usage counter</span><span class="L" lang="es-MX">Contador de uso</span></a></li>
@@ -63,6 +66,7 @@
 <p><span class="L" lang="en">Charging and costs</span><span class="L" lang="es-MX">Carga y costos</span></p>
 <ul>
 <li><a href="charging-history.html"><span class="L" lang="en">Charging history</span><span class="L" lang="es-MX">Historial de carga</span></a></li>
+<li><a href="by-hand.html"><span class="L" lang="en">By hand, drivers and tires</span><span class="L" lang="es-MX">A mano, conductores y llantas</span></a></li>
 <li><a href="costs.html"><span class="L" lang="en">Costs, CFE and DAC</span><span class="L" lang="es-MX">Costos, CFE y DAC</span></a></li>
 <li><a href="home-charger.html"><span class="L" lang="en">Home charger</span><span class="L" lang="es-MX">Cargador de casa</span></a></li>
 </ul>
@@ -102,13 +106,13 @@
 <article class="L" lang="en">
 <h1>Export and backup</h1>
 <p class="lede">Take your whole history with you at any time, bring it from another app, or copy it by hand. Automatic backups are still planned.</p>
-<!--frame--><p class="applies">Applies to version 0.73.0. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#export">Export</a></li><li><a href="#import">Bring history from another app</a></li><li><a href="#automatic">Automatic backup</a></li><li><a href="#by-hand">Copy it by hand</a></li><li><a href="#restore">Restore</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Applies to version 0.77.0. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#export">Export</a></li><li><a href="#import">Bring history from another app</a></li><li><a href="#automatic">Automatic backup</a></li><li><a href="#by-hand">Copy it by hand</a></li><li><a href="#restore">Restore</a></li></ul></div></details></nav><!--/frame-->
 <h2 id="export">Export</h2>
 <ol>
 <li>Choose <b>File &gt; Export History…</b></li>
 <li>Pick a folder and press <b>Export Here</b>.</li>
 </ol>
-<p>You get CSV files, which any spreadsheet can open, and a checked copy of the SQLite database. It works signed out and offline. Estimates keep their label in the exported file.</p>
+<p>You get CSV files, which any spreadsheet can open, and a checked copy of the SQLite database. It works signed out and offline. Estimates keep their label in the exported file. What you <a href="by-hand.html">entered by hand</a> goes apart, in <code>entered-by-hand.csv</code>, and driver labels travel in the trips file and the mileage report.</p>
 <p>It is this way on every plan, and it stays this way if you cancel. The same button is in <b>Settings &gt; General</b>.</p>
 
 <h2 id="import">Bring history from another app</h2>
@@ -142,13 +146,13 @@
 <article class="L" lang="es-MX">
 <h1>Exportar y respaldar</h1>
 <p class="lede">Llévate todo tu historial cuando quieras, tráelo de otra app o cópialo a mano. Los respaldos automáticos siguen planeados.</p>
-<!--frame--><p class="applies">Vale para la versión 0.73.0. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#export">Exportar</a></li><li><a href="#import">Trae historial de otra app</a></li><li><a href="#automatic">Respaldo automático</a></li><li><a href="#by-hand">Cópialo a mano</a></li><li><a href="#restore">Restaurar</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Vale para la versión 0.77.0. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#export">Exportar</a></li><li><a href="#import">Trae historial de otra app</a></li><li><a href="#automatic">Respaldo automático</a></li><li><a href="#by-hand">Cópialo a mano</a></li><li><a href="#restore">Restaurar</a></li></ul></div></details></nav><!--/frame-->
 <h2 id="es-export">Exportar</h2>
 <ol>
 <li>Elige <b>Archivo &gt; Exportar historial…</b></li>
 <li>Elige una carpeta y presiona <b>Exportar aquí</b>.</li>
 </ol>
-<p>Obtienes archivos CSV, que abre cualquier hoja de cálculo, y una copia comprobada de la base de datos SQLite. Funciona sin sesión y sin conexión. Lo estimado conserva su etiqueta en el archivo exportado.</p>
+<p>Obtienes archivos CSV, que abre cualquier hoja de cálculo, y una copia comprobada de la base de datos SQLite. Funciona sin sesión y sin conexión. Lo estimado conserva su etiqueta en el archivo exportado. Lo que <a href="by-hand.html">escribiste a mano</a> va aparte, en <code>entered-by-hand.csv</code>, y las etiquetas de conductor van en el archivo de viajes y en el reporte de kilometraje.</p>
 <p>Es así en todos los planes, y sigue así si cancelas. El mismo botón está en <b>Ajustes &gt; General</b>.</p>
 
 <h2 id="es-import">Trae historial de otra app</h2>

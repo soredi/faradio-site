@@ -54,6 +54,9 @@
 <li><a href="overview.html"><span class="L" lang="en">Overview, last drive, month</span><span class="L" lang="es-MX">Resumen, último viaje y mes</span></a></li>
 <li><a href="screens.html"><span class="L" lang="en">Every screen</span><span class="L" lang="es-MX">Todas las pantallas</span></a></li>
 <li><a href="controls.html"><span class="L" lang="en">Controls and remote start</span><span class="L" lang="es-MX">Controles y arranque remoto</span></a></li>
+<li><a href="orders.html"><span class="L" lang="en">Orders from this device</span><span class="L" lang="es-MX">Órdenes desde este dispositivo</span></a></li>
+<li><a href="garage.html"><span class="L" lang="en">Open your garage</span><span class="L" lang="es-MX">Abre tu cochera</span></a></li>
+<li><a href="widgets.html"><span class="L" lang="en">Widgets and the Lock Screen</span><span class="L" lang="es-MX">Widgets y pantalla de bloqueo</span></a></li>
 <li><a href="siri.html"><span class="L" lang="en">Siri and Shortcuts</span><span class="L" lang="es-MX">Siri y Atajos</span></a></li>
 <li><a href="alerts-maintenance.html"><span class="L" lang="en">Alerts and maintenance</span><span class="L" lang="es-MX">Avisos y mantenimiento</span></a></li>
 <li><a href="usage.html"><span class="L" lang="en">Usage counter</span><span class="L" lang="es-MX">Contador de uso</span></a></li>
@@ -63,6 +66,7 @@
 <p><span class="L" lang="en">Charging and costs</span><span class="L" lang="es-MX">Carga y costos</span></p>
 <ul>
 <li><a href="charging-history.html"><span class="L" lang="en">Charging history</span><span class="L" lang="es-MX">Historial de carga</span></a></li>
+<li><a href="by-hand.html"><span class="L" lang="en">By hand, drivers and tires</span><span class="L" lang="es-MX">A mano, conductores y llantas</span></a></li>
 <li><a href="costs.html"><span class="L" lang="en">Costs, CFE and DAC</span><span class="L" lang="es-MX">Costos, CFE y DAC</span></a></li>
 <li><a href="home-charger.html"><span class="L" lang="en">Home charger</span><span class="L" lang="es-MX">Cargador de casa</span></a></li>
 </ul>
@@ -102,7 +106,7 @@
 <article class="L" lang="en">
 <h1>Faradio on Apple Watch</h1>
 <p class="lede"><strong class="testing">In testing</strong> Your real car on your wrist, with 27 controls, through Faradio on your iPhone. It is in the beta, by invitation.</p>
-<!--frame--><p class="applies">Applies to version 0.73.0. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#install">Put it on your watch</a></li><li><a href="#iphone">It needs your iPhone</a></li><li><a href="#see">What you see</a></li><li><a href="#controls">The controls</a></li><li class="dashed"><a href="#not-yet">What it doesn’t do yet</a></li><li><a href="#tested">What we have seen working</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Applies to version 0.77.0. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#install">Put it on your watch</a></li><li><a href="#iphone">It needs your iPhone</a></li><li><a href="#see">What you see</a></li><li><a href="#controls">The controls</a></li><li><a href="#complication">On the watch face</a></li><li class="dashed"><a href="#not-yet">What it doesn’t do yet</a></li><li><a href="#tested">What we have seen working</a></li></ul></div></details></nav><!--/frame-->
 
 <div class="wrists"><div class="win"><img src="../img/watch-car-en.webp" width="422" height="514" loading="lazy" decoding="async" alt="The car on an Apple Watch, with a sample car: 76%, 353 km, parked. A drawing of its model stands on the battery road; below, the sign of the locks and Read just now."></div><div class="win"><img src="../img/watch-controls-en.webp" width="422" height="514" loading="lazy" decoding="async" alt="The first controls on the watch, as tiles: locks, climate, trunk and charging, each with its state and its color. Sample car."></div><div class="win"><img src="../img/watch-temperature-en.webp" width="422" height="514" loading="lazy" decoding="async" alt="Choosing the temperature on the watch: 21.0 degrees, less, more, and a wide Set button."></div><div class="win"><img src="../img/watch-asks-en.webp" width="422" height="514" loading="lazy" decoding="async" alt="The watch asks: Open the trunk? Make sure there is clear space behind the car. Two wide buttons: Open trunk, and Cancel."></div></div>
 <h2 id="install">Put it on your watch</h2>
@@ -144,24 +148,41 @@
 </div>
 <p>You choose temperature, seats, limit and current with the crown or the buttons, and nothing is sent until you press <b>Set</b>. When the watch asks first, it shows one wide button with the action, and <b>Cancel</b> always in sight.</p>
 <p>What can’t be used stays in its place, dimmed, and says why when you press it: the car doesn’t have it, or it is moving. <strong class="testing">In testing</strong> Since version 0.59, defrost, the climate modes, cabin overheat protection, media and closing the windows can be sent from the watch too. The plans are the same as in the other apps. <a href="controls.html">Every control, and its plan</a>.</p>
+<h2 id="complication">On the watch face</h2>
+<p><strong class="testing">In testing</strong> Since version 0.74.0, a complication with your car, on every plan. We haven’t seen it on a real watch yet.</p>
+<ol class="steps">
+<li>Open Faradio once on the iPhone and on the watch.</li>
+<li>Touch and hold the watch face, press <b>Edit</b> and go to the complications.</li>
+<li>Choose Faradio and your car. Two cars are two complications.</li>
+</ol>
+<div class="scroll" role="region" tabindex="0" aria-label="Shape">
+<table>
+<thead><tr><th scope="col">Shape</th><th scope="col">What it shows</th></tr></thead>
+<tbody>
+<tr><th scope="row">Rectangle</th><td>Name, age of the reading, battery, range, a drawing of the model, locks and what the car is doing</td></tr>
+<tr><th scope="row">Circle and corner</th><td>The battery, with the state or the age</td></tr>
+<tr><th scope="row">One line</th><td>Battery, range, and locks or the time left to charge</td></tr>
+</tbody>
+</table>
+</div>
+<p>After 15 minutes a reading is told in the past, such as “Was charging”. It shows no location and sends nothing. If it says “Signed out” or “Waiting for iPhone”, open Faradio on the iPhone, sign in, and open it once on the watch.</p>
 <h2 id="not-yet">What it doesn’t do yet <strong class="planned">Planned</strong></h2>
 <ul>
 <li>Show the real picture of your car, the nickname of your account and the version of the app.</li>
 <li>Unlock the car, or start it remotely. Today, use Faradio on the iPhone.</li>
 <li>Work without the iPhone nearby. You would pair the watch once and confirm it on the iPhone, with up to three watches. It would unlock the car only if the watch has a passcode.</li>
-<li>Show your car on the watch face, with a complication.</li>
 </ul>
 <h2 id="tested">What we have seen working</h2>
 <p>On a real watch with a real car: the car’s state, and flashing the lights. <strong class="untested">Not confirmed on a real car</strong> The other controls from the watch.</p>
 <p>The look of version 0.60 we have seen only in watch simulators of three sizes, not on a real watch yet.</p>
-<!--frame--><aside class="ask" aria-label="Help"><div><h2>Quick answers</h2><ul><li><a href="../faq.html#watch-shows">What does the watch show?</a></li><li><a href="../faq.html#watch-drawing">Why do I see a drawing of the car on the watch?</a></li><li><a href="../faq.html#watch-iphone">Do I need my iPhone for the watch?</a></li><li><a href="../faq.html#watch-unlock">Why is unlock not on the watch yet?</a></li><li><a href="../faq.html#widgets">Is there a widget for the iPhone or the watch face?</a></li></ul></div><div><h2>Still have a question?</h2><p>Write to <a href="mailto:support@faradio.app">support@faradio.app</a>. If you have an account, add its code.</p><p>About security: <a href="mailto:security@faradio.app">security@faradio.app</a>. About privacy: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
+<!--frame--><aside class="ask" aria-label="Help"><div><h2>Quick answers</h2><ul><li><a href="../faq.html#watch-shows">What does the watch show?</a></li><li><a href="../faq.html#watch-drawing">Why do I see a drawing of the car on the watch?</a></li><li><a href="../faq.html#watch-iphone">Do I need my iPhone for the watch?</a></li><li><a href="../faq.html#watch-unlock">Why is unlock not on the watch yet?</a></li><li><a href="../faq.html#widgets">How do I add the widget?</a></li></ul></div><div><h2>Still have a question?</h2><p>Write to <a href="mailto:support@faradio.app">support@faradio.app</a>. If you have an account, add its code.</p><p>About security: <a href="mailto:security@faradio.app">security@faradio.app</a>. About privacy: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
 <!--frame--><nav class="pn" aria-label="Previous and next guide"><a href="dashcam.html"><small>Previous</small>Dashcam: the car’s videos</a><a href="charging-history.html"><small>Next</small>Charging history</a></nav><!--/frame-->
 </article>
 
 <article class="L" lang="es-MX">
 <h1>Faradio en el Apple Watch</h1>
 <p class="lede"><strong class="testing">En pruebas</strong> Tu auto real en la muñeca, con 27 controles, a través de Faradio en tu iPhone. Está en la beta, por invitación.</p>
-<!--frame--><p class="applies">Vale para la versión 0.73.0. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#install">Ponlo en tu reloj</a></li><li><a href="#iphone">Necesita tu iPhone</a></li><li><a href="#see">Lo que ves</a></li><li><a href="#controls">Los controles</a></li><li class="dashed"><a href="#not-yet">Lo que todavía no hace</a></li><li><a href="#tested">Lo que hemos visto funcionar</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Vale para la versión 0.77.0. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#install">Ponlo en tu reloj</a></li><li><a href="#iphone">Necesita tu iPhone</a></li><li><a href="#see">Lo que ves</a></li><li><a href="#controls">Los controles</a></li><li><a href="#complication">En la carátula del reloj</a></li><li class="dashed"><a href="#not-yet">Lo que todavía no hace</a></li><li><a href="#tested">Lo que hemos visto funcionar</a></li></ul></div></details></nav><!--/frame-->
 
 <div class="wrists"><div class="win"><img src="../img/watch-car-es.webp" width="422" height="514" loading="lazy" decoding="async" alt="El auto en un Apple Watch, con un auto de ejemplo: 76%, 353 km, estacionado. Un dibujo de su modelo está sobre el camino de la batería; abajo, la señal de los seguros y Leído ahora."></div><div class="win"><img src="../img/watch-controls-es.webp" width="422" height="514" loading="lazy" decoding="async" alt="Los primeros controles en el reloj, como mosaicos: seguros, clima, cajuela y carga, cada uno con su estado y su color. Auto de ejemplo."></div><div class="win"><img src="../img/watch-temperature-es.webp" width="422" height="514" loading="lazy" decoding="async" alt="Elegir la temperatura en el reloj: 21.0 grados, menos, más, y un botón ancho, Aplicar."></div><div class="win"><img src="../img/watch-asks-es.webp" width="422" height="514" loading="lazy" decoding="async" alt="El reloj pregunta: ¿Abrir la cajuela? Asegúrate de que haya espacio libre detrás del auto. Dos botones anchos: Abrir cajuela, y Cancelar."></div></div>
 <h2 id="es-install">Ponlo en tu reloj</h2>
@@ -203,17 +224,34 @@
 </div>
 <p>La temperatura, los asientos, el límite y la corriente se eligen con la corona o los botones, y nada se manda hasta que presionas <b>Aplicar</b>. Cuando el reloj pregunta antes, muestra un botón ancho con la acción, y <b>Cancelar</b> siempre a la vista.</p>
 <p>Lo que no se puede usar se queda en su lugar, atenuado, y al presionarlo dice por qué: el auto no lo tiene, o está en movimiento. <strong class="testing">En pruebas</strong> Desde la versión 0.59, descongelar, los modos de clima, la protección contra calor, multimedia y cerrar las ventanas también se pueden enviar desde el reloj. Los planes son los mismos que en las otras apps. <a href="controls.html">Todos los controles, y su plan</a>.</p>
+<h2 id="es-complication">En la carátula del reloj</h2>
+<p><strong class="testing">En pruebas</strong> Desde la versión 0.74.0, una complicación con tu auto, en todos los planes. Todavía no la hemos visto en un reloj real.</p>
+<ol class="steps">
+<li>Abre Faradio una vez en el iPhone y en el reloj.</li>
+<li>Mantén presionada la carátula, presiona <b>Editar</b> y ve a las complicaciones.</li>
+<li>Elige Faradio y tu auto. Dos autos son dos complicaciones.</li>
+</ol>
+<div class="scroll" role="region" tabindex="0" aria-label="Forma">
+<table>
+<thead><tr><th scope="col">Forma</th><th scope="col">Lo que muestra</th></tr></thead>
+<tbody>
+<tr><th scope="row">Rectángulo</th><td>Nombre, edad de la lectura, batería, autonomía, un dibujo del modelo, los seguros y lo que hace el auto</td></tr>
+<tr><th scope="row">Círculo y esquina</th><td>La batería, con el estado o la edad</td></tr>
+<tr><th scope="row">Una línea</th><td>Batería, autonomía, y seguros o lo que falta de carga</td></tr>
+</tbody>
+</table>
+</div>
+<p>Pasados 15 minutos la lectura se cuenta en pasado, como “Estaba cargando”. No muestra ubicación ni manda nada. Si dice “Sin sesión” o “Esperando al iPhone”, abre Faradio en el iPhone, inicia sesión y ábrelo una vez en el reloj.</p>
 <h2 id="es-not-yet">Lo que todavía no hace <strong class="planned">Planeado</strong></h2>
 <ul>
 <li>Mostrar la foto real de tu auto, el apodo de tu cuenta y la versión de la app.</li>
 <li>Quitar los seguros, o arrancar el auto a distancia. Hoy, usa Faradio en el iPhone.</li>
 <li>Funcionar sin el iPhone cerca. Enlazarías el reloj una vez y lo confirmarías en el iPhone, con tres relojes como máximo. Quitaría los seguros solo si el reloj tiene código.</li>
-<li>Mostrar tu auto en la carátula del reloj, con una complicación.</li>
 </ul>
 <h2 id="es-tested">Lo que hemos visto funcionar</h2>
 <p>En un reloj real con un auto real: el estado del auto, y destellar las luces. <strong class="untested">Sin confirmar en un auto real</strong> Los demás controles desde el reloj.</p>
 <p>El aspecto de la versión 0.60 solo lo hemos visto en simuladores de reloj de tres tamaños, todavía no en un reloj real.</p>
-<!--frame--><aside class="ask" aria-label="Ayuda"><div><h2>Respuestas rápidas</h2><ul><li><a href="../faq.html#watch-shows">¿Qué muestra el reloj?</a></li><li><a href="../faq.html#watch-drawing">¿Por qué veo un dibujo del auto en el reloj?</a></li><li><a href="../faq.html#watch-iphone">¿Necesito mi iPhone para el reloj?</a></li><li><a href="../faq.html#watch-unlock">¿Por qué el reloj todavía no quita los seguros?</a></li><li><a href="../faq.html#widgets">¿Hay un widget para el iPhone o la carátula del reloj?</a></li></ul></div><div><h2>¿Todavía tienes una pregunta?</h2><p>Escribe a <a href="mailto:support@faradio.app">support@faradio.app</a>. Si tienes una cuenta, agrega su código.</p><p>Sobre seguridad: <a href="mailto:security@faradio.app">security@faradio.app</a>. Sobre privacidad: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
+<!--frame--><aside class="ask" aria-label="Ayuda"><div><h2>Respuestas rápidas</h2><ul><li><a href="../faq.html#watch-shows">¿Qué muestra el reloj?</a></li><li><a href="../faq.html#watch-drawing">¿Por qué veo un dibujo del auto en el reloj?</a></li><li><a href="../faq.html#watch-iphone">¿Necesito mi iPhone para el reloj?</a></li><li><a href="../faq.html#watch-unlock">¿Por qué el reloj todavía no quita los seguros?</a></li><li><a href="../faq.html#widgets">¿Cómo agrego el widget?</a></li></ul></div><div><h2>¿Todavía tienes una pregunta?</h2><p>Escribe a <a href="mailto:support@faradio.app">support@faradio.app</a>. Si tienes una cuenta, agrega su código.</p><p>Sobre seguridad: <a href="mailto:security@faradio.app">security@faradio.app</a>. Sobre privacidad: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
 <!--frame--><nav class="pn" aria-label="Guía anterior y siguiente"><a href="dashcam.html"><small>Anterior</small>Dashcam: los videos del auto</a><a href="charging-history.html"><small>Siguiente</small>Historial de carga</a></nav><!--/frame-->
 </article>
 </main>

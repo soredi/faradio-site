@@ -54,6 +54,9 @@
 <li><a href="overview.html"><span class="L" lang="en">Overview, last drive, month</span><span class="L" lang="es-MX">Resumen, último viaje y mes</span></a></li>
 <li><a href="screens.html"><span class="L" lang="en">Every screen</span><span class="L" lang="es-MX">Todas las pantallas</span></a></li>
 <li><a href="controls.html" aria-current="page"><span class="L" lang="en">Controls and remote start</span><span class="L" lang="es-MX">Controles y arranque remoto</span></a></li>
+<li><a href="orders.html"><span class="L" lang="en">Orders from this device</span><span class="L" lang="es-MX">Órdenes desde este dispositivo</span></a></li>
+<li><a href="garage.html"><span class="L" lang="en">Open your garage</span><span class="L" lang="es-MX">Abre tu cochera</span></a></li>
+<li><a href="widgets.html"><span class="L" lang="en">Widgets and the Lock Screen</span><span class="L" lang="es-MX">Widgets y pantalla de bloqueo</span></a></li>
 <li><a href="siri.html"><span class="L" lang="en">Siri and Shortcuts</span><span class="L" lang="es-MX">Siri y Atajos</span></a></li>
 <li><a href="alerts-maintenance.html"><span class="L" lang="en">Alerts and maintenance</span><span class="L" lang="es-MX">Avisos y mantenimiento</span></a></li>
 <li><a href="usage.html"><span class="L" lang="en">Usage counter</span><span class="L" lang="es-MX">Contador de uso</span></a></li>
@@ -63,6 +66,7 @@
 <p><span class="L" lang="en">Charging and costs</span><span class="L" lang="es-MX">Carga y costos</span></p>
 <ul>
 <li><a href="charging-history.html"><span class="L" lang="en">Charging history</span><span class="L" lang="es-MX">Historial de carga</span></a></li>
+<li><a href="by-hand.html"><span class="L" lang="en">By hand, drivers and tires</span><span class="L" lang="es-MX">A mano, conductores y llantas</span></a></li>
 <li><a href="costs.html"><span class="L" lang="en">Costs, CFE and DAC</span><span class="L" lang="es-MX">Costos, CFE y DAC</span></a></li>
 <li><a href="home-charger.html"><span class="L" lang="en">Home charger</span><span class="L" lang="es-MX">Cargador de casa</span></a></li>
 </ul>
@@ -102,7 +106,7 @@
 <article class="L" lang="en">
 <h1>Controls and remote start</h1>
 <p class="lede">What each control does, which plan it needs, which ones ask first, and why one can be greyed out.</p>
-<!--frame--><p class="applies">Applies to version 0.73.0. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#which">Every control</a></li><li><a href="#remote-start">Remote start</a></li><li><a href="#inside">When someone may be inside</a></li><li><a href="#greyed">Why a control is greyed out</a></li><li><a href="#plan-lock">A lock on a control</a></li><li><a href="#fun">The Fun group</a></li><li><a href="#quick-actions">Arrange your quick actions</a></li><li><a href="#cars">Which ones your car supports</a></li><li class="dashed"><a href="#later">What comes later</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Applies to version 0.77.0. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#which">Every control</a></li><li><a href="#remote-start">Remote start</a></li><li><a href="#inside">When someone may be inside</a></li><li><a href="#greyed">Why a control is greyed out</a></li><li><a href="#plan-lock">A lock on a control</a></li><li><a href="#fun">The Fun group</a></li><li><a href="#quick-actions">Arrange your quick actions</a></li><li><a href="#cars">Which ones your car supports</a></li><li class="dashed"><a href="#later">What comes later</a></li></ul></div></details></nav><!--/frame-->
 
 <h2 id="which">Every control</h2>
 <p>They are in Controls, on Mac, iPhone and iPad, and most are also on the <a href="apple-watch.html">Apple Watch</a>. Since version 0.59, <strong class="testing">In testing</strong>, whoever signs in with their Tesla account can use every control that Tesla opens to apps and that Faradio can send. Before, some needed your own developer credentials. A control that your plan doesn’t include shows <a href="#plan-lock">a lock</a>.</p>
@@ -117,6 +121,7 @@
 <tr><th scope="row">Trunk and frunk</th><td>Opens them</td><td>Always</td><td>From Meter</td></tr>
 <tr><th scope="row">Windows</th><td>Vent or close them</td><td>Always</td><td>From Meter</td></tr>
 <tr><th scope="row">Remote start <strong class="testing">In testing</strong></th><td>Lets someone inside drive without the key, for two minutes</td><td>Always</td><td>From Meter</td></tr>
+<tr><th scope="row">Garage <strong class="untested">Not confirmed on a real car</strong></th><td><a href="garage.html">Sends your HomeLink door its signal</a>. Not on the watch or with Siri</td><td>Always</td><td>From Meter</td></tr>
 <tr><th scope="row">Charge port</th><td>Open and close</td><td>To open</td><td>From Meter</td></tr>
 <tr><th scope="row">Sentry</th><td>On and off</td><td>To turn off</td><td>From Meter</td></tr>
 <tr><th scope="row">Seats and steering wheel</th><td>Their heat</td><td>No</td><td>From Meter</td></tr>
@@ -154,7 +159,7 @@
 <tr><th scope="row">Remote media control is off in the car</th><td>Turn it on in the car to play or pause</td></tr>
 <tr><th scope="row">… has no rear seat heaters, or can’t be started remotely</th><td>Nothing: that car doesn’t have it</td></tr>
 <tr><th scope="row">Comes with the … plan</th><td>See <a href="plans.html#compare">what each plan includes</a></td></tr>
-<tr><th scope="row">Needs a location that Faradio doesn’t send</th><td>The garage opener: Tesla asks for a location with it. Use the car or the Tesla app. <a href="#later">What is planned</a></td></tr>
+<tr><th scope="row">Read-only mode is on</th><td>This device sends no orders. Turn it off in <a href="orders.html">Settings &gt; Security</a></td></tr>
 <tr><th scope="row">Planned: Tesla does not let apps send this to the car yet</th><td>Nothing for now: they are the two sounds of <a href="#fun">the Fun group</a></td></tr>
 <tr><th scope="row">Waiting for Tesla’s approval</th><td>Charging when it is cheap</td></tr>
 </tbody>
@@ -162,7 +167,7 @@
 </div>
 <h2 id="plan-lock">A lock on a control <strong class="testing">In testing</strong></h2>
 <p>Your plan doesn’t include it. The control says which plan has it, such as “from Meter”, and pressing it opens Plans. Nothing is sent to the car. Locking the car, stopping a charge and the other controls of every plan never have a lock.</p>
-<figure class="shot"><div class="win"><img src="../img/plan-lock-en.webp" width="868" height="138" loading="lazy" decoding="async" alt="Access on the Free plan, with a sample car: Locks works, and Trunk, Frunk, Windows, Sentry, Charge port and Remote start have a lock and say from Trace."></div><figcaption>Captured before version 0.73.0. Where it says Trace, the app now says Meter.</figcaption></figure>
+<figure class="shot"><div class="win"><img src="../img/plan-lock-en.webp" width="870" height="132" loading="lazy" decoding="async" alt="Access on the Free plan in the browser, with sample cars: Locks works, and the others, the garage among them, have a lock and say Meter."></div><figcaption>The web page, with sample cars. In the app the control says “from Meter”.</figcaption></figure>
 <p>On the watch, pressing it says which plan. A quick action that you already had stays in its place, with its lock. With your own developer credentials nothing is locked.</p>
 <h2 id="fun">The Fun group <strong class="testing">In testing</strong></h2>
 <p>The lights and the horn have their own group in Controls, on Mac, iPhone, iPad and Apple Watch. Both come from Meter and work with the car parked.</p>
@@ -188,19 +193,18 @@
 <p>To receive commands, most cars need <a href="connect-your-car.html#approve">Faradio’s virtual key</a>.</p>
 <h2 id="later">What comes later <strong class="planned">Planned</strong></h2>
 <ul>
-<li>The garage door. Faradio would use your phone’s location only at the moment you press, and wouldn’t save it. It would be sent to Tesla with the command, because Tesla requires it.</li>
 <li>Every control from <a href="web.html#commands">the browser</a>.</li>
 <li>The prank sound and the locate tone of the Fun group, when Tesla lets apps send them.</li>
 <li>Unlocking and remote start from the watch, with a confirmation.</li>
 </ul>
 <!--frame--><aside class="ask" aria-label="Help"><div><h2>Quick answers</h2><ul><li><a href="../faq.html#plan-lock">Why does a control show a lock?</a></li><li><a href="../faq.html#control-greyed">Why is a control greyed out?</a></li><li><a href="../faq.html#remote-start">Can I start my car from Faradio?</a></li><li><a href="../faq.html#fun-sounds">Why can’t I press Prank sound or Locate tone?</a></li><li><a href="../faq.html#which-controls">Which controls does my car support?</a></li><li><a href="../faq.html#garage">Can I open my garage from Faradio?</a></li></ul></div><div><h2>Still have a question?</h2><p>Write to <a href="mailto:support@faradio.app">support@faradio.app</a>. If you have an account, add its code.</p><p>About security: <a href="mailto:security@faradio.app">security@faradio.app</a>. About privacy: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
-<!--frame--><nav class="pn" aria-label="Previous and next guide"><a href="screens.html"><small>Previous</small>Every screen</a><a href="siri.html"><small>Next</small>Siri and Shortcuts</a></nav><!--/frame-->
+<!--frame--><nav class="pn" aria-label="Previous and next guide"><a href="screens.html"><small>Previous</small>Every screen</a><a href="orders.html"><small>Next</small>Orders from this device</a></nav><!--/frame-->
 </article>
 
 <article class="L" lang="es-MX">
 <h1>Controles y arranque remoto</h1>
 <p class="lede">Qué hace cada control, qué plan necesita, cuáles preguntan antes y por qué uno puede verse apagado.</p>
-<!--frame--><p class="applies">Vale para la versión 0.73.0. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#which">Todos los controles</a></li><li><a href="#remote-start">Arranque remoto</a></li><li><a href="#inside">Cuando puede haber alguien adentro</a></li><li><a href="#greyed">Por qué un control se ve apagado</a></li><li><a href="#plan-lock">Un candado en un control</a></li><li><a href="#fun">El grupo Diversión</a></li><li><a href="#quick-actions">Acomoda tus acciones rápidas</a></li><li><a href="#cars">Cuáles admite tu auto</a></li><li class="dashed"><a href="#later">Lo que viene después</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Vale para la versión 0.77.0. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#which">Todos los controles</a></li><li><a href="#remote-start">Arranque remoto</a></li><li><a href="#inside">Cuando puede haber alguien adentro</a></li><li><a href="#greyed">Por qué un control se ve apagado</a></li><li><a href="#plan-lock">Un candado en un control</a></li><li><a href="#fun">El grupo Diversión</a></li><li><a href="#quick-actions">Acomoda tus acciones rápidas</a></li><li><a href="#cars">Cuáles admite tu auto</a></li><li class="dashed"><a href="#later">Lo que viene después</a></li></ul></div></details></nav><!--/frame-->
 
 <h2 id="es-which">Todos los controles</h2>
 <p>Están en Controles, en Mac, iPhone y iPad, y casi todos también en el <a href="apple-watch.html">Apple Watch</a>. Desde la versión 0.59, <strong class="testing">En pruebas</strong>, quien entra con su cuenta de Tesla puede usar todos los controles que Tesla abre a las apps y que Faradio puede enviar. Antes, algunos pedían credenciales de desarrollador propias. Un control que tu plan no incluye muestra <a href="#plan-lock">un candado</a>.</p>
@@ -215,6 +219,7 @@
 <tr><th scope="row">Cajuela y frunk</th><td>Los abre</td><td>Siempre</td><td>Desde Meter</td></tr>
 <tr><th scope="row">Ventanas</th><td>Ventilarlas o cerrarlas</td><td>Siempre</td><td>Desde Meter</td></tr>
 <tr><th scope="row">Arranque remoto <strong class="testing">En pruebas</strong></th><td>Deja que alguien adentro maneje sin la llave, durante dos minutos</td><td>Siempre</td><td>Desde Meter</td></tr>
+<tr><th scope="row">Cochera <strong class="untested">Sin confirmar en un auto real</strong></th><td><a href="garage.html">Le manda la señal a tu puerta con HomeLink</a>. No está en el reloj ni con Siri</td><td>Siempre</td><td>Desde Meter</td></tr>
 <tr><th scope="row">Puerto de carga</th><td>Abrir y cerrar</td><td>Al abrir</td><td>Desde Meter</td></tr>
 <tr><th scope="row">Centinela</th><td>Encender y apagar</td><td>Al apagar</td><td>Desde Meter</td></tr>
 <tr><th scope="row">Asientos y volante</th><td>Su calefacción</td><td>No</td><td>Desde Meter</td></tr>
@@ -252,7 +257,7 @@
 <tr><th scope="row">El control remoto de medios está apagado en el auto</th><td>Enciéndelo en el auto para reproducir o pausar</td></tr>
 <tr><th scope="row">… no tiene calefacción en los asientos traseros, o no se puede arrancar a distancia</th><td>Nada: ese auto no lo tiene</td></tr>
 <tr><th scope="row">Viene con el plan …</th><td>Mira <a href="plans.html#compare">lo que incluye cada plan</a></td></tr>
-<tr><th scope="row">Necesita una ubicación que Faradio no envía</th><td>La cochera: Tesla pide una ubicación para abrirla. Usa el auto o la app de Tesla. <a href="#later">Lo que está planeado</a></td></tr>
+<tr><th scope="row">El modo de solo lectura está encendido</th><td>Este dispositivo no manda órdenes. Apágalo en <a href="orders.html">Ajustes &gt; Seguridad</a></td></tr>
 <tr><th scope="row">Planeado: Tesla aún no permite que las apps lo envíen al auto</th><td>Nada por ahora: son los dos sonidos del <a href="#fun">grupo Diversión</a></td></tr>
 <tr><th scope="row">En espera de la aprobación de Tesla</th><td>Cargar cuando es barato</td></tr>
 </tbody>
@@ -260,7 +265,7 @@
 </div>
 <h2 id="es-plan-lock">Un candado en un control <strong class="testing">En pruebas</strong></h2>
 <p>Tu plan no lo incluye. El control dice qué plan lo tiene, como “desde Meter”, y al presionarlo se abre Planes. Nada se envía al auto. Poner los seguros, detener una carga y los demás controles de todos los planes nunca llevan candado.</p>
-<figure class="shot"><div class="win"><img src="../img/plan-lock-es.webp" width="868" height="138" loading="lazy" decoding="async" alt="Acceso con el plan Free, con un auto de ejemplo: Seguros funciona, y Cajuela, Frunk, Ventanas, Centinela, Puerto de carga y Arranque remoto tienen un candado y dicen desde Trace."></div><figcaption>Captura anterior a la versión 0.73.0. Donde dice Trace, la app ahora dice Meter.</figcaption></figure>
+<figure class="shot"><div class="win"><img src="../img/plan-lock-es.webp" width="870" height="162" loading="lazy" decoding="async" alt="Acceso con el plan Free en el navegador, con autos de ejemplo: Seguros funciona, y los demás, la cochera entre ellos, tienen un candado y dicen Meter."></div><figcaption>La página web, con autos de ejemplo. En la app el control dice “desde Meter”.</figcaption></figure>
 <p>En el reloj, al presionarlo dice qué plan. Una acción rápida que ya tenías se queda en su lugar, con su candado. Con credenciales de desarrollador propias nada lleva candado.</p>
 <h2 id="es-fun">El grupo Diversión <strong class="testing">En pruebas</strong></h2>
 <p>Las luces y el claxon tienen su propio grupo en Controles, en Mac, iPhone, iPad y Apple Watch. Los dos vienen desde Meter y funcionan con el auto estacionado.</p>
@@ -286,13 +291,12 @@
 <p>Para recibir comandos, la mayoría de los autos necesita <a href="connect-your-car.html#approve">la llave virtual de Faradio</a>.</p>
 <h2 id="es-later">Lo que viene después <strong class="planned">Planeado</strong></h2>
 <ul>
-<li>La puerta de la cochera. Faradio usaría la ubicación de tu teléfono solo en el momento en que presionas, y no la guardaría. Se enviaría a Tesla con el comando, porque Tesla la exige.</li>
 <li>Todos los controles desde <a href="web.html#commands">el navegador</a>.</li>
 <li>El sonido de broma y el tono para localizar del grupo Diversión, cuando Tesla permita que las apps los envíen.</li>
 <li>Quitar los seguros y el arranque remoto desde el reloj, con una confirmación.</li>
 </ul>
 <!--frame--><aside class="ask" aria-label="Ayuda"><div><h2>Respuestas rápidas</h2><ul><li><a href="../faq.html#plan-lock">¿Por qué un control muestra un candado?</a></li><li><a href="../faq.html#control-greyed">¿Por qué un control se ve apagado?</a></li><li><a href="../faq.html#remote-start">¿Puedo arrancar mi auto desde Faradio?</a></li><li><a href="../faq.html#fun-sounds">¿Por qué no puedo presionar Sonido de broma ni Tono para localizar?</a></li><li><a href="../faq.html#which-controls">¿Qué controles admite mi auto?</a></li><li><a href="../faq.html#garage">¿Puedo abrir mi cochera desde Faradio?</a></li></ul></div><div><h2>¿Todavía tienes una pregunta?</h2><p>Escribe a <a href="mailto:support@faradio.app">support@faradio.app</a>. Si tienes una cuenta, agrega su código.</p><p>Sobre seguridad: <a href="mailto:security@faradio.app">security@faradio.app</a>. Sobre privacidad: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
-<!--frame--><nav class="pn" aria-label="Guía anterior y siguiente"><a href="screens.html"><small>Anterior</small>Todas las pantallas</a><a href="siri.html"><small>Siguiente</small>Siri y Atajos</a></nav><!--/frame-->
+<!--frame--><nav class="pn" aria-label="Guía anterior y siguiente"><a href="screens.html"><small>Anterior</small>Todas las pantallas</a><a href="orders.html"><small>Siguiente</small>Órdenes desde este dispositivo</a></nav><!--/frame-->
 </article>
 </main>
 </div>

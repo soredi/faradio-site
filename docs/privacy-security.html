@@ -54,6 +54,9 @@
 <li><a href="overview.html"><span class="L" lang="en">Overview, last drive, month</span><span class="L" lang="es-MX">Resumen, último viaje y mes</span></a></li>
 <li><a href="screens.html"><span class="L" lang="en">Every screen</span><span class="L" lang="es-MX">Todas las pantallas</span></a></li>
 <li><a href="controls.html"><span class="L" lang="en">Controls and remote start</span><span class="L" lang="es-MX">Controles y arranque remoto</span></a></li>
+<li><a href="orders.html"><span class="L" lang="en">Orders from this device</span><span class="L" lang="es-MX">Órdenes desde este dispositivo</span></a></li>
+<li><a href="garage.html"><span class="L" lang="en">Open your garage</span><span class="L" lang="es-MX">Abre tu cochera</span></a></li>
+<li><a href="widgets.html"><span class="L" lang="en">Widgets and the Lock Screen</span><span class="L" lang="es-MX">Widgets y pantalla de bloqueo</span></a></li>
 <li><a href="siri.html"><span class="L" lang="en">Siri and Shortcuts</span><span class="L" lang="es-MX">Siri y Atajos</span></a></li>
 <li><a href="alerts-maintenance.html"><span class="L" lang="en">Alerts and maintenance</span><span class="L" lang="es-MX">Avisos y mantenimiento</span></a></li>
 <li><a href="usage.html"><span class="L" lang="en">Usage counter</span><span class="L" lang="es-MX">Contador de uso</span></a></li>
@@ -63,6 +66,7 @@
 <p><span class="L" lang="en">Charging and costs</span><span class="L" lang="es-MX">Carga y costos</span></p>
 <ul>
 <li><a href="charging-history.html"><span class="L" lang="en">Charging history</span><span class="L" lang="es-MX">Historial de carga</span></a></li>
+<li><a href="by-hand.html"><span class="L" lang="en">By hand, drivers and tires</span><span class="L" lang="es-MX">A mano, conductores y llantas</span></a></li>
 <li><a href="costs.html"><span class="L" lang="en">Costs, CFE and DAC</span><span class="L" lang="es-MX">Costos, CFE y DAC</span></a></li>
 <li><a href="home-charger.html"><span class="L" lang="en">Home charger</span><span class="L" lang="es-MX">Cargador de casa</span></a></li>
 </ul>
@@ -102,7 +106,7 @@
 <article class="L" lang="en">
 <h1>Privacy and security</h1>
 <p class="lede">What Faradio does today, including what it doesn’t protect, and what goes through Faradio’s servers.</p>
-<!--frame--><p class="applies">Applies to version 0.73.0. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#where">Where each thing lives</a></li><li><a href="#limits">What isn’t protected</a></li><li><a href="#leaves">What leaves your Mac</a></li><li><a href="#soredi">What Faradio’s staff can see</a></li><li><a href="#commands">How commands are protected</a></li><li><a href="#web">Your car in a browser</a></li><li><a href="#account-changes">Changes to your account</a></li><li><a href="#hosted">Recording with your Mac off</a></li><li><a href="#delete">Delete your data</a></li><li><a href="#report">Found a security problem?</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Applies to version 0.77.0. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#where">Where each thing lives</a></li><li><a href="#limits">What isn’t protected</a></li><li><a href="#leaves">What leaves your Mac</a></li><li><a href="#soredi">What Faradio’s staff can see</a></li><li><a href="#commands">How commands are protected</a></li><li><a href="#web">Your car in a browser</a></li><li><a href="#account-changes">Changes to your account</a></li><li><a href="#hosted">Recording with your Mac off</a></li><li><a href="#delete">Delete your data</a></li><li><a href="#report">Found a security problem?</a></li></ul></div></details></nav><!--/frame-->
 <div class="call tip"><svg class="ic" aria-hidden="true"><use href="../icons.svg#info"/></svg><div><p>This is not the privacy notice. A lawyer is preparing the notice and the terms, which will be on this site before Faradio is offered to the public.</p></div></div>
 <h2 id="where">Where each thing lives</h2>
 <div class="scroll" role="region" tabindex="0" aria-label="Data">
@@ -163,7 +167,8 @@
 <li>The trunk, frunk and windows are blocked while the car is moving. Faradio asks the car again just before it sends them.</li>
 <li>Remote start asks every time, works only from the apps for Mac, iPhone and iPad, and has a limit of twice a minute and 10 times a day. <a href="controls.html#remote-start">How it works</a>.</li>
 </ul>
-<div class="call plan"><svg class="ic" aria-hidden="true"><use href="../icons.svg#clock"/></svg><div><p><strong class="planned">Planned</strong> Touch ID before unlocking, a read-only mode and a log of the commands sent.</p><p><strong class="planned">Planned</strong> The garage door. Faradio would use your phone’s location only at the moment you press, and wouldn’t save it. It would be sent to Tesla with the command, because Tesla requires it.</p></div></div>
+<p>Since version 0.75.0 each device has <a href="orders.html">its own settings for orders</a>: a read-only mode, a check with Touch ID, Face ID or the passcode before the car opens, and a log of the orders sent, without places or VIN.</p>
+<p><a href="garage.html">The garage</a> asks every time, and for your location only at that moment. It is sent to Tesla with the command, because Tesla requires it, and Faradio doesn’t save it.</p>
 <h2 id="web">Your car in a browser <strong class="testing">In testing</strong></h2>
 <p>Off until you turn on <a href="web.html">web access</a> in the app.</p>
 <ul>
@@ -194,7 +199,7 @@
 <article class="L" lang="es-MX">
 <h1>Privacidad y seguridad</h1>
 <p class="lede">Lo que hace Faradio hoy, incluido lo que no protege, y qué pasa por los servidores de Faradio.</p>
-<!--frame--><p class="applies">Vale para la versión 0.73.0. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#where">Dónde vive cada cosa</a></li><li><a href="#limits">Lo que no está protegido</a></li><li><a href="#leaves">Lo que sale de tu Mac</a></li><li><a href="#soredi">Lo que el personal de Faradio puede ver</a></li><li><a href="#commands">Cómo se protegen los comandos</a></li><li><a href="#web">Tu auto en un navegador</a></li><li><a href="#account-changes">Cambios en tu cuenta</a></li><li><a href="#hosted">Grabar con la Mac apagada</a></li><li><a href="#delete">Borra tus datos</a></li><li><a href="#report">¿Encontraste un problema de seguridad?</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Vale para la versión 0.77.0. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#where">Dónde vive cada cosa</a></li><li><a href="#limits">Lo que no está protegido</a></li><li><a href="#leaves">Lo que sale de tu Mac</a></li><li><a href="#soredi">Lo que el personal de Faradio puede ver</a></li><li><a href="#commands">Cómo se protegen los comandos</a></li><li><a href="#web">Tu auto en un navegador</a></li><li><a href="#account-changes">Cambios en tu cuenta</a></li><li><a href="#hosted">Grabar con la Mac apagada</a></li><li><a href="#delete">Borra tus datos</a></li><li><a href="#report">¿Encontraste un problema de seguridad?</a></li></ul></div></details></nav><!--/frame-->
 <div class="call tip"><svg class="ic" aria-hidden="true"><use href="../icons.svg#info"/></svg><div><p>Este no es el aviso de privacidad. Un abogado prepara el aviso y los términos, que estarán en este sitio antes de ofrecer Faradio al público.</p></div></div>
 <h2 id="es-where">Dónde vive cada cosa</h2>
 <div class="scroll" role="region" tabindex="0" aria-label="Dato">
@@ -255,7 +260,8 @@
 <li>La cajuela, el frunk y las ventanas se bloquean con el auto en movimiento. Faradio vuelve a preguntarle al auto justo antes de enviarlos.</li>
 <li>El arranque remoto pregunta cada vez, funciona solo desde las apps para Mac, iPhone y iPad, y tiene un límite de dos veces por minuto y 10 al día. <a href="controls.html#remote-start">Cómo funciona</a>.</li>
 </ul>
-<div class="call plan"><svg class="ic" aria-hidden="true"><use href="../icons.svg#clock"/></svg><div><p><strong class="planned">Planeado</strong> Touch ID antes de abrir los seguros, un modo de solo lectura y una bitácora de los comandos enviados.</p><p><strong class="planned">Planeado</strong> La puerta de la cochera. Faradio usaría la ubicación de tu teléfono solo en el momento en que presionas, y no la guardaría. Se enviaría a Tesla con el comando, porque Tesla la exige.</p></div></div>
+<p>Desde la versión 0.75.0 cada dispositivo tiene <a href="orders.html">sus propios ajustes de órdenes</a>: un modo de solo lectura, comprobar con Touch ID, Face ID o el código antes de que el auto se abra, y una bitácora de las órdenes enviadas, sin lugares ni VIN.</p>
+<p><a href="garage.html">La cochera</a> pregunta cada vez, y pide tu ubicación solo en ese momento. Se envía a Tesla con el comando, porque Tesla la exige, y Faradio no la guarda.</p>
 <h2 id="es-web">Tu auto en un navegador <strong class="testing">En pruebas</strong></h2>
 <p>Apagado hasta que activas el <a href="web.html">acceso web</a> en la app.</p>
 <ul>
