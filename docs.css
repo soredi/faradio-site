@@ -191,3 +191,6 @@ thead th,thead td{color:var(--ink2);font-size:.875rem} th{font-weight:600}
   .planned{background:none;color:#000;border:1px solid #000}
   article a[href^="http"]::after{content:" (" attr(href) ")";font-size:.85em;overflow-wrap:anywhere}
 }
+
+/* The watch beside itself, in a guide: it starts right under the index. */
+.wrists{margin-block:1.5rem}
