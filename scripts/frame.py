@@ -7,7 +7,7 @@ adding a guide (put it in GROUPS), renaming a heading, or changing VERSION. Runn
 import html, json, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-VERSION, CHECKED = "0.57.0", ("31 December 2026", "31 de diciembre de 2026")
+VERSION, CHECKED = "0.59.0", ("31 December 2026", "31 de diciembre de 2026")
 
 # Task, icon, and its guides: file, short name, what it answers, and the questions of the FAQ that go with it.
 GROUPS = [
@@ -17,7 +17,8 @@ GROUPS = [
     ]),
     ("day", "overview", "Every day", "Todos los días", [
         ("overview", "Overview, last drive, month", "Resumen, último viaje y mes", "Read the road, the last drive card and the month.", "Lee el camino, la tarjeta del último viaje y el mes.", ["shows", "last-trip"]),
-        ("screens", "Every screen", "Todas las pantallas", "What each section shows, and how often it updates.", "Qué muestra cada sección y cada cuánto se actualiza.", ["data-age", "gaps"]),
+        ("screens", "Every screen", "Todas las pantallas", "What each section shows, and how often it updates.", "Qué muestra cada sección y cada cuánto se actualiza.", ["live-data", "data-age", "invented-trips"]),
+        ("controls", "Controls and remote start", "Controles y arranque remoto", "What each one does, its plan, and why one is greyed out.", "Qué hace cada uno, su plan y por qué uno se ve apagado.", ["remote-start", "control-greyed", "which-controls"]),
         ("alerts-maintenance", "Alerts and maintenance", "Avisos y mantenimiento", "What it warns you about, quiet hours, service and tires.", "De qué te avisa, horas de silencio, servicio y llantas.", ["notifications", "automatic"]),
         ("usage", "Usage counter", "Contador de uso", "How often it woke your car, and why.", "Cuántas veces despertó a tu auto, y por qué.", ["usage", "sleeping-cars"]),
         ("dashcam", "Dashcam: the car’s videos", "Dashcam: los videos del auto", "After an accident: see every camera and save the originals.", "Después de un accidente: ve las cámaras y guarda los originales.", ["accident-videos", "videos-upload", "encrypted-videos"]),

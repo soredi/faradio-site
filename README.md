@@ -97,6 +97,8 @@ so never deploy the repo folder itself.
 
 ## Changes
 
+- **0.59.0 (December 2026).** Up to date with 0.58 and 0.59. New guide `docs/controls.html` (every control, its plan, remote start, why one is greyed out) and questions on controls, live data and trips that never were.
+  The comparison in `docs/plans.html` follows the service's catalogue (`PlanCatalog.cs`, `CommandCatalog.cs`), which is what is enforced. CarPlay is not mentioned anywhere until Apple grants its permission.
 - **0.57.0 (December 2026).** Up to date with 0.55 to 0.57: sign-in with the Tesla account only, Dashcam and Apple Watch, each with a section in the home page, a guide (`docs/dashcam.html`, `docs/apple-watch.html`) and questions.
   Apple Watch goes from `Planned` to `In testing`. The Faradio account is no longer described as optional, except with one's own developer credentials. New picture for shared links, `og-4.png`. What was stale: `docs/capturas/al-dia-057/INVENTARIO.md`.
 - **0.54.0 (December 2026).** Up to date with 0.51 to 0.54: iPhone and iPad go from `Planned` to `In testing`, with a section in the home page; Apple Watch stays `Planned`.

@@ -53,6 +53,7 @@
 <ul>
 <li><a href="overview.html"><span class="L" lang="en">Overview, last drive, month</span><span class="L" lang="es-MX">Resumen, último viaje y mes</span></a></li>
 <li><a href="screens.html"><span class="L" lang="en">Every screen</span><span class="L" lang="es-MX">Todas las pantallas</span></a></li>
+<li><a href="controls.html"><span class="L" lang="en">Controls and remote start</span><span class="L" lang="es-MX">Controles y arranque remoto</span></a></li>
 <li><a href="alerts-maintenance.html"><span class="L" lang="en">Alerts and maintenance</span><span class="L" lang="es-MX">Avisos y mantenimiento</span></a></li>
 <li><a href="usage.html"><span class="L" lang="en">Usage counter</span><span class="L" lang="es-MX">Contador de uso</span></a></li>
 <li><a href="dashcam.html"><span class="L" lang="en">Dashcam: the car’s videos</span><span class="L" lang="es-MX">Dashcam: los videos del auto</span></a></li>
@@ -100,7 +101,7 @@
 <article class="L" lang="en">
 <h1>Connecting your car and the virtual key</h1>
 <p class="lede">Seeing your car and controlling it are two separate permissions. You can give the first and never give the second.</p>
-<!--frame--><p class="applies">Applies to version 0.57.0. Checked on 31 December 2026.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#two-permissions">Two permissions</a></li><li><a href="#approve">Approve the key</a></li><li><a href="#status">Read the status</a></li><li><a href="#commands">What happens when you send a command</a></li><li><a href="#two-entries">Two names on the car’s screen</a></li><li><a href="#remove">Remove the key or the access</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Applies to version 0.59.0. Checked on 31 December 2026.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#two-permissions">Two permissions</a></li><li><a href="#approve">Approve the key</a></li><li><a href="#status">Read the status</a></li><li><a href="#commands">What happens when you send a command</a></li><li><a href="#two-entries">Two names on the car’s screen</a></li><li><a href="#remove">Remove the key or the access</a></li></ul></div></details></nav><!--/frame-->
 <h2 id="two-permissions">Two permissions</h2>
 <div class="scroll" role="region" tabindex="0" aria-label="Two permissions">
 <table>
@@ -139,9 +140,9 @@
 
 <h2 id="commands">What happens when you send a command</h2>
 <p>Faradio signs the command, on its servers if you signed in with your Tesla account, and the car checks the signature. If the car is asleep, Faradio wakes it first. A failed command always shows a message; you’ll find them in <a href="troubleshooting.html">Troubleshooting</a>.</p>
-<p>These ask you to confirm: unlocking, opening the trunk, frunk or charge port, venting or closing the windows, turning off Sentry Mode, stopping a charge and <b>Find my car</b>. The horn needs a long press. The trunk, frunk and windows don’t work while the car is moving.</p>
+<p>These ask you to confirm: unlocking, opening the trunk, frunk or charge port, venting or closing the windows, remote start, turning off Sentry Mode or a climate mode, stopping a charge and <b>Find my car</b>. The horn needs a long press. The trunk, frunk, windows and remote start don’t work while the car is moving.</p>
 <p>Locking, unlocking, flashing the lights and the climate are confirmed on a real car. <strong class="untested">Not confirmed on a real car</strong> The other commands of the app are built, but we haven’t confirmed them yet. The app says so beside them.</p>
-<p>When you signed in with your Tesla account, Faradio can’t send these yet: defrost, Keep, Dog and Camp modes, cabin overheat protection, media and closing the windows. It says so, and nothing is sent.</p>
+<p><strong class="testing">In testing</strong> Since version 0.59, defrost, the climate modes, cabin overheat protection, media, closing the windows and remote start also work when you signed in with your Tesla account. <a href="controls.html">Every control, and its plan</a>.</p>
 <p><strong class="testing">In testing</strong> An approved browser can send some commands too; flashing the lights and the climate are confirmed on a real car. <a href="web.html#commands">Which ones</a>.</p>
 
 <h2 id="two-entries">Two names on the car’s screen</h2>
@@ -161,7 +162,7 @@
 <article class="L" lang="es-MX">
 <h1>Conectar tu auto y la llave virtual</h1>
 <p class="lede">Ver tu auto y controlarlo son dos permisos distintos. Puedes dar el primero y nunca dar el segundo.</p>
-<!--frame--><p class="applies">Vale para la versión 0.57.0. Revisado el 31 de diciembre de 2026.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#two-permissions">Dos permisos</a></li><li><a href="#approve">Aprueba la llave</a></li><li><a href="#status">Lee el estado</a></li><li><a href="#commands">Qué pasa cuando envías un comando</a></li><li><a href="#two-entries">Dos nombres en la pantalla del auto</a></li><li><a href="#remove">Quita la llave o el acceso</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Vale para la versión 0.59.0. Revisado el 31 de diciembre de 2026.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#two-permissions">Dos permisos</a></li><li><a href="#approve">Aprueba la llave</a></li><li><a href="#status">Lee el estado</a></li><li><a href="#commands">Qué pasa cuando envías un comando</a></li><li><a href="#two-entries">Dos nombres en la pantalla del auto</a></li><li><a href="#remove">Quita la llave o el acceso</a></li></ul></div></details></nav><!--/frame-->
 <h2 id="es-two-permissions">Dos permisos</h2>
 <div class="scroll" role="region" tabindex="0" aria-label="Dos permisos">
 <table>
@@ -200,9 +201,9 @@
 
 <h2 id="es-commands">Qué pasa cuando envías un comando</h2>
 <p>Faradio firma el comando, en sus servidores si entraste con tu cuenta de Tesla, y el auto comprueba la firma. Si el auto está dormido, Faradio lo despierta primero. Un comando que falla siempre muestra un mensaje; los encuentras en <a href="troubleshooting.html">Solución de problemas</a>.</p>
-<p>Estos te piden confirmar: abrir los seguros, la cajuela, el frunk o el puerto de carga, ventilar o cerrar las ventanas, apagar el Centinela, detener una carga y <b>Encontrar mi auto</b>. El claxon necesita que lo mantengas presionado. La cajuela, el frunk y las ventanas no funcionan mientras el auto se mueve.</p>
+<p>Estos te piden confirmar: abrir los seguros, la cajuela, el frunk o el puerto de carga, ventilar o cerrar las ventanas, el arranque remoto, apagar el Centinela o un modo de clima, detener una carga y <b>Encontrar mi auto</b>. El claxon necesita que lo mantengas presionado. La cajuela, el frunk, las ventanas y el arranque remoto no funcionan mientras el auto se mueve.</p>
 <p>Cerrar y abrir los seguros, destellar las luces y el clima están confirmados en un auto real. <strong class="untested">Sin confirmar en un auto real</strong> Los demás comandos de la app están hechos, pero todavía no los confirmamos. La app lo dice junto a ellos.</p>
-<p>Si entraste con tu cuenta de Tesla, Faradio todavía no puede enviar estos: descongelar, mantener el clima, los modos Perro y Campamento, la protección contra calor, multimedia y cerrar las ventanas. Lo dice, y no se envía nada.</p>
+<p><strong class="testing">En pruebas</strong> Desde la versión 0.59, descongelar, los modos de clima, la protección contra calor, multimedia, cerrar las ventanas y el arranque remoto también funcionan si entraste con tu cuenta de Tesla. <a href="controls.html">Todos los controles, y su plan</a>.</p>
 <p><strong class="testing">En pruebas</strong> Un navegador aprobado también puede enviar algunos comandos; destellar las luces y el clima están confirmados en un auto real. <a href="web.html#commands">Cuáles</a>.</p>
 
 <h2 id="es-two-entries">Dos nombres en la pantalla del auto</h2>

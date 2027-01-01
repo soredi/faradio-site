@@ -33,7 +33,7 @@ addEventListener('DOMContentLoaded', () => {
     'faq': ['Short answers to common questions', 'Respuestas cortas a preguntas frecuentes'], 'docs/': ['Every guide, by topic', 'Todas las guías, por tema'],
     'support-faradio': ['A voluntary contribution', 'Una aportación voluntaria'],
     'docs/getting-started': ['What you need, and the sign-in at Tesla', 'Lo que necesitas, y el inicio de sesión en Tesla'], 'docs/connect-your-car': ['The virtual key and who can approve it', 'La llave virtual y quién puede aprobarla'],
-    'docs/overview': ['The road, the last drive and the month', 'El camino, el último viaje y el mes'], 'docs/screens': ['What each screen shows', 'Qué muestra cada pantalla'],
+    'docs/overview': ['The road, the last drive and the month', 'El camino, el último viaje y el mes'], 'docs/controls': ['What each control does, and remote start', 'Qué hace cada control, y el arranque remoto'], 'docs/screens': ['What each screen shows', 'Qué muestra cada pantalla'],
     'docs/alerts-maintenance': ['Alerts, quiet hours, service and tires', 'Avisos, horas de silencio, servicio y llantas'], 'docs/usage': ['How often it woke your car, and why', 'Cuántas veces despertó a tu auto, y por qué'],
     'docs/charging-history': ['What each charge label means', 'Qué significa cada etiqueta de carga'], 'docs/costs': ['How costs are worked out, and DAC', 'Cómo se calculan los costos, y la DAC'],
     'docs/home-charger': ['Your Wall Connector in Faradio', 'Tu Wall Connector en Faradio'], 'docs/plans': ['What each plan includes, the trial and gifts', 'Lo que incluye cada plan, la prueba y los regalos'],

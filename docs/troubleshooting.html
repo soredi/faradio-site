@@ -53,6 +53,7 @@
 <ul>
 <li><a href="overview.html"><span class="L" lang="en">Overview, last drive, month</span><span class="L" lang="es-MX">Resumen, último viaje y mes</span></a></li>
 <li><a href="screens.html"><span class="L" lang="en">Every screen</span><span class="L" lang="es-MX">Todas las pantallas</span></a></li>
+<li><a href="controls.html"><span class="L" lang="en">Controls and remote start</span><span class="L" lang="es-MX">Controles y arranque remoto</span></a></li>
 <li><a href="alerts-maintenance.html"><span class="L" lang="en">Alerts and maintenance</span><span class="L" lang="es-MX">Avisos y mantenimiento</span></a></li>
 <li><a href="usage.html"><span class="L" lang="en">Usage counter</span><span class="L" lang="es-MX">Contador de uso</span></a></li>
 <li><a href="dashcam.html"><span class="L" lang="en">Dashcam: the car’s videos</span><span class="L" lang="es-MX">Dashcam: los videos del auto</span></a></li>
@@ -100,7 +101,7 @@
 <article class="L" lang="en">
 <h1>Troubleshooting</h1>
 <p class="lede">These are the app’s own messages, word for word. Type a few words of yours in the search, or use your browser’s (⌘F).</p>
-<!--frame--><p class="applies">Applies to version 0.57.0. Checked on 31 December 2026.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#car">The car</a></li><li><a href="#key">The virtual key</a></li><li><a href="#commands">Commands</a></li><li><a href="#account">Tesla account and connection</a></li><li><a href="#mac">Your Mac and your history</a></li><li><a href="#web">The browser and the service</a></li><li><a href="#devices">Apple Watch and Dashcam</a></li><li><a href="#plans">Plans and payment</a></li><li><a href="#data">Something is missing or looks wrong</a></li><li><a href="#help">Still stuck?</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Applies to version 0.59.0. Checked on 31 December 2026.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#car">The car</a></li><li><a href="#key">The virtual key</a></li><li><a href="#commands">Commands</a></li><li><a href="#account">Tesla account and connection</a></li><li><a href="#mac">Your Mac and your history</a></li><li><a href="#web">The browser and the service</a></li><li><a href="#devices">Apple Watch and Dashcam</a></li><li><a href="#plans">Plans and payment</a></li><li><a href="#data">Something is missing or looks wrong</a></li><li><a href="#help">Still stuck?</a></li></ul></div></details></nav><!--/frame-->
 <h2 id="car">The car</h2>
 <h3 id="asleep">The car is asleep or offline.</h3>
 <p>This is normal after the car has been parked for a while. You still see its last reading. Press <b>Wake</b> if you need live data.</p>
@@ -132,6 +133,10 @@
 <p>The setting is on the car’s own screen. Without it, no app can reach the car.</p>
 <h3 id="moving">The car is moving: the trunk, frunk and windows are locked out.</h3>
 <p>It is a safety rule in Faradio. Try again once you have parked.</p>
+<h3 id="keyless-off">Keyless driving is off in the car</h3>
+<p>Remote start needs it. Turn it on in the car and try again. <a href="controls.html#remote-start">How remote start works</a>.</p>
+<h3 id="not-offered">Faradio's servers cannot send this command yet. Nothing was sent to the car. Use it from the Tesla app.</h3>
+<p>The newest controls need the newest version of our servers. Update Faradio and try again later. <a href="controls.html#greyed">Other reasons a control is off</a>.</p>
 <h3 id="not-in-park">The car isn't in Park.</h3>
 <p>Put the car in Park and send the command again.</p>
 <h3 id="not-plugged">The car isn't plugged in to a charger.</h3>
@@ -217,6 +222,8 @@
 <h2 id="data">Something is missing or looks wrong</h2>
 <h3 id="missing">A trip or a charge doesn’t appear</h3>
 <p>Faradio records only while it is open and the Mac is awake. It adds what it can work out later, marked <b>Estimated</b>. Movements under half a kilometre and top-ups of one or two points can go unnoticed. On a day without readings, the Logbook says why when it knows.</p>
+<h3 id="merged">A short trip is gone, and the one before is longer</h3>
+<p>That short trip never happened: it was a late reading. Nothing was deleted. <a href="screens.html#repaired">How Faradio repairs them</a>.</p>
 <h3 id="bill">The cost doesn’t match my bill</h3>
 <p>It won’t match exactly: it is an estimate, and charging losses are left out unless your plan counts them. Check your tariff and your bills in <b>Settings &gt; Your electricity</b>. <a href="costs.html#limits">What the cost leaves out</a>.</p>
 <h3 id="battery">The battery trend goes up and down</h3>
@@ -231,7 +238,7 @@
 <article class="L" lang="es-MX">
 <h1>Solución de problemas</h1>
 <p class="lede">Estos son los mensajes de la app, palabra por palabra. Escribe unas palabras del tuyo en la búsqueda, o usa la de tu navegador (⌘F).</p>
-<!--frame--><p class="applies">Vale para la versión 0.57.0. Revisado el 31 de diciembre de 2026.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#car">El auto</a></li><li><a href="#key">La llave virtual</a></li><li><a href="#commands">Comandos</a></li><li><a href="#account">Cuenta de Tesla y conexión</a></li><li><a href="#mac">Tu Mac y tu historial</a></li><li><a href="#web">El navegador y el servicio</a></li><li><a href="#devices">Apple Watch y Dashcam</a></li><li><a href="#plans">Planes y pago</a></li><li><a href="#data">Falta algo o se ve mal</a></li><li><a href="#help">¿Sigues con el problema?</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Vale para la versión 0.59.0. Revisado el 31 de diciembre de 2026.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#car">El auto</a></li><li><a href="#key">La llave virtual</a></li><li><a href="#commands">Comandos</a></li><li><a href="#account">Cuenta de Tesla y conexión</a></li><li><a href="#mac">Tu Mac y tu historial</a></li><li><a href="#web">El navegador y el servicio</a></li><li><a href="#devices">Apple Watch y Dashcam</a></li><li><a href="#plans">Planes y pago</a></li><li><a href="#data">Falta algo o se ve mal</a></li><li><a href="#help">¿Sigues con el problema?</a></li></ul></div></details></nav><!--/frame-->
 <h2 id="es-car">El auto</h2>
 <h3 id="es-asleep">El auto está dormido o sin conexión.</h3>
 <p>Es normal cuando el auto lleva un rato estacionado. Sigues viendo su última lectura. Oprime <b>Despertar</b> si necesitas datos en vivo.</p>
@@ -263,6 +270,10 @@
 <p>El ajuste está en la pantalla del auto. Sin él, ninguna app puede comunicarse con el auto.</p>
 <h3 id="es-moving">El auto está en movimiento: cajuela, frunk y ventanas están bloqueados.</h3>
 <p>Es una regla de seguridad de Faradio. Intenta de nuevo cuando te hayas estacionado.</p>
+<h3 id="es-keyless-off">La conducción sin llave está apagada en el auto</h3>
+<p>El arranque remoto la necesita. Enciéndela en el auto e intenta de nuevo. <a href="controls.html#remote-start">Cómo funciona el arranque remoto</a>.</p>
+<h3 id="es-not-offered">Los servidores de Faradio todavía no pueden enviar este comando. No se envió nada al auto. Úsalo desde la app de Tesla.</h3>
+<p>Los controles más nuevos necesitan la versión más nueva de nuestros servidores. Actualiza Faradio e intenta más tarde. <a href="controls.html#greyed">Otros motivos por los que un control se ve apagado</a>.</p>
 <h3 id="es-not-in-park">El auto no está en Park.</h3>
 <p>Pon el auto en Park y envía el comando otra vez.</p>
 <h3 id="es-not-plugged">El auto no está conectado a un cargador.</h3>
@@ -348,6 +359,8 @@
 <h2 id="es-data">Falta algo o se ve mal</h2>
 <h3 id="es-missing">No aparece un viaje o una carga</h3>
 <p>Faradio solo registra mientras está abierto y la Mac está despierta. Después agrega lo que puede calcular, marcado como <b>Estimado</b>. Los movimientos de menos de medio kilómetro y las cargas de uno o dos puntos pueden pasar inadvertidos. En un día sin lecturas, la Bitácora dice por qué cuando lo sabe.</p>
+<h3 id="es-merged">Ya no está un viaje corto, y el anterior es más largo</h3>
+<p>Ese viaje corto nunca ocurrió: fue una lectura que llegó tarde. No se borró nada. <a href="screens.html#repaired">Cómo los repara Faradio</a>.</p>
 <h3 id="es-bill">El costo no coincide con mi recibo</h3>
 <p>No va a coincidir exacto: es una estimación, y la pérdida al cargar no se incluye salvo que tu plan la cuente. Revisa tu tarifa y tus recibos en <b>Ajustes &gt; Tu electricidad</b>. <a href="costs.html#limits">Lo que el costo deja fuera</a>.</p>
 <h3 id="es-battery">La tendencia de batería sube y baja</h3>
