@@ -97,6 +97,8 @@ so never deploy the repo folder itself.
 
 ## Changes
 
+- **0.73.0 (January 2027).** Plans are Free, Meter and Station. Trace is no longer offered: what it had is now "from Meter", and it is named only for whoever already has it (`docs/plans.html`, `docs/change-plan.html`, question `trace`), in past entries of What's new
+  and in captures from before, which say so below. To take again: `webplans-*`, `change-lower-*`, `trial-ends-*`, `plan-lock-*` and `gift-*`.
 - **0.72.0 (January 2027).** Up to date with 0.62.0 to 0.72.0. New guide `docs/siri.html`; new sections `screens.html#live`, `screens.html#inferred`, `recording.html#owner`, `recording.html#download`, `controls.html#plan-lock`, `#fun` and `#quick-actions`.
   From `Planned` to `In testing`: live data, the owner's permission, the lock of a plan, and the basic controls from a browser on Free. `Planned`: widgets, the Live Activity, the complication, notices with Faradio closed, the two sounds of Fun and the
   fallback readings. New questions: `approx`, `siri`, `plan-lock`, `fun-sounds`, `notify-closed`, `widgets`; rewritten: `live-data`, `gaps`, `owner-permission`, `web-free`. The new icon is only mentioned: its picture isn't approved for the site.

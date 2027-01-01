@@ -175,7 +175,7 @@ figure.after{margin-top:1.5rem;max-width:62rem}
 .tiles.after{margin-top:1.5rem} .more{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;margin-top:1rem}
 
 /* Plans */
-.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--m)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--m)}
 .cols h3{font:700 1.5rem/1.1 var(--din)}
 .soon{margin-top:.5rem} .price{font:700 1.35rem/1.2 var(--din);margin-top:.5rem} .price small{font:400 .9375rem var(--text)}
 .yr{color:var(--ink2);font-size:.9375rem} .for{font-weight:600;margin-top:.8rem}
@@ -190,7 +190,7 @@ figure.after{margin-top:1.5rem;max-width:62rem}
 
 @media (max-width:63.99rem){
   .head{grid-template-columns:1fr}
-  .cols{grid-template-columns:1fr 1fr}
+  .cols{grid-template-columns:1fr 1fr} .cols>:last-child{grid-column:1/-1}
 }
 /* Narrow: the sidebar becomes a strip of sections, below the toolbar */
 @media (max-width:59.99rem){
