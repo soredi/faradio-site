@@ -7,17 +7,17 @@ adding a guide (put it in GROUPS), renaming a heading, or changing VERSION. Runn
 import html, json, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-VERSION, CHECKED = "0.60.0", ("31 December 2026", "31 de diciembre de 2026")
+VERSION, CHECKED = "0.61.2", ("1 January 2027", "1 de enero de 2027")
 
 # Task, icon, and its guides: file, short name, what it answers, and the questions of the FAQ that go with it.
 GROUPS = [
     ("start", "play", "Start", "Empieza", [
         ("getting-started", "Set up and sign in", "Configura e inicia sesión", "What you need, the sign-in at Tesla and the first days.", "Lo que necesitas, el inicio de sesión en Tesla y los primeros días.", ["needs", "import"]),
-        ("connect-your-car", "The virtual key", "La llave virtual", "Approve it, read its status and take it back.", "Apruébala, lee su estado y retírala.", ["virtual-key", "who-approves", "remove-key"]),
+        ("connect-your-car", "The virtual key", "La llave virtual", "Approve it, read its status and take it back.", "Apruébala, lee su estado y retírala.", ["virtual-key", "who-approves", "remove-key", "signed-out"]),
     ]),
     ("day", "overview", "Every day", "Todos los días", [
         ("overview", "Overview, last drive, month", "Resumen, último viaje y mes", "Read the road, the last drive card and the month.", "Lee el camino, la tarjeta del último viaje y el mes.", ["shows", "last-trip"]),
-        ("screens", "Every screen", "Todas las pantallas", "What each section shows, and how often it updates.", "Qué muestra cada sección y cada cuánto se actualiza.", ["live-data", "data-age", "invented-trips"]),
+        ("screens", "Every screen", "Todas las pantallas", "What each section shows, and how often it updates.", "Qué muestra cada sección y cada cuánto se actualiza.", ["live-data", "data-age", "invented-trips", "gray-car"]),
         ("controls", "Controls and remote start", "Controles y arranque remoto", "What each one does, its plan, and why one is greyed out.", "Qué hace cada uno, su plan y por qué uno se ve apagado.", ["remote-start", "control-greyed", "which-controls", "garage"]),
         ("alerts-maintenance", "Alerts and maintenance", "Avisos y mantenimiento", "What it warns you about, quiet hours, service and tires.", "De qué te avisa, horas de silencio, servicio y llantas.", ["notifications", "automatic"]),
         ("usage", "Usage counter", "Contador de uso", "How often it woke your car, and why.", "Cuántas veces despertó a tu auto, y por qué.", ["usage", "sleeping-cars"]),
@@ -38,7 +38,7 @@ GROUPS = [
     ("web", "web", "In a browser", "En el navegador", [
         ("web", "Your car in a browser", "Tu auto en un navegador", "Sign in, approve commands, allow delicate ones.", "Entra, aprueba comandos y permite los delicados.", ["web", "web-free", "web-delicate"]),
         ("service", "Your Faradio account", "Tu cuenta de Faradio", "What goes through it, what it is for and how to turn it off.", "Qué pasa por ella, para qué sirve y cómo apagarla.", ["soredi-sees", "mac-asleep"]),
-        ("recording", "Recording with your Mac off", "Grabar con la Mac apagada", "Turn it on, the recovery key, and your other Macs.", "Enciéndela, la llave de recuperación y tus otras Macs.", ["mac-asleep", "owner-permission", "recovery-key", "another-mac"]),
+        ("recording", "Recording with your Mac off", "Grabar con la Mac apagada", "Turn it on, the recovery key, and your other devices.", "Enciéndela, la llave de recuperación y tus otros dispositivos.", ["mac-asleep", "owner-permission", "recovery-key", "another-mac", "key-missing"]),
     ]),
     ("data", "lock", "Your data", "Tus datos", [
         ("privacy-security", "Privacy and security", "Privacidad y seguridad", "Where your data lives, and what Faradio’s staff can see.", "Dónde viven tus datos y qué puede ver el personal de Faradio.", ["soredi-sees", "storage", "commands"]),

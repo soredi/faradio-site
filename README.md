@@ -31,7 +31,7 @@ JavaScript: no build step, no dependencies, no external requests.
   `-s` are crops for tablets (up to 60rem) and `-xs` for phones (up to 30rem), small enough to be read there.
   `scripts/make-images.sh <app repo>` cuts most of them again; it says where each comes from.
   `scripts/make-images-047.py <app repo> <web app repo>` cuts those of 0.35 to 0.47, and `scripts/make-images-050.py <app repo>` those of 0.48 to 0.50, and
-  `scripts/make-images-054.py <app repo>` those of iPhone and iPad, and `scripts/make-images-057.py <app repo>` Dashcam, the sign-in and the gift, and `scripts/make-images-060.py <app repo>` Apple Watch. `road.svg` is the drawn road at the top of the FAQ and the guides.
+  `scripts/make-images-054.py <app repo>` those of iPhone and iPad, and `scripts/make-images-057.py <app repo>` Dashcam, the sign-in and the gift, and `scripts/make-images-060.py <app repo>` Apple Watch, and `scripts/make-images-061.py <app repo>` Your devices and the code for another one. `road.svg` is the drawn road at the top of the FAQ and the guides.
 - `_headers`: a strict Content-Security-Policy (only this site's own scripts, styles and images) and the other
   security headers. No inline scripts or styles, or the browser blocks them. Anything a third party injects
   (Cloudflare Web Analytics, for one) is blocked too. `Strict-Transport-Security` covers only faradio.app, not its
@@ -97,6 +97,8 @@ so never deploy the repo folder itself.
 
 ## Changes
 
+- **0.61.2 (January 2027).** Up to date with 0.61.0 to 0.61.2: why a session ends (`docs/connect-your-car.html#session`), the chosen color, and the history on another device. New questions: `signed-out`, `gray-car`, `key-missing`.
+  The notice when a session ends left the roadmap. `scripts/make-images-061.py` cuts the two captures of Your devices and the code.
 - **0.60.0 (December 2026).** The Apple Watch's new look, with captures that have the drawing of the car and not its photo, which the watch doesn't receive yet. Planned, and marked so: live data sent by the car, the owner's
   permission for a driver, the watch without the iPhone, the garage door, and every control from the browser. Plans says what the servers answer on Free. New questions: `watch-shows`, `watch-drawing`, `garage`, `owner-permission`.
   What the legal texts lack is in `notas/para-abogado-2026-12-31.md`.

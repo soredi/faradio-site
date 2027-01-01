@@ -39,7 +39,7 @@ addEventListener('DOMContentLoaded', () => {
     'docs/home-charger': ['Your Wall Connector in Faradio', 'Tu Wall Connector en Faradio'], 'docs/plans': ['What each plan includes, the trial and gifts', 'Lo que incluye cada plan, la prueba y los regalos'],
     'docs/buy': ['How to buy and how to pay', 'Cómo comprar y cómo pagar'], 'docs/change-plan': ['When a change starts and what you pay', 'Cuándo empieza un cambio y cuánto pagas'],
     'docs/account': ['Your account code and your nickname', 'Tu código de cuenta y tu apodo'], 'docs/web': ['Passkeys, commands and the map in a browser', 'Llaves de acceso, comandos y el mapa en un navegador'],
-    'docs/recording': ['Recording, the recovery key and your other Macs', 'La grabación, la llave de recuperación y tus otras Macs'],
+    'docs/recording': ['Recording, the recovery key and your other devices', 'La grabación, la llave de recuperación y tus otros dispositivos'],
     'docs/service': ['What goes through your Faradio account', 'Qué pasa por tu cuenta de Faradio'], 'docs/privacy-security': ['Where your data lives and what Faradio’s staff can see', 'Dónde viven tus datos y qué puede ver el personal de Faradio'],
     'docs/export-backup': ['Take your history with you', 'Llévate tu historial'], 'docs/delete-data': ['Delete the history, the account or everything', 'Borra el historial, la cuenta o todo'],
     'docs/troubleshooting': ['The app’s messages, and what to do', 'Los mensajes de la app y qué hacer'], 'docs/release-notes': ['The first four versions', 'Las primeras cuatro versiones'],
