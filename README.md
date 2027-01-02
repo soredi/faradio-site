@@ -53,6 +53,8 @@ UI labels and error messages are copied from the app's `Localizable.strings`. Wi
 update `whats-new.html`, the version in `index.html`, `docs/index.html` and `faq.html`, `VERSION` and `CHECKED` in `scripts/frame.py`
 (only after checking the guides again), and the labels that no longer apply.
 
+**A car in a capture is always its real picture, never a drawing or a silhouette** (decided by the owner on 1 January 2027, cleared with the lawyer). The logo and the icons are our own drawings. `scripts/make-images-widgets.py` cuts the widgets, the watch and the appearance sheet.
+
 Captures: only from the app's demo or its tests with sample cars. Never one with a real car, place or account.
 The app's captures since 0.26 have maps with streets: cut around them, as `make-images.sh` does.
 

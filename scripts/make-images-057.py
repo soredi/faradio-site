@@ -23,6 +23,6 @@ for l in ("en", "es"):
     save(f"dashcam/iphone-3-found-{l}.png", f"dashcam-phone-{l}")
     save(f"dashcam/mac-5-saved-{l}-light.png", f"dashcam-saved-{l}", cut=(0, 250, 920, 880))
     save(f"dashcam/mac-6-later-{l}-light.png", f"dashcam-later-{l}", cut=(0, 130, 1520, 1100))
-    save(f"ios-tesla-servicio/iphone-bienvenida-{l}.png", f"sign-in-{l}", cut=(0, 225, 644, 1050))
+    save(f"ios-tesla-servicio/iphone-bienvenida-{l}.png", f"sign-in-{l}", cut=(0, 560, 644, 1050))  # From the title down: above it there is a silhouette, and the site shows cars only in pictures.
     # From "Your gift ends soon" down. The line above still said the old name.
     save(f"cambio-de-plan/mac-gift-{l}.jpg", f"gift-{l}", cut=(565, 462, 1795, 1092))

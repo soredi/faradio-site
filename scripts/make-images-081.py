@@ -18,8 +18,4 @@ def save(source, name, cut=None, width=1400):
 
 
 for l in ("en", "es"):
-    save(f"hoja-dos-colores-{l}.png", f"widget-colors-{l}")
-    w, h = Image.open(SRC / f"hoja-dos-colores-{l}.png").size
-    save(f"hoja-dos-colores-{l}.png", f"widget-colors-{l}-xs", cut=(w // 2, 0, w, h), width=760)  # On a phone, one of the two.
-    save(f"hoja-pantalla-de-bloqueo-{l}.png", f"widget-lock-{l}", width=1100)
-    save(f"buttons-red-model3-{l}.png", f"widget-buttons-{l}", width=640)
+    save(f"hoja-pantalla-de-bloqueo-{l}.png", f"widget-lock-{l}", width=1100)  # Those with a car are in make-images-widgets.py.
