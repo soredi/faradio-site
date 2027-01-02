@@ -7,7 +7,7 @@ adding a guide (put it in GROUPS), renaming a heading, or changing VERSION. Runn
 import html, json, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-VERSION, CHECKED = "0.84.1", ("1 January 2027", "1 de enero de 2027")
+VERSION, CHECKED = "0.87.0", ("1 January 2027", "1 de enero de 2027")
 
 # Task, icon, and its guides: file, short name, what it answers, and the questions of the FAQ that go with it.
 GROUPS = [
@@ -19,7 +19,7 @@ GROUPS = [
         ("overview", "Overview, last drive, month", "Resumen, último viaje y mes", "Read the road, the last drive card and the month.", "Lee el camino, la tarjeta del último viaje y el mes.", ["shows", "last-trip", "where-car"]),
         ("screens", "Every screen", "Todas las pantallas", "What each section shows, and how often it updates.", "Qué muestra cada sección y cada cuánto se actualiza.", ["live-data", "approx", "data-age", "invented-trips", "all-cars"]),
         ("controls", "Controls and remote start", "Controles y arranque remoto", "What each one does, its plan, and why one is greyed out.", "Qué hace cada uno, su plan y por qué uno se ve apagado.", ["plan-lock", "control-greyed", "remote-start", "fun-sounds", "which-controls", "garage"]),
-        ("orders", "Orders from this device", "Órdenes desde este dispositivo", "Read-only mode, Touch ID and the command log.", "Solo lectura, Touch ID y la bitácora de comandos.", ["stop-orders", "log-location"]),
+        ("orders", "Orders from this device", "Órdenes desde este dispositivo", "Read-only mode, Touch ID and the command log.", "Solo lectura, Touch ID y la bitácora de comandos.", ["app-lock", "stop-orders", "log-location"]),
         ("garage", "Open your garage", "Abre tu cochera", "With a HomeLink car: what you need and why it asks where you are.", "Con un auto con HomeLink: qué necesitas y por qué pide dónde estás.", ["garage", "garage-location"]),
         ("widgets", "Widgets and the Lock Screen", "Widgets y pantalla de bloqueo", "Your car on the Home and Lock Screen, and the charge live.", "Tu auto en las pantallas de inicio y bloqueo, y la carga en vivo.", ["widgets", "widget-show", "widget-color", "widget-button", "widget-last-seen", "widget-picture", "mac-widgets", "activity-stops"]),
         ("ios-controls", "Control Center and Action button", "Centro de control y botón de acción", "Faradio’s controls, with iOS 18 or later.", "Los controles de Faradio, con iOS 18 o posterior.", ["ios-controls", "widget-button"]),
@@ -37,7 +37,7 @@ GROUPS = [
     ]),
     ("plans", "costs", "Plans and account", "Planes y cuenta", [
         ("plans", "Plans, trial and gifts", "Planes, prueba y regalos", "Compare them, start the trial, and what you keep if you cancel.", "Compáralos, empieza la prueba y qué conservas si cancelas.", ["which-plan", "trial", "gift"]),
-        ("buy", "Buy a plan", "Compra un plan", "In the Mac app or in the browser, step by step.", "En la app para Mac o en el navegador, paso a paso.", ["buy", "pay-with", "renew"]),
+        ("buy", "Buy a plan", "Compra un plan", "With Apple, in the Mac app or in the browser, step by step.", "Con Apple, en la app para Mac o en el navegador, paso a paso.", ["buy", "pay-with", "renew"]),
         ("change-plan", "Change plan", "Cambia de plan", "When it starts, what you pay, and the passkey.", "Cuándo empieza, cuánto pagas y la llave de acceso.", ["change", "change-passkey", "no-passkey"]),
         ("account", "Account code and nickname", "Código de cuenta y apodo", "What they are for, and the rules of the nickname.", "Para qué sirven, y las reglas del apodo.", ["account-code", "nickname"]),
     ]),

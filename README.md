@@ -98,6 +98,8 @@ so never deploy the repo folder itself.
 
 ## Changes
 
+- **0.87.0** (January 2027). Brings the site to 0.85.0 to 0.87.0: Free is up to 5 readings a day, buying with Apple and its 14 days, the app lock, and widgets with every picture downloaded once. `scripts/make-images-087.py <app repo>` cuts the captures of the confirmation, the welcome and the lock setting.
+
 - **0.77.0** (January 2027). Brings the site to the app: widgets, the Live Activity and the watch complication are no longer Planned; new guides `orders`, `garage`, `widgets` and `by-hand`; the plans add them without changing prices. `scripts/make-images-077.py <app repo> <web app repo>` retook the web plans, trial, gift and plan-lock captures without Trace. The captures that still showed Trace (`change-*`, `dashcam-later-*`) were removed.
 
 - **0.73.0 (January 2027).** Plans are Free, Meter and Station. Trace is no longer offered: what it had is now "from Meter", and it is named only for whoever already has it (`docs/plans.html`, `docs/change-plan.html`, question `trace`), in past entries of What's new
