@@ -176,6 +176,7 @@ figure.after{margin-top:1.5rem;max-width:62rem}
 .wrists{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.25rem;max-width:56rem} .wrists .win{background:#000;border-radius:1.75rem;padding:.5rem}
 @media (max-width:40rem){.wrists{grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin-top:1.5rem;align-items:start}
+.pair.solo{grid-template-columns:minmax(0,36rem);justify-content:center}
 .stack{display:grid;gap:var(--m);align-content:start} .stack p{margin-top:.3rem;color:var(--ink2)}
 .tiles.after{margin-top:1.5rem} .more{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;margin-top:1rem}
 
