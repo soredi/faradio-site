@@ -2,8 +2,7 @@
 """Writes the logo files from the approved masters of the app: scripts/make-brand.py <app repo>
 
 Nothing is drawn here. It copies the masters of `docs/marca/`, renders the PNG sizes from them with Chrome, takes the background
-rectangle and margin off the drawn name, and makes the one-colour pinned-tab icon from the paths of the one-colour master.
-The maskable master is in `docs/producto/logo-propuestas/ronda-5/`. Needs Google Chrome and ImageMagick."""
+rectangle and margin off the drawn name, and makes the one-colour pinned-tab icon from the paths of the one-colour master. Needs Google Chrome and ImageMagick."""
 import pathlib, re, shutil, subprocess, sys, tempfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -15,7 +14,7 @@ OUT = ROOT
 SMALL = MARCA / "faradio-icono-pequeno.svg"                       # up to 40 px, with the point
 ROUNDED = MARCA / "faradio-icono-1024.svg"                        # the full cut, with its corners
 SQUARE = MARCA / "app/ios.svg"                                    # full bleed: the system rounds it
-MASKABLE = APP / "docs/producto/logo-propuestas/ronda-5/faradio-icono-maskable.svg"
+MASKABLE = MARCA / "faradio-icono-maskable.svg"
 
 
 def png(master, px, out, opaque=False):

@@ -4,7 +4,7 @@
 1200 x 630, with the site's own colours and type, and two captures of the demo from the App Store page. No version, no date
 and no status in it, so that it doesn't go stale:
 the phone stops above the row with the car's software. Chat apps keep a picture by its address: when it changes, give it a new
-name (og-5.png), change it in every page, and leave the old one in place. Needs Google Chrome."""
+name (og-6.png), change it in every page, and leave the old one in place. Needs Google Chrome."""
 import base64, pathlib, subprocess, sys, tempfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
