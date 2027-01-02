@@ -23,5 +23,6 @@ for l in ("en", "es"):
     save(Image.open(SRC / f"widget-models-{l}.png"), f"widget-models-{l}", 1400)
     for name, width in ((f"watch-car-{l}", 422), (f"appearance-{l}", None)):
         if (SRC / f"{name}.png").exists():
-            im = Image.open(SRC / f"{name}.png").convert("RGB")
+            im = Image.open(SRC / f"{name}.png")
+            im = im.crop(im.convert("RGBA").getchannel("A").getbbox()).convert("RGB")
             save(im, name, width or min(im.width, 1100))
