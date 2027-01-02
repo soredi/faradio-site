@@ -212,6 +212,22 @@
 <p class="perma"><a href="#owner-permission">Link to this answer</a></p>
 </div>
 </details>
+<details id="your-range">
+<summary><h3>How far can I get, driving like I do?</h3><strong class="testing">In testing</strong></summary>
+<div class="a">
+<p>At the top of <b>Battery</b>, on every plan, <b>Driving like you do</b> gives a range down to 10%, worked out on your device from your trips of the last twelve months. It is an estimate. Without enough data there is no figure.</p>
+<p>It doesn’t know your route, the climbs, the wind or your tires: to travel, use the car’s planner. <strong class="untested">Not confirmed on a real car</strong> <a href="docs/screens.html#battery">Where it comes from</a>.</p>
+<p class="perma"><a href="#your-range">Link to this answer</a></p>
+</div>
+</details>
+<details id="parked-more">
+<summary><h3>Will Faradio tell me if my car is losing more battery than usual?</h3><strong class="testing">In testing</strong></summary>
+<div class="a">
+<p>Yes, since version 0.89.0, on every plan, once it has learned what your car usually loses. It is on, in <b>Settings &gt; Notifications</b>: <b>Losing more than usual parked</b>. It arrives only while Faradio is open, and when it doesn’t know why, it says so.</p>
+<p><strong class="untested">Not confirmed on a real car</strong> <a href="docs/alerts-maintenance.html#parked-more">When it warns</a>.</p>
+<p class="perma"><a href="#parked-more">Link to this answer</a></p>
+</div>
+</details>
 <details id="notifications">
 <summary><h3>What can it tell me about?</h3></summary>
 <div class="a">
@@ -230,7 +246,7 @@
 <details id="automatic">
 <summary><h3>Does Faradio ever act on its own?</h3></summary>
 <div class="a">
-<p>No. An alert can offer a button, such as Lock, and you press it. There are no automatic commands.</p>
+<p>No. An alert can offer a button, such as Lock, and you press it. There are no automatic commands. <a href="#car-schedules">Schedules</a> are followed by the car.</p>
 <p class="perma"><a href="#automatic">Link to this answer</a></p>
 </div>
 </details>
@@ -253,6 +269,22 @@
 </section>
 <section class="group" aria-labelledby="t-controls">
 <h2 id="t-controls"><svg class="ic" aria-hidden="true"><use href="icons.svg#controls"/></svg>Controls</h2>
+<details id="ask-before">
+<summary><h3>Can I stop Faradio from asking before it unlocks or opens something?</h3><strong class="testing">In testing</strong></summary>
+<div class="a">
+<p>Yes, since version 0.88.0, on every plan: <b>Settings &gt; Security &gt; Ask before delicate controls</b>. It is on until you turn it off, on each device by itself, and turning it off asks for Touch ID, Face ID or the device’s passcode. Then one tap in Faradio or in the menu bar of the Mac does it at once.</p>
+<p>Remote start, the garage, the sounds outside the car and the horn without holding it always ask. The Watch, Siri, Shortcuts and widgets don’t change. <a href="docs/orders.html#question">What it covers</a>.</p>
+<p class="perma"><a href="#ask-before">Link to this answer</a></p>
+</div>
+</details>
+<details id="car-schedules">
+<summary><h3>Can I schedule charging or climate?</h3><strong class="testing">In testing</strong></summary>
+<div class="a">
+<p>Yes, from Meter, on Mac, iPhone and iPad, since version 0.90.0. They are the schedules that the car itself keeps and follows: Faradio saves in the car the one you confirm, and never sends an order at an hour. The car needs software 2024.26 or later.</p>
+<p><strong class="untested">Not confirmed on a real car</strong> We haven’t tried them on a real car yet. <a href="docs/controls.html#schedules">How they work</a>.</p>
+<p class="perma"><a href="#car-schedules">Link to this answer</a></p>
+</div>
+</details>
 <details id="remote-start">
 <summary><h3>Can I start my car from Faradio?</h3><strong class="testing">In testing</strong></summary>
 <div class="a">
@@ -643,7 +675,7 @@
 <summary><h3>How are commands protected?</h3></summary>
 <div class="a">
 <p>Each one is signed with a private key, and the car checks the signature. Faradio’s servers sign them when you signed in with your Tesla account, and also those from a browser you approved. With your own developer credentials, your device signs them with a key kept in its keychain.</p>
-<p>Unlocking, opening the trunk, frunk or charge port, moving the windows, remote start, turning off Sentry or a climate mode, stopping a charge and finding the car always ask you to confirm. The trunk, frunk, windows and remote start are blocked while the car is moving. <a href="docs/privacy-security.html#commands">All the rules</a>.</p>
+<p>Unlocking, opening the trunk, frunk or charge port, moving the windows, remote start, turning off Sentry or a climate mode, stopping a charge from Overview and finding the car ask you to confirm, unless you <a href="#ask-before">turn that question off</a>. Remote start and the garage always ask. The trunk, frunk, windows and remote start are blocked while the car is moving. <a href="docs/privacy-security.html#commands">All the rules</a>.</p>
 <p class="perma"><a href="#commands">Link to this answer</a></p>
 </div>
 </details>
@@ -1237,6 +1269,22 @@
 <p class="perma"><a href="#owner-permission">Enlace a esta respuesta</a></p>
 </div>
 </details>
+<details id="es-your-range">
+<summary><h3>¿Hasta dónde llego manejando como yo manejo?</h3><strong class="testing">En pruebas</strong></summary>
+<div class="a">
+<p>Arriba en <b>Batería</b>, en todos los planes, <b>Manejando como tú</b> da una autonomía hasta el 10%, calculada en tu dispositivo con tus viajes de los últimos doce meses. Es una estimación. Sin datos suficientes no hay cifra.</p>
+<p>No conoce tu ruta, las subidas, el viento ni tus llantas: para viajar usa el planificador del auto. <strong class="untested">Sin confirmar en un auto real</strong> <a href="docs/screens.html#battery">De dónde sale</a>.</p>
+<p class="perma"><a href="#your-range">Enlace a esta respuesta</a></p>
+</div>
+</details>
+<details id="es-parked-more">
+<summary><h3>¿Faradio me avisa si mi auto pierde más batería de lo normal?</h3><strong class="testing">En pruebas</strong></summary>
+<div class="a">
+<p>Sí, desde la versión 0.89.0, en todos los planes, cuando ya aprendió lo que tu auto suele perder. Viene encendido, en <b>Ajustes &gt; Notificaciones</b>: <b>Pierde más de lo normal estacionado</b>. Llega solo con Faradio abierto, y cuando no sabe por qué, lo dice.</p>
+<p><strong class="untested">Sin confirmar en un auto real</strong> <a href="docs/alerts-maintenance.html#parked-more">Cuándo avisa</a>.</p>
+<p class="perma"><a href="#parked-more">Enlace a esta respuesta</a></p>
+</div>
+</details>
 <details id="es-notifications">
 <summary><h3>¿De qué me puede avisar?</h3></summary>
 <div class="a">
@@ -1255,7 +1303,7 @@
 <details id="es-automatic">
 <summary><h3>¿Faradio hace algo por su cuenta?</h3></summary>
 <div class="a">
-<p>No. Un aviso puede ofrecer un botón, como poner los seguros, y tú lo presionas. No hay comandos automáticos.</p>
+<p>No. Un aviso puede ofrecer un botón, como poner los seguros, y tú lo presionas. No hay comandos automáticos. Los <a href="#car-schedules">horarios</a> los sigue el auto.</p>
 <p class="perma"><a href="#automatic">Enlace a esta respuesta</a></p>
 </div>
 </details>
@@ -1278,6 +1326,22 @@
 </section>
 <section class="group" aria-labelledby="es-t-controls">
 <h2 id="es-t-controls"><svg class="ic" aria-hidden="true"><use href="icons.svg#controls"/></svg>Controles</h2>
+<details id="es-ask-before">
+<summary><h3>¿Puedo hacer que Faradio no pregunte antes de quitar seguros o abrir algo?</h3><strong class="testing">En pruebas</strong></summary>
+<div class="a">
+<p>Sí, desde la versión 0.88.0, en todos los planes: <b>Ajustes &gt; Seguridad &gt; Preguntar antes de los controles delicados</b>. Viene encendido, cada dispositivo tiene lo suyo, y apagarlo pide Touch ID, Face ID o el código del dispositivo. Apagado, un toque en Faradio o en la barra de menús de la Mac lo hace de inmediato.</p>
+<p>El arranque remoto, la cochera, los sonidos afuera del auto y el claxon sin mantenerlo presionado siempre preguntan. El reloj, Siri, Atajos y los widgets no cambian. <a href="docs/orders.html#question">Qué abarca</a>.</p>
+<p class="perma"><a href="#ask-before">Enlace a esta respuesta</a></p>
+</div>
+</details>
+<details id="es-car-schedules">
+<summary><h3>¿Puedo programar la carga o el clima?</h3><strong class="testing">En pruebas</strong></summary>
+<div class="a">
+<p>Sí, desde Meter, en Mac, iPhone y iPad, desde la versión 0.90.0. Son los horarios que guarda y sigue el propio auto: Faradio guarda en el auto el que confirmas, y nunca manda una orden a una hora. El auto necesita software 2024.26 o más nuevo.</p>
+<p><strong class="untested">Sin confirmar en un auto real</strong> Todavía no los hemos probado en un auto real. <a href="docs/controls.html#schedules">Cómo funcionan</a>.</p>
+<p class="perma"><a href="#car-schedules">Enlace a esta respuesta</a></p>
+</div>
+</details>
 <details id="es-remote-start">
 <summary><h3>¿Puedo arrancar mi auto desde Faradio?</h3><strong class="testing">En pruebas</strong></summary>
 <div class="a">
@@ -1668,7 +1732,7 @@
 <summary><h3>¿Cómo se protegen los comandos?</h3></summary>
 <div class="a">
 <p>Cada uno se firma con una llave privada, y el auto comprueba la firma. Los firman los servidores de Faradio cuando entraste con tu cuenta de Tesla, y también los de un navegador que aprobaste. Con credenciales de desarrollador propias, los firma tu dispositivo con una llave guardada en su llavero.</p>
-<p>Abrir los seguros, la cajuela, el frunk o el puerto de carga, mover las ventanas, el arranque remoto, apagar el Centinela o un modo de clima, detener una carga y encontrar el auto siempre te piden confirmar. La cajuela, el frunk, las ventanas y el arranque remoto se bloquean mientras el auto se mueve. <a href="docs/privacy-security.html#commands">Todas las reglas</a>.</p>
+<p>Abrir los seguros, la cajuela, el frunk o el puerto de carga, mover las ventanas, el arranque remoto, apagar el Centinela o un modo de clima, detener una carga desde Resumen y encontrar el auto piden que confirmes, salvo que <a href="#ask-before">apagues esa pregunta</a>. El arranque remoto y la cochera siempre preguntan. La cajuela, el frunk, las ventanas y el arranque remoto se bloquean mientras el auto se mueve. <a href="docs/privacy-security.html#commands">Todas las reglas</a>.</p>
 <p class="perma"><a href="#commands">Enlace a esta respuesta</a></p>
 </div>
 </details>

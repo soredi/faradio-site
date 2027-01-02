@@ -7,7 +7,7 @@ adding a guide (put it in GROUPS), renaming a heading, or changing VERSION. Runn
 import html, json, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-VERSION, CHECKED = "0.87.0", ("1 January 2027", "1 de enero de 2027")
+VERSION, CHECKED = "0.90.0", ("2 January 2027", "2 de enero de 2027")
 
 # Task, icon, and its guides: file, short name, what it answers, and the questions of the FAQ that go with it.
 GROUPS = [
@@ -17,14 +17,14 @@ GROUPS = [
     ]),
     ("day", "overview", "Every day", "Todos los días", [
         ("overview", "Overview, last drive, month", "Resumen, último viaje y mes", "Read the road, the last drive card and the month.", "Lee el camino, la tarjeta del último viaje y el mes.", ["shows", "last-trip", "where-car"]),
-        ("screens", "Every screen", "Todas las pantallas", "What each section shows, and how often it updates.", "Qué muestra cada sección y cada cuánto se actualiza.", ["live-data", "approx", "data-age", "invented-trips", "all-cars"]),
-        ("controls", "Controls and remote start", "Controles y arranque remoto", "What each one does, its plan, and why one is greyed out.", "Qué hace cada uno, su plan y por qué uno se ve apagado.", ["plan-lock", "control-greyed", "remote-start", "fun-sounds", "which-controls", "garage"]),
-        ("orders", "Orders from this device", "Órdenes desde este dispositivo", "Read-only mode, Touch ID and the command log.", "Solo lectura, Touch ID y la bitácora de comandos.", ["app-lock", "stop-orders", "log-location"]),
+        ("screens", "Every screen", "Todas las pantallas", "What each section shows, and how often it updates.", "Qué muestra cada sección y cada cuánto se actualiza.", ["your-range", "live-data", "approx", "data-age", "invented-trips", "all-cars"]),
+        ("controls", "Controls and remote start", "Controles y arranque remoto", "What each one does, its plan, and why one is greyed out.", "Qué hace cada uno, su plan y por qué uno se ve apagado.", ["ask-before", "car-schedules", "plan-lock", "control-greyed", "remote-start", "fun-sounds", "which-controls", "garage"]),
+        ("orders", "Orders from this device", "Órdenes desde este dispositivo", "Read-only mode, Touch ID and the command log.", "Solo lectura, Touch ID y la bitácora de comandos.", ["ask-before", "app-lock", "stop-orders", "log-location"]),
         ("garage", "Open your garage", "Abre tu cochera", "With a HomeLink car: what you need and why it asks where you are.", "Con un auto con HomeLink: qué necesitas y por qué pide dónde estás.", ["garage", "garage-location"]),
         ("widgets", "Widgets and the Lock Screen", "Widgets y pantalla de bloqueo", "Your car on the Home and Lock Screen, and the charge live.", "Tu auto en las pantallas de inicio y bloqueo, y la carga en vivo.", ["widgets", "widget-show", "widget-color", "widget-button", "widget-last-seen", "widget-picture", "mac-widgets", "activity-stops"]),
         ("ios-controls", "Control Center and Action button", "Centro de control y botón de acción", "Faradio’s controls, with iOS 18 or later.", "Los controles de Faradio, con iOS 18 o posterior.", ["ios-controls", "widget-button"]),
         ("siri", "Siri and Shortcuts", "Siri y Atajos", "What you can say, and what always asks first.", "Lo que puedes decir, y lo que siempre pregunta antes.", ["siri", "automatic"]),
-        ("alerts-maintenance", "Alerts and maintenance", "Avisos y mantenimiento", "What it warns you about, quiet hours, service and tires.", "De qué te avisa, horas de silencio, servicio y llantas.", ["notifications", "notify-closed", "automatic"]),
+        ("alerts-maintenance", "Alerts and maintenance", "Avisos y mantenimiento", "What it warns you about, quiet hours, service and tires.", "De qué te avisa, horas de silencio, servicio y llantas.", ["notifications", "parked-more", "notify-closed", "automatic"]),
         ("usage", "Usage counter", "Contador de uso", "How often it woke your car, and why.", "Cuántas veces despertó a tu auto, y por qué.", ["usage", "sleeping-cars"]),
         ("dashcam", "Dashcam: the car’s videos", "Dashcam: los videos del auto", "After an accident: see every camera and save the originals.", "Después de un accidente: ve las cámaras y guarda los originales.", ["accident-videos", "videos-upload", "encrypted-videos"]),
         ("apple-watch", "Apple Watch", "Apple Watch", "What it shows, its controls and what it doesn’t do yet.", "Lo que muestra, sus controles y lo que todavía no hace.", ["complication", "watch-face", "watch-shows", "watch-drawing", "watch-iphone", "watch-unlock"]),

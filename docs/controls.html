@@ -110,7 +110,7 @@
 <article class="L" lang="en">
 <h1>Controls and remote start</h1>
 <p class="lede">What each control does, which plan it needs, which ones ask first, and why one can be greyed out.</p>
-<!--frame--><p class="applies">Applies to version 0.87.0. Checked on 1 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#which">Every control</a></li><li><a href="#remote-start">Remote start</a></li><li><a href="#inside">When someone may be inside</a></li><li><a href="#greyed">Why a control is greyed out</a></li><li><a href="#plan-lock">A lock on a control</a></li><li><a href="#fun">The Fun group</a></li><li><a href="#quick-actions">Arrange your quick actions</a></li><li><a href="#cars">Which ones your car supports</a></li><li><a href="#outside">From outside the app</a></li><li class="dashed"><a href="#later">What comes later</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Applies to version 0.90.0. Checked on 2 January 2027.</p><nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#which">Every control</a></li><li><a href="#remote-start">Remote start</a></li><li><a href="#inside">When someone may be inside</a></li><li><a href="#schedules">Schedules of charging and climate</a></li><li><a href="#greyed">Why a control is greyed out</a></li><li><a href="#plan-lock">A lock on a control</a></li><li><a href="#fun">The Fun group</a></li><li><a href="#quick-actions">Arrange your quick actions</a></li><li><a href="#cars">Which ones your car supports</a></li><li><a href="#outside">From outside the app</a></li><li class="dashed"><a href="#later">What comes later</a></li></ul></div></details></nav><!--/frame-->
 
 <h2 id="which">Every control</h2>
 <p>They are in Controls, on Mac, iPhone and iPad, and most are also on the <a href="apple-watch.html">Apple Watch</a>. Since version 0.59, <strong class="testing">In testing</strong>, whoever signs in with their Tesla account can use every control that Tesla opens to apps and that Faradio can send. Before, some needed your own developer credentials. A control that your plan doesn’t include shows <a href="#plan-lock">a lock</a>.</p>
@@ -120,10 +120,10 @@
 <tbody>
 <tr><th scope="row">Locks</th><td>Lock and unlock</td><td>To unlock</td><td>Every plan</td></tr>
 <tr><th scope="row">Climate and temperature</th><td>On, off, and how warm</td><td>No</td><td>Every plan</td></tr>
-<tr><th scope="row">Charging and charge limit</th><td>Start, stop, and how far it charges</td><td>To stop</td><td>Every plan</td></tr>
+<tr><th scope="row">Charging and charge limit</th><td>Start, stop, and how far it charges</td><td>To stop, from Overview</td><td>Every plan</td></tr>
 <tr><th scope="row">Wake the car</th><td>Wakes it, and uses a little battery</td><td>No</td><td>Every plan</td></tr>
-<tr><th scope="row">Trunk and frunk</th><td>Opens them</td><td>Always</td><td>From Meter</td></tr>
-<tr><th scope="row">Windows</th><td>Vent or close them</td><td>Always</td><td>From Meter</td></tr>
+<tr><th scope="row">Trunk and frunk</th><td>Opens them</td><td>Yes</td><td>From Meter</td></tr>
+<tr><th scope="row">Windows</th><td>Vent or close them</td><td>Yes</td><td>From Meter</td></tr>
 <tr><th scope="row">Remote start <strong class="testing">In testing</strong></th><td>Lets someone inside drive without the key, for two minutes</td><td>Always</td><td>From Meter</td></tr>
 <tr><th scope="row">Garage <strong class="untested">Not confirmed on a real car</strong></th><td><a href="garage.html">Sends your HomeLink door its signal</a>. Not on the watch or with Siri</td><td>Always</td><td>From Meter</td></tr>
 <tr><th scope="row">Charge port</th><td>Open and close</td><td>To open</td><td>From Meter</td></tr>
@@ -139,6 +139,7 @@
 </table>
 </div>
 <p>Locking and stopping a charge are about safety and never depend on a plan. Every command leaves only after you press a control: Faradio sends none on its own.</p>
+<p id="ask-off">Since version 0.88.0 <strong class="testing">In testing</strong> you can turn off the question before the delicate controls, in <a href="orders.html#question"><b>Settings &gt; Security &gt; Ask before delicate controls</b></a>. It is on until you turn it off. With it off, one tap in Faradio or in the menu bar of the Mac does it at once. Remote start, the garage, the sounds outside the car and the horn when it isn’t held always ask. The table says what happens with the setting on.</p>
 <div class="call test"><svg class="ic" aria-hidden="true"><use href="../icons.svg#key"/></svg><div><p><strong class="untested">Not confirmed on a real car</strong> Locking, unlocking, flashing the lights and the climate are confirmed. The others are built and tried only with simulated cars.</p></div></div>
 <h2 id="remote-start">Remote start <strong class="testing">In testing</strong></h2>
 <p>It lets someone who is already inside drive the car without its key or phone. It is on Mac, iPhone and iPad, from Meter.</p>
@@ -150,8 +151,20 @@
 <div class="call warn"><svg class="ic" aria-hidden="true"><use href="../icons.svg#warn"/></svg><div><p>Use it only when you know who is in the car. Faradio asks every single time, also from a quick action, and never starts the car on its own or on a schedule. It can be used twice a minute and 10 times a day at most.</p></div></div>
 <p>It doesn’t ask for your Tesla password. It isn’t in the browser. It needs the newest version of Faradio’s servers, like the other controls marked In testing: until your account has it, the app says that the command can’t be sent yet, and nothing reaches the car.</p>
 <h2 id="inside">When someone may be inside</h2>
-<p>Turning off Keep climate on, Dog mode, Camp mode or cabin overheat protection asks first: “The cabin will stop holding its temperature. Make sure no one, and no pet, is inside.” Turning them on is one tap.</p>
+<p>Turning off Keep climate on, Dog mode, Camp mode or cabin overheat protection asks first, unless you <a href="orders.html#question">turned the question off</a>: “The cabin will stop holding its temperature. Make sure no one, and no pet, is inside.” Turning them on is one tap.</p>
 <div class="call warn"><svg class="ic" aria-hidden="true"><use href="../icons.svg#warn"/></svg><div><p>Don’t leave a person or an animal depending on Faradio. A command can fail or arrive late, and the last reading can be old.</p></div></div>
+<h2 id="schedules">Schedules of charging and climate <strong class="testing">In testing</strong></h2>
+<p>See, add, change, switch on or off and delete the schedules that the car itself keeps. From Meter, on Mac, iPhone and iPad, since version 0.90.0. Charging’s are in <b>Charging &gt; Now &gt; Charging schedules</b>, and climate’s in <b>Controls &gt; Climate &gt; Climate schedules</b>.</p>
+<p><b>The car keeps them and follows them.</b> Faradio saves in the car the one you chose, when you press <b>Save in the car</b>. It never sends an order at a certain hour.</p>
+<ul>
+<li><b>Charging:</b> an hour to start, one to stop, or both.</li>
+<li><b>Climate:</b> the hour when the cabin should be ready. The car decides when to start.</li>
+<li>Chosen days, every week or once. The hours are those of the car’s clock.</li>
+<li><b>Place.</b> Each schedule applies at one: where the car was on the last reading, or one you saved. It is shown before saving and goes to Tesla with the schedule. Faradio writes it nowhere new.</li>
+<li><b>Readings.</b> Faradio reads the list when you open the screen, with <b>Read again</b> and once after each change. Each one counts as a reading of your plan; with your own developer credentials, Tesla charges for it. A sleeping car isn’t woken unless you press <b>Wake and read</b>.</li>
+</ul>
+<p>The car needs software 2024.26 or later. On Free they show a lock, and read-only mode stops the changes.</p>
+<div class="call test"><svg class="ic" aria-hidden="true"><use href="../icons.svg#key"/></svg><div><p><strong class="untested">Not confirmed on a real car</strong> We haven’t tried the schedules on a real car, and haven’t seen what a real car answers.</p></div></div>
 <h2 id="greyed">Why a control is greyed out</h2>
 <p>It stays in its place and says why:</p>
 <div class="scroll" role="region" tabindex="0" aria-label="It says">
@@ -202,14 +215,14 @@
 <li>Every control from <a href="web.html#commands">the browser</a>.</li>
 <li>The prank sound and the locate tone of the Fun group, when Tesla lets apps send them.</li>
 </ul>
-<!--frame--><aside class="ask" aria-label="Help"><div><h2>Quick answers</h2><ul><li><a href="../faq.html#plan-lock">Why does a control show a lock?</a></li><li><a href="../faq.html#control-greyed">Why is a control greyed out?</a></li><li><a href="../faq.html#remote-start">Can I start my car from Faradio?</a></li><li><a href="../faq.html#fun-sounds">Why can’t I press Prank sound or Locate tone?</a></li><li><a href="../faq.html#which-controls">Which controls does my car support?</a></li><li><a href="../faq.html#garage">Can I open my garage from Faradio?</a></li></ul></div><div><h2>Still have a question?</h2><p>Write to <a href="mailto:support@faradio.app">support@faradio.app</a>. If you have an account, add its code.</p><p>About security: <a href="mailto:security@faradio.app">security@faradio.app</a>. About privacy: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
+<!--frame--><aside class="ask" aria-label="Help"><div><h2>Quick answers</h2><ul><li><a href="../faq.html#ask-before">Can I stop Faradio from asking before it unlocks or opens something?</a></li><li><a href="../faq.html#car-schedules">Can I schedule charging or climate?</a></li><li><a href="../faq.html#plan-lock">Why does a control show a lock?</a></li><li><a href="../faq.html#control-greyed">Why is a control greyed out?</a></li><li><a href="../faq.html#remote-start">Can I start my car from Faradio?</a></li><li><a href="../faq.html#fun-sounds">Why can’t I press Prank sound or Locate tone?</a></li><li><a href="../faq.html#which-controls">Which controls does my car support?</a></li><li><a href="../faq.html#garage">Can I open my garage from Faradio?</a></li></ul></div><div><h2>Still have a question?</h2><p>Write to <a href="mailto:support@faradio.app">support@faradio.app</a>. If you have an account, add its code.</p><p>About security: <a href="mailto:security@faradio.app">security@faradio.app</a>. About privacy: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
 <!--frame--><nav class="pn" aria-label="Previous and next guide"><a href="screens.html"><small>Previous</small>Every screen</a><a href="orders.html"><small>Next</small>Orders from this device</a></nav><!--/frame-->
 </article>
 
 <article class="L" lang="es-MX">
 <h1>Controles y arranque remoto</h1>
 <p class="lede">Qué hace cada control, qué plan necesita, cuáles preguntan antes y por qué uno puede verse apagado.</p>
-<!--frame--><p class="applies">Vale para la versión 0.87.0. Revisado el 1 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#which">Todos los controles</a></li><li><a href="#remote-start">Arranque remoto</a></li><li><a href="#inside">Cuando puede haber alguien adentro</a></li><li><a href="#greyed">Por qué un control se ve apagado</a></li><li><a href="#plan-lock">Un candado en un control</a></li><li><a href="#fun">El grupo Diversión</a></li><li><a href="#quick-actions">Acomoda tus acciones rápidas</a></li><li><a href="#cars">Cuáles admite tu auto</a></li><li><a href="#outside">Desde fuera de la app</a></li><li class="dashed"><a href="#later">Lo que viene después</a></li></ul></div></details></nav><!--/frame-->
+<!--frame--><p class="applies">Vale para la versión 0.90.0. Revisado el 2 de enero de 2027.</p><nav class="toc" aria-label="En esta página"><details open><summary>En esta página</summary><div class="road"><i class="now" aria-hidden="true"></i><ul><li><a href="#which">Todos los controles</a></li><li><a href="#remote-start">Arranque remoto</a></li><li><a href="#inside">Cuando puede haber alguien adentro</a></li><li><a href="#schedules">Horarios de carga y de clima</a></li><li><a href="#greyed">Por qué un control se ve apagado</a></li><li><a href="#plan-lock">Un candado en un control</a></li><li><a href="#fun">El grupo Diversión</a></li><li><a href="#quick-actions">Acomoda tus acciones rápidas</a></li><li><a href="#cars">Cuáles admite tu auto</a></li><li><a href="#outside">Desde fuera de la app</a></li><li class="dashed"><a href="#later">Lo que viene después</a></li></ul></div></details></nav><!--/frame-->
 
 <h2 id="es-which">Todos los controles</h2>
 <p>Están en Controles, en Mac, iPhone y iPad, y casi todos también en el <a href="apple-watch.html">Apple Watch</a>. Desde la versión 0.59, <strong class="testing">En pruebas</strong>, quien entra con su cuenta de Tesla puede usar todos los controles que Tesla abre a las apps y que Faradio puede enviar. Antes, algunos pedían credenciales de desarrollador propias. Un control que tu plan no incluye muestra <a href="#plan-lock">un candado</a>.</p>
@@ -219,10 +232,10 @@
 <tbody>
 <tr><th scope="row">Seguros</th><td>Ponerlos y quitarlos</td><td>Al quitarlos</td><td>Todos los planes</td></tr>
 <tr><th scope="row">Clima y temperatura</th><td>Encender, apagar y a cuántos grados</td><td>No</td><td>Todos los planes</td></tr>
-<tr><th scope="row">Carga y límite de carga</th><td>Iniciar, detener y hasta dónde carga</td><td>Al detener</td><td>Todos los planes</td></tr>
+<tr><th scope="row">Carga y límite de carga</th><td>Iniciar, detener y hasta dónde carga</td><td>Al detener, desde Resumen</td><td>Todos los planes</td></tr>
 <tr><th scope="row">Despertar el auto</th><td>Lo despierta, y gasta un poco de batería</td><td>No</td><td>Todos los planes</td></tr>
-<tr><th scope="row">Cajuela y frunk</th><td>Los abre</td><td>Siempre</td><td>Desde Meter</td></tr>
-<tr><th scope="row">Ventanas</th><td>Ventilarlas o cerrarlas</td><td>Siempre</td><td>Desde Meter</td></tr>
+<tr><th scope="row">Cajuela y frunk</th><td>Los abre</td><td>Sí</td><td>Desde Meter</td></tr>
+<tr><th scope="row">Ventanas</th><td>Ventilarlas o cerrarlas</td><td>Sí</td><td>Desde Meter</td></tr>
 <tr><th scope="row">Arranque remoto <strong class="testing">En pruebas</strong></th><td>Deja que alguien adentro maneje sin la llave, durante dos minutos</td><td>Siempre</td><td>Desde Meter</td></tr>
 <tr><th scope="row">Cochera <strong class="untested">Sin confirmar en un auto real</strong></th><td><a href="garage.html">Le manda la señal a tu puerta con HomeLink</a>. No está en el reloj ni con Siri</td><td>Siempre</td><td>Desde Meter</td></tr>
 <tr><th scope="row">Puerto de carga</th><td>Abrir y cerrar</td><td>Al abrir</td><td>Desde Meter</td></tr>
@@ -238,6 +251,7 @@
 </table>
 </div>
 <p>Poner los seguros y detener una carga son cosa de seguridad y nunca dependen de un plan. Cada comando sale solo después de que presionas un control: Faradio no envía ninguno por su cuenta.</p>
+<p id="es-ask-off">Desde la versión 0.88.0 <strong class="testing">En pruebas</strong> puedes apagar la pregunta antes de los controles delicados, en <a href="orders.html#question"><b>Ajustes &gt; Seguridad &gt; Preguntar antes de los controles delicados</b></a>. Viene encendida. Apagada, un toque en Faradio o en la barra de menús de la Mac lo hace de inmediato. El arranque remoto, la cochera, los sonidos afuera del auto y el claxon sin mantenerlo presionado siempre preguntan. La tabla dice lo que pasa con el ajuste encendido.</p>
 <div class="call test"><svg class="ic" aria-hidden="true"><use href="../icons.svg#key"/></svg><div><p><strong class="untested">Sin confirmar en un auto real</strong> Poner y quitar los seguros, destellar las luces y el clima están confirmados. Los demás están hechos y probados solo con autos simulados.</p></div></div>
 <h2 id="es-remote-start">Arranque remoto <strong class="testing">En pruebas</strong></h2>
 <p>Deja que alguien que ya está adentro maneje el auto sin su llave ni su teléfono. Está en Mac, iPhone y iPad, desde Meter.</p>
@@ -249,8 +263,20 @@
 <div class="call warn"><svg class="ic" aria-hidden="true"><use href="../icons.svg#warn"/></svg><div><p>Úsalo solo cuando sepas quién está en el auto. Faradio pregunta cada vez, también desde una acción rápida, y nunca arranca el auto por su cuenta ni por horario. Se puede usar dos veces por minuto y 10 al día como máximo.</p></div></div>
 <p>No pide tu contraseña de Tesla. No está en el navegador. Necesita la versión más nueva de los servidores de Faradio, igual que los demás controles marcados En pruebas: mientras tu cuenta no la tenga, la app dice que el comando todavía no se puede enviar, y nada llega al auto.</p>
 <h2 id="es-inside">Cuando puede haber alguien adentro</h2>
-<p>Apagar mantener clima, el modo perro, el modo campamento o la protección contra calor pregunta antes: “La cabina dejará de mantener su temperatura. Revisa que no quede nadie adentro, tampoco una mascota.” Encenderlos es un solo toque.</p>
+<p>Apagar mantener clima, el modo perro, el modo campamento o la protección contra calor pregunta antes, salvo que hayas <a href="orders.html#question">apagado la pregunta</a>: “La cabina dejará de mantener su temperatura. Revisa que no quede nadie adentro, tampoco una mascota.” Encenderlos es un solo toque.</p>
 <div class="call warn"><svg class="ic" aria-hidden="true"><use href="../icons.svg#warn"/></svg><div><p>No dejes a una persona ni a un animal dependiendo de Faradio. Un comando puede fallar o llegar tarde, y la última lectura puede ser vieja.</p></div></div>
+<h2 id="es-schedules">Horarios de carga y de clima <strong class="testing">En pruebas</strong></h2>
+<p>Ve, agrega, cambia, enciende o apaga y elimina los horarios que guarda el propio auto. Desde Meter, en Mac, iPhone y iPad, desde la versión 0.90.0. Los de carga están en <b>Carga &gt; Ahora &gt; Horarios de carga</b>, y los de clima en <b>Controles &gt; Clima &gt; Horarios de clima</b>.</p>
+<p><b>El auto los guarda y los sigue.</b> Faradio guarda en el auto el que elegiste, cuando presionas <b>Guardar en el auto</b>. Nunca manda una orden a una hora.</p>
+<ul>
+<li><b>Carga:</b> hora de empezar, hora de terminar, o las dos.</li>
+<li><b>Clima:</b> la hora en que la cabina ya debe estar lista. El auto decide cuándo empezar.</li>
+<li>Los días que elijas, cada semana o una sola vez. Las horas son las del reloj del auto.</li>
+<li><b>Lugar.</b> Cada horario se aplica en uno: donde estaba el auto en la última lectura, o uno que guardaste. Se muestra antes de guardar y va a Tesla con el horario. Faradio no lo guarda en ningún lado nuevo.</li>
+<li><b>Lecturas.</b> Faradio lee la lista al abrir la pantalla, con <b>Leer de nuevo</b> y una vez después de cada cambio. Cada una cuenta como una lectura de tu plan; con credenciales propias, Tesla la cobra. Un auto dormido no se despierta salvo que presiones <b>Despertar y leer</b>.</li>
+</ul>
+<p>El auto necesita software 2024.26 o más nuevo. En Free se ven con candado, y el modo de solo lectura detiene los cambios.</p>
+<div class="call test"><svg class="ic" aria-hidden="true"><use href="../icons.svg#key"/></svg><div><p><strong class="untested">Sin confirmar en un auto real</strong> No hemos probado los horarios en un auto real, ni hemos visto lo que contesta uno.</p></div></div>
 <h2 id="es-greyed">Por qué un control se ve apagado</h2>
 <p>Se queda en su lugar y dice por qué:</p>
 <div class="scroll" role="region" tabindex="0" aria-label="Dice">
@@ -301,7 +327,7 @@
 <li>Todos los controles desde <a href="web.html#commands">el navegador</a>.</li>
 <li>El sonido de broma y el tono para localizar del grupo Diversión, cuando Tesla permita que las apps los envíen.</li>
 </ul>
-<!--frame--><aside class="ask" aria-label="Ayuda"><div><h2>Respuestas rápidas</h2><ul><li><a href="../faq.html#plan-lock">¿Por qué un control muestra un candado?</a></li><li><a href="../faq.html#control-greyed">¿Por qué un control se ve apagado?</a></li><li><a href="../faq.html#remote-start">¿Puedo arrancar mi auto desde Faradio?</a></li><li><a href="../faq.html#fun-sounds">¿Por qué no puedo presionar Sonido de broma ni Tono para localizar?</a></li><li><a href="../faq.html#which-controls">¿Qué controles admite mi auto?</a></li><li><a href="../faq.html#garage">¿Puedo abrir mi cochera desde Faradio?</a></li></ul></div><div><h2>¿Todavía tienes una pregunta?</h2><p>Escribe a <a href="mailto:support@faradio.app">support@faradio.app</a>. Si tienes una cuenta, agrega su código.</p><p>Sobre seguridad: <a href="mailto:security@faradio.app">security@faradio.app</a>. Sobre privacidad: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
+<!--frame--><aside class="ask" aria-label="Ayuda"><div><h2>Respuestas rápidas</h2><ul><li><a href="../faq.html#ask-before">¿Puedo hacer que Faradio no pregunte antes de quitar seguros o abrir algo?</a></li><li><a href="../faq.html#car-schedules">¿Puedo programar la carga o el clima?</a></li><li><a href="../faq.html#plan-lock">¿Por qué un control muestra un candado?</a></li><li><a href="../faq.html#control-greyed">¿Por qué un control se ve apagado?</a></li><li><a href="../faq.html#remote-start">¿Puedo arrancar mi auto desde Faradio?</a></li><li><a href="../faq.html#fun-sounds">¿Por qué no puedo presionar Sonido de broma ni Tono para localizar?</a></li><li><a href="../faq.html#which-controls">¿Qué controles admite mi auto?</a></li><li><a href="../faq.html#garage">¿Puedo abrir mi cochera desde Faradio?</a></li></ul></div><div><h2>¿Todavía tienes una pregunta?</h2><p>Escribe a <a href="mailto:support@faradio.app">support@faradio.app</a>. Si tienes una cuenta, agrega su código.</p><p>Sobre seguridad: <a href="mailto:security@faradio.app">security@faradio.app</a>. Sobre privacidad: <a href="mailto:legal@faradio.app">legal@faradio.app</a>.</p></div></aside><!--/frame-->
 <!--frame--><nav class="pn" aria-label="Guía anterior y siguiente"><a href="screens.html"><small>Anterior</small>Todas las pantallas</a><a href="orders.html"><small>Siguiente</small>Órdenes desde este dispositivo</a></nav><!--/frame-->
 </article>
 </main>
